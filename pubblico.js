@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-11-28T12:20:13.736Z",
+  "aggiornato": "2026-11-28T23:20:17.493Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": "sabato 3 aprile"
@@ -37,9 +37,9 @@ window.ML_PUBBLICO = {
       "ruolo": "Anziano",
       "trofei": 13030,
       "record": 13033,
-      "partite": 6359,
+      "partite": 6360,
       "vittorie": 3383,
-      "sconfitte": 2976,
+      "sconfitte": 2977,
       "percentuale": 53.2,
       "treCorone": 849,
       "maxSfida": 2,
@@ -76,13 +76,19 @@ window.ML_PUBBLICO = {
       "evoSbloccate": 29,
       "heroSbloccati": 7,
       "preferita": {
-        "nome": "Royal Hogs",
-        "slug": "royal_hogs"
+        "nome": "Cannon",
+        "slug": "cannon"
       },
       "mazzo": [
         {
           "nome": "Royal Hogs",
           "slug": "evo_royal_hogs",
+          "costo": 5,
+          "livello": 16
+        },
+        {
+          "nome": "Archer Queen",
+          "slug": "archer_queen",
           "costo": 5,
           "livello": 16
         },
@@ -123,7 +129,7 @@ window.ML_PUBBLICO = {
           "livello": 16
         }
       ],
-      "mazzoMedio": 2.57,
+      "mazzoMedio": 2.88,
       "ciclo": 7,
       "torre": {
         "nome": "Tower Princess",
@@ -172,6 +178,11 @@ window.ML_PUBBLICO = {
         }
       ],
       "forma": [
+        {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "0-3"
+        },
         {
           "r": "S",
           "modo": "Classificata",
@@ -241,14 +252,9 @@ window.ML_PUBBLICO = {
           "r": "V",
           "modo": "Classificata",
           "corone": "2-1"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
         }
       ],
-      "percentualeRecente": 53,
+      "percentualeRecente": 50,
       "perModo": [
         {
           "modo": "Classificata",
@@ -256,7 +262,7 @@ window.ML_PUBBLICO = {
           "s": 13
         }
       ],
-      "letto": "2026-11-28T12:20:13.486Z"
+      "letto": "2026-11-28T23:20:16.849Z"
     }
   }
 };
