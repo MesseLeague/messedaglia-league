@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-11-29T00:40:13.314Z",
+  "aggiornato": "2026-11-29T01:50:17.091Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": "sabato 3 aprile"
@@ -37,9 +37,9 @@ window.ML_PUBBLICO = {
       "ruolo": "Anziano",
       "trofei": 13030,
       "record": 13033,
-      "partite": 6362,
-      "vittorie": 3384,
-      "sconfitte": 2978,
+      "partite": 6367,
+      "vittorie": 3385,
+      "sconfitte": 2982,
       "percentuale": 53.2,
       "treCorone": 849,
       "maxSfida": 2,
@@ -76,8 +76,8 @@ window.ML_PUBBLICO = {
       "evoSbloccate": 29,
       "heroSbloccati": 7,
       "preferita": {
-        "nome": "Royal Hogs",
-        "slug": "royal_hogs"
+        "nome": "Archer Queen",
+        "slug": "archer_queen"
       },
       "mazzo": [
         {
@@ -137,33 +137,8 @@ window.ML_PUBBLICO = {
       },
       "piuUsate": [
         {
-          "nome": "Royal Hogs",
-          "slug": "evo_royal_hogs",
-          "volte": 30
-        },
-        {
-          "nome": "Archer Queen",
-          "slug": "archer_queen",
-          "volte": 30
-        },
-        {
-          "nome": "Cannon",
-          "slug": "evo_cannon",
-          "volte": 30
-        },
-        {
           "nome": "Ice Spirit",
           "slug": "ice_spirit",
-          "volte": 30
-        },
-        {
-          "nome": "Earthquake",
-          "slug": "earthquake",
-          "volte": 30
-        },
-        {
-          "nome": "Skeletons",
-          "slug": "skeletons",
           "volte": 30
         },
         {
@@ -172,12 +147,62 @@ window.ML_PUBBLICO = {
           "volte": 30
         },
         {
+          "nome": "Royal Hogs",
+          "slug": "evo_royal_hogs",
+          "volte": 29
+        },
+        {
+          "nome": "Archer Queen",
+          "slug": "archer_queen",
+          "volte": 29
+        },
+        {
+          "nome": "Cannon",
+          "slug": "evo_cannon",
+          "volte": 29
+        },
+        {
+          "nome": "Earthquake",
+          "slug": "earthquake",
+          "volte": 29
+        },
+        {
+          "nome": "Skeletons",
+          "slug": "skeletons",
+          "volte": 29
+        },
+        {
           "nome": "The Log",
           "slug": "the_log",
-          "volte": 30
+          "volte": 29
         }
       ],
       "forma": [
+        {
+          "r": "S",
+          "modo": "Duello",
+          "corone": "2-3"
+        },
+        {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "0-1"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "0-1"
+        },
+        {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "1-3"
+        },
         {
           "r": "S",
           "modo": "Classificata",
@@ -227,42 +252,22 @@ window.ML_PUBBLICO = {
           "r": "V",
           "modo": "Classificata",
           "corone": "1-0"
-        },
-        {
-          "r": "S",
-          "modo": "Classificata",
-          "corone": "0-1"
-        },
-        {
-          "r": "S",
-          "modo": "Classificata",
-          "corone": "0-1"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
         }
       ],
-      "percentualeRecente": 47,
+      "percentualeRecente": 43,
       "perModo": [
         {
           "modo": "Classificata",
-          "v": 12,
+          "v": 11,
           "s": 13
+        },
+        {
+          "modo": "Duello",
+          "v": 0,
+          "s": 1
         }
       ],
-      "letto": "2026-11-29T00:40:13.046Z"
+      "letto": "2026-11-29T01:50:16.290Z"
     }
   }
 };
