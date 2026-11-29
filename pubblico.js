@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-11-29T10:50:15.115Z",
+  "aggiornato": "2026-11-29T17:10:13.968Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": "sabato 3 aprile"
@@ -37,11 +37,11 @@ window.ML_PUBBLICO = {
       "ruolo": "Anziano",
       "trofei": 13030,
       "record": 13033,
-      "partite": 6372,
-      "vittorie": 3387,
-      "sconfitte": 2985,
+      "partite": 6374,
+      "vittorie": 3388,
+      "sconfitte": 2986,
       "percentuale": 53.2,
-      "treCorone": 849,
+      "treCorone": 850,
       "maxSfida": 2,
       "tornei": 67,
       "donazioni": 16391,
@@ -87,6 +87,12 @@ window.ML_PUBBLICO = {
           "livello": 16
         },
         {
+          "nome": "Archer Queen",
+          "slug": "archer_queen",
+          "costo": 5,
+          "livello": 16
+        },
+        {
           "nome": "Cannon",
           "slug": "evo_cannon",
           "costo": 3,
@@ -123,7 +129,7 @@ window.ML_PUBBLICO = {
           "livello": 16
         }
       ],
-      "mazzoMedio": 2.57,
+      "mazzoMedio": 2.88,
       "ciclo": 7,
       "torre": {
         "nome": "Tower Princess",
@@ -172,6 +178,16 @@ window.ML_PUBBLICO = {
         }
       ],
       "forma": [
+        {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "0-1"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "3-1"
+        },
         {
           "r": "V",
           "modo": "Classificata",
@@ -236,24 +252,14 @@ window.ML_PUBBLICO = {
           "r": "S",
           "modo": "Classificata",
           "corone": "0-3"
-        },
-        {
-          "r": "S",
-          "modo": "Classificata",
-          "corone": "1-2"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
         }
       ],
       "percentualeRecente": 43,
       "perModo": [
         {
           "modo": "Classificata",
-          "v": 10,
-          "s": 14
+          "v": 9,
+          "s": 15
         },
         {
           "modo": "Duello",
@@ -261,7 +267,7 @@ window.ML_PUBBLICO = {
           "s": 1
         }
       ],
-      "letto": "2026-11-29T10:50:14.687Z"
+      "letto": "2026-11-29T17:10:13.732Z"
     }
   }
 };
