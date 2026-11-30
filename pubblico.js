@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-11-30T06:40:14.063Z",
+  "aggiornato": "2026-11-30T14:40:13.783Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": "sabato 3 aprile"
@@ -49,7 +49,7 @@ window.ML_PUBBLICO = {
       "badge": 139,
       "maestrie": 122,
       "serie": 1,
-      "stellaPunti": 8630,
+      "stellaPunti": 10230,
       "lega": {
         "nome": "Gran Campione",
         "slug": "grand_champion",
@@ -83,12 +83,6 @@ window.ML_PUBBLICO = {
         {
           "nome": "Royal Hogs",
           "slug": "evo_royal_hogs",
-          "costo": 5,
-          "livello": 16
-        },
-        {
-          "nome": "Archer Queen",
-          "slug": "archer_queen",
           "costo": 5,
           "livello": 16
         },
@@ -129,7 +123,7 @@ window.ML_PUBBLICO = {
           "livello": 16
         }
       ],
-      "mazzoMedio": 2.88,
+      "mazzoMedio": 2.57,
       "ciclo": 7,
       "torre": {
         "nome": "Tower Princess",
@@ -267,7 +261,7 @@ window.ML_PUBBLICO = {
           "s": 1
         }
       ],
-      "letto": "2026-11-30T06:40:13.757Z"
+      "letto": "2026-11-30T14:40:13.463Z"
     }
   }
 };
