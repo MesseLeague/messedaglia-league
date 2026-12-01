@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-01T14:40:14.617Z",
+  "aggiornato": "2026-12-01T16:00:27.632Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -149,35 +149,40 @@ window.ML_PUBBLICO = {
         {
           "nome": "Royal Delivery",
           "slug": "royal_delivery",
-          "volte": 26
+          "volte": 25
         },
         {
           "nome": "Royal Hogs",
           "slug": "evo_royal_hogs",
-          "volte": 24
+          "volte": 23
         },
         {
           "nome": "Archer Queen",
           "slug": "archer_queen",
-          "volte": 24
+          "volte": 23
         },
         {
           "nome": "Cannon",
           "slug": "evo_cannon",
-          "volte": 24
+          "volte": 23
         },
         {
           "nome": "Earthquake",
           "slug": "earthquake",
-          "volte": 24
+          "volte": 23
         },
         {
           "nome": "Skeletons",
           "slug": "skeletons",
-          "volte": 24
+          "volte": 23
         }
       ],
       "forma": [
+        {
+          "r": "S",
+          "modo": "Evento",
+          "corone": "0-1"
+        },
         {
           "r": "S",
           "modo": "Evento",
@@ -247,24 +252,19 @@ window.ML_PUBBLICO = {
           "r": "V",
           "modo": "Classificata",
           "corone": "3-1"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
         }
       ],
-      "percentualeRecente": 50,
+      "percentualeRecente": 47,
       "perModo": [
         {
           "modo": "Classificata",
           "v": 9,
-          "s": 10
+          "s": 9
         },
         {
           "modo": "Evento",
           "v": 2,
-          "s": 2
+          "s": 3
         },
         {
           "modo": "Duello",
@@ -272,7 +272,7 @@ window.ML_PUBBLICO = {
           "s": 1
         }
       ],
-      "letto": "2026-12-01T14:40:13.930Z"
+      "letto": "2026-12-01T16:00:25.769Z"
     }
   }
 };
