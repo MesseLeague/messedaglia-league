@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-01T07:17:53.238Z",
+  "aggiornato": "2026-12-01T13:30:18.431Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -37,19 +37,19 @@ window.ML_PUBBLICO = {
       "ruolo": "Anziano",
       "trofei": 13030,
       "record": 13033,
-      "partite": 6382,
-      "vittorie": 3394,
-      "sconfitte": 2988,
+      "partite": 6385,
+      "vittorie": 3396,
+      "sconfitte": 2989,
       "percentuale": 53.2,
       "treCorone": 851,
       "maxSfida": 2,
       "tornei": 67,
-      "donazioni": 16391,
+      "donazioni": 16399,
       "anni": 4,
       "badge": 139,
       "maestrie": 122,
       "serie": 1,
-      "stellaPunti": 10230,
+      "stellaPunti": 10238,
       "lega": {
         "nome": "Gran Campione",
         "slug": "grand_champion",
@@ -139,45 +139,60 @@ window.ML_PUBBLICO = {
         {
           "nome": "Ice Spirit",
           "slug": "ice_spirit",
-          "volte": 30
+          "volte": 29
         },
         {
           "nome": "Royal Delivery",
           "slug": "royal_delivery",
-          "volte": 30
-        },
-        {
-          "nome": "Royal Hogs",
-          "slug": "evo_royal_hogs",
-          "volte": 28
-        },
-        {
-          "nome": "Archer Queen",
-          "slug": "archer_queen",
-          "volte": 28
-        },
-        {
-          "nome": "Cannon",
-          "slug": "evo_cannon",
-          "volte": 28
-        },
-        {
-          "nome": "Earthquake",
-          "slug": "earthquake",
-          "volte": 28
-        },
-        {
-          "nome": "Skeletons",
-          "slug": "skeletons",
-          "volte": 28
+          "volte": 27
         },
         {
           "nome": "The Log",
           "slug": "the_log",
-          "volte": 28
+          "volte": 26
+        },
+        {
+          "nome": "Royal Hogs",
+          "slug": "evo_royal_hogs",
+          "volte": 25
+        },
+        {
+          "nome": "Archer Queen",
+          "slug": "archer_queen",
+          "volte": 25
+        },
+        {
+          "nome": "Cannon",
+          "slug": "evo_cannon",
+          "volte": 25
+        },
+        {
+          "nome": "Earthquake",
+          "slug": "earthquake",
+          "volte": 25
+        },
+        {
+          "nome": "Skeletons",
+          "slug": "skeletons",
+          "volte": 25
         }
       ],
       "forma": [
+        {
+          "r": "V",
+          "modo": "Evento",
+          "corone": "1-0"
+        },
+        {
+          "r": "V",
+          "modo": "Evento",
+          "corone": "1-0"
+        },
+        {
+          "r": "S",
+          "modo": "Evento",
+          "corone": "0-1"
+        },
         {
           "r": "V",
           "modo": "Classificata",
@@ -237,29 +252,19 @@ window.ML_PUBBLICO = {
           "r": "S",
           "modo": "Classificata",
           "corone": "1-2"
-        },
-        {
-          "r": "S",
-          "modo": "Classificata",
-          "corone": "1-2"
-        },
-        {
-          "r": "S",
-          "modo": "Classificata",
-          "corone": "0-1"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
         }
       ],
-      "percentualeRecente": 47,
+      "percentualeRecente": 50,
       "perModo": [
         {
           "modo": "Classificata",
-          "v": 11,
-          "s": 12
+          "v": 10,
+          "s": 10
+        },
+        {
+          "modo": "Evento",
+          "v": 2,
+          "s": 1
         },
         {
           "modo": "Duello",
@@ -267,7 +272,7 @@ window.ML_PUBBLICO = {
           "s": 1
         }
       ],
-      "letto": "2026-12-01T07:17:52.732Z"
+      "letto": "2026-12-01T13:30:17.225Z"
     }
   }
 };
