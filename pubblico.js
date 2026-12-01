@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-01T16:00:27.632Z",
+  "aggiornato": "2026-12-01T17:10:16.325Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -37,9 +37,9 @@ window.ML_PUBBLICO = {
       "ruolo": "Anziano",
       "trofei": 13030,
       "record": 13033,
-      "partite": 6386,
+      "partite": 6387,
       "vittorie": 3396,
-      "sconfitte": 2990,
+      "sconfitte": 2991,
       "percentuale": 53.2,
       "treCorone": 851,
       "maxSfida": 2,
@@ -76,8 +76,8 @@ window.ML_PUBBLICO = {
       "evoSbloccate": 29,
       "heroSbloccati": 7,
       "preferita": {
-        "nome": "Royal Hogs",
-        "slug": "royal_hogs"
+        "nome": "Valkyrie",
+        "slug": "valkyrie"
       },
       "mazzo": [
         {
@@ -272,7 +272,7 @@ window.ML_PUBBLICO = {
           "s": 1
         }
       ],
-      "letto": "2026-12-01T16:00:25.769Z"
+      "letto": "2026-12-01T17:10:15.520Z"
     }
   }
 };
