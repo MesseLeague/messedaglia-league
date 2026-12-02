@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-02T06:20:15.967Z",
+  "aggiornato": "2026-12-02T07:30:19.375Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -37,8 +37,8 @@ window.ML_PUBBLICO = {
       "ruolo": "Anziano",
       "trofei": 13030,
       "record": 13033,
-      "partite": 6389,
-      "vittorie": 3396,
+      "partite": 6392,
+      "vittorie": 3399,
       "sconfitte": 2993,
       "percentuale": 53.2,
       "treCorone": 851,
@@ -49,7 +49,7 @@ window.ML_PUBBLICO = {
       "badge": 139,
       "maestrie": 122,
       "serie": 1,
-      "stellaPunti": 10238,
+      "stellaPunti": 12238,
       "lega": {
         "nome": "Gran Campione",
         "slug": "grand_champion",
@@ -71,13 +71,13 @@ window.ML_PUBBLICO = {
       "carte": 123,
       "carte16": 14,
       "carte15": 25,
-      "carte14": 51,
-      "livelloMedio": 13.2,
+      "carte14": 52,
+      "livelloMedio": 13.3,
       "evoSbloccate": 29,
       "heroSbloccati": 7,
       "preferita": {
-        "nome": "Valkyrie",
-        "slug": "valkyrie"
+        "nome": "Archer Queen",
+        "slug": "archer_queen"
       },
       "mazzo": [
         {
@@ -179,6 +179,21 @@ window.ML_PUBBLICO = {
       ],
       "forma": [
         {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "2-1"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "2-0"
+        },
+        {
           "r": "S",
           "modo": "Evento",
           "corone": "0-1"
@@ -237,29 +252,14 @@ window.ML_PUBBLICO = {
           "r": "S",
           "modo": "Classificata",
           "corone": "0-1"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Duello",
-          "corone": "2-1"
         }
       ],
-      "percentualeRecente": 43,
+      "percentualeRecente": 50,
       "perModo": [
         {
           "modo": "Classificata",
-          "v": 9,
-          "s": 7
+          "v": 11,
+          "s": 6
         },
         {
           "modo": "Evento",
@@ -269,10 +269,10 @@ window.ML_PUBBLICO = {
         {
           "modo": "Duello",
           "v": 1,
-          "s": 1
+          "s": 0
         }
       ],
-      "letto": "2026-12-02T06:20:15.575Z"
+      "letto": "2026-12-02T07:30:18.699Z"
     }
   }
 };
