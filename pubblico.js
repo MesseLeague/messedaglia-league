@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-03T13:10:18.868Z",
+  "aggiornato": "2026-12-03T14:20:14.213Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -37,11 +37,11 @@ window.ML_PUBBLICO = {
       "ruolo": "Anziano",
       "trofei": 13030,
       "record": 13033,
-      "partite": 6408,
-      "vittorie": 3404,
-      "sconfitte": 3004,
+      "partite": 6412,
+      "vittorie": 3407,
+      "sconfitte": 3005,
       "percentuale": 53.1,
-      "treCorone": 851,
+      "treCorone": 852,
       "maxSfida": 2,
       "tornei": 67,
       "donazioni": 16417,
@@ -179,6 +179,26 @@ window.ML_PUBBLICO = {
       ],
       "forma": [
         {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "1-3"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "3-0"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
           "r": "V",
           "modo": "Classificata",
           "corone": "1-0"
@@ -232,42 +252,22 @@ window.ML_PUBBLICO = {
           "r": "V",
           "modo": "Classificata",
           "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
-        },
-        {
-          "r": "S",
-          "modo": "Classificata",
-          "corone": "1-2"
-        },
-        {
-          "r": "S",
-          "modo": "Classificata",
-          "corone": "0-1"
         }
       ],
       "percentualeRecente": 43,
       "perModo": [
         {
           "modo": "Classificata",
-          "v": 8,
-          "s": 11
+          "v": 11,
+          "s": 12
         },
         {
           "modo": "Evento",
-          "v": 2,
-          "s": 4
+          "v": 0,
+          "s": 2
         }
       ],
-      "letto": "2026-12-03T13:10:18.374Z"
+      "letto": "2026-12-03T14:20:13.806Z"
     }
   }
 };
