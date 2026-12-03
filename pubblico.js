@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-03T06:20:13.748Z",
+  "aggiornato": "2026-12-03T07:30:13.368Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -37,9 +37,9 @@ window.ML_PUBBLICO = {
       "ruolo": "Anziano",
       "trofei": 13030,
       "record": 13033,
-      "partite": 6404,
-      "vittorie": 3403,
-      "sconfitte": 3001,
+      "partite": 6408,
+      "vittorie": 3404,
+      "sconfitte": 3004,
       "percentuale": 53.1,
       "treCorone": 851,
       "maxSfida": 2,
@@ -144,41 +144,61 @@ window.ML_PUBBLICO = {
         {
           "nome": "The Log",
           "slug": "the_log",
-          "volte": 25
+          "volte": 26
+        },
+        {
+          "nome": "Royal Hogs",
+          "slug": "evo_royal_hogs",
+          "volte": 23
+        },
+        {
+          "nome": "Archer Queen",
+          "slug": "archer_queen",
+          "volte": 23
+        },
+        {
+          "nome": "Cannon",
+          "slug": "evo_cannon",
+          "volte": 23
+        },
+        {
+          "nome": "Earthquake",
+          "slug": "earthquake",
+          "volte": 23
+        },
+        {
+          "nome": "Skeletons",
+          "slug": "skeletons",
+          "volte": 23
         },
         {
           "nome": "Royal Delivery",
           "slug": "royal_delivery",
           "volte": 23
-        },
-        {
-          "nome": "Royal Hogs",
-          "slug": "evo_royal_hogs",
-          "volte": 22
-        },
-        {
-          "nome": "Archer Queen",
-          "slug": "archer_queen",
-          "volte": 22
-        },
-        {
-          "nome": "Cannon",
-          "slug": "evo_cannon",
-          "volte": 22
-        },
-        {
-          "nome": "Earthquake",
-          "slug": "earthquake",
-          "volte": 22
-        },
-        {
-          "nome": "Skeletons",
-          "slug": "skeletons",
-          "volte": 22
         }
       ],
       "forma": [
         {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "1-2"
+        },
+        {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "0-3"
+        },
+        {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "0-1"
+        },
+        {
           "r": "S",
           "modo": "Classificata",
           "corone": "0-1"
@@ -232,42 +252,22 @@ window.ML_PUBBLICO = {
           "r": "S",
           "modo": "Classificata",
           "corone": "0-1"
-        },
-        {
-          "r": "S",
-          "modo": "Classificata",
-          "corone": "0-1"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "2-1"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "2-0"
         }
       ],
-      "percentualeRecente": 50,
+      "percentualeRecente": 43,
       "perModo": [
         {
           "modo": "Classificata",
-          "v": 9,
-          "s": 9
+          "v": 8,
+          "s": 11
         },
         {
           "modo": "Evento",
           "v": 2,
-          "s": 5
+          "s": 4
         }
       ],
-      "letto": "2026-12-03T06:20:13.515Z"
+      "letto": "2026-12-03T07:30:13.042Z"
     }
   }
 };
