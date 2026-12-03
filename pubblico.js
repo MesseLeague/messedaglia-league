@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-03T14:20:14.213Z",
+  "aggiornato": "2026-12-03T17:10:13.679Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -37,9 +37,9 @@ window.ML_PUBBLICO = {
       "ruolo": "Anziano",
       "trofei": 13030,
       "record": 13033,
-      "partite": 6412,
+      "partite": 6413,
       "vittorie": 3407,
-      "sconfitte": 3005,
+      "sconfitte": 3006,
       "percentuale": 53.1,
       "treCorone": 852,
       "maxSfida": 2,
@@ -147,6 +147,11 @@ window.ML_PUBBLICO = {
           "volte": 26
         },
         {
+          "nome": "Skeletons",
+          "slug": "skeletons",
+          "volte": 24
+        },
+        {
           "nome": "Royal Hogs",
           "slug": "evo_royal_hogs",
           "volte": 23
@@ -167,17 +172,17 @@ window.ML_PUBBLICO = {
           "volte": 23
         },
         {
-          "nome": "Skeletons",
-          "slug": "skeletons",
-          "volte": 23
-        },
-        {
           "nome": "Royal Delivery",
           "slug": "royal_delivery",
           "volte": 23
         }
       ],
       "forma": [
+        {
+          "r": "S",
+          "modo": "Evento",
+          "corone": "0-1"
+        },
         {
           "r": "S",
           "modo": "Classificata",
@@ -247,14 +252,9 @@ window.ML_PUBBLICO = {
           "r": "S",
           "modo": "Classificata",
           "corone": "1-2"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
         }
       ],
-      "percentualeRecente": 43,
+      "percentualeRecente": 42,
       "perModo": [
         {
           "modo": "Classificata",
@@ -267,7 +267,7 @@ window.ML_PUBBLICO = {
           "s": 2
         }
       ],
-      "letto": "2026-12-03T14:20:13.806Z"
+      "letto": "2026-12-03T17:10:13.383Z"
     }
   }
 };
