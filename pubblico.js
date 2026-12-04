@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-03T18:20:13.831Z",
+  "aggiornato": "2026-12-04T06:00:14.877Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -137,18 +137,18 @@ window.ML_PUBBLICO = {
       },
       "piuUsate": [
         {
+          "nome": "Skeletons",
+          "slug": "skeletons",
+          "volte": 25
+        },
+        {
           "nome": "Ice Spirit",
           "slug": "ice_spirit",
-          "volte": 27
+          "volte": 25
         },
         {
           "nome": "The Log",
           "slug": "the_log",
-          "volte": 26
-        },
-        {
-          "nome": "Skeletons",
-          "slug": "skeletons",
           "volte": 25
         },
         {
@@ -254,7 +254,7 @@ window.ML_PUBBLICO = {
           "corone": "1-0"
         }
       ],
-      "percentualeRecente": 45,
+      "percentualeRecente": 43,
       "perModo": [
         {
           "modo": "Classificata",
@@ -267,7 +267,7 @@ window.ML_PUBBLICO = {
           "s": 1
         }
       ],
-      "letto": "2026-12-03T18:20:13.399Z"
+      "letto": "2026-12-04T06:00:14.574Z"
     }
   }
 };
