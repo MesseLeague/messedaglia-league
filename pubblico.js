@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-04T18:30:14.389Z",
+  "aggiornato": "2026-12-05T16:10:14.572Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -37,9 +37,9 @@ window.ML_PUBBLICO = {
       "ruolo": "Anziano",
       "trofei": 13030,
       "record": 13033,
-      "partite": 6425,
+      "partite": 6426,
       "vittorie": 3412,
-      "sconfitte": 3013,
+      "sconfitte": 3014,
       "percentuale": 53.1,
       "treCorone": 853,
       "maxSfida": 3,
@@ -144,40 +144,45 @@ window.ML_PUBBLICO = {
         {
           "nome": "Royal Hogs",
           "slug": "evo_royal_hogs",
-          "volte": 27
+          "volte": 26
         },
         {
           "nome": "Archer Queen",
           "slug": "archer_queen",
-          "volte": 27
+          "volte": 26
         },
         {
           "nome": "Cannon",
           "slug": "evo_cannon",
-          "volte": 27
+          "volte": 26
         },
         {
           "nome": "Ice Spirit",
           "slug": "ice_spirit",
-          "volte": 27
+          "volte": 26
         },
         {
           "nome": "Earthquake",
           "slug": "earthquake",
-          "volte": 27
+          "volte": 26
         },
         {
           "nome": "Royal Delivery",
           "slug": "royal_delivery",
-          "volte": 27
+          "volte": 26
         },
         {
           "nome": "The Log",
           "slug": "the_log",
-          "volte": 27
+          "volte": 26
         }
       ],
       "forma": [
+        {
+          "r": "S",
+          "modo": "Evento",
+          "corone": "0-2"
+        },
         {
           "r": "S",
           "modo": "Classificata",
@@ -247,27 +252,22 @@ window.ML_PUBBLICO = {
           "r": "S",
           "modo": "Classificata",
           "corone": "1-3"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
         }
       ],
-      "percentualeRecente": 43,
+      "percentualeRecente": 40,
       "perModo": [
         {
           "modo": "Classificata",
-          "v": 8,
+          "v": 7,
           "s": 14
         },
         {
           "modo": "Evento",
           "v": 2,
-          "s": 1
+          "s": 2
         }
       ],
-      "letto": "2026-12-04T18:30:13.923Z"
+      "letto": "2026-12-05T16:10:14.280Z"
     }
   }
 };
