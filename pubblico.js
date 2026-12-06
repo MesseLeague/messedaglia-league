@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-05T16:10:14.572Z",
+  "aggiornato": "2026-12-06T21:10:17.202Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -37,9 +37,9 @@ window.ML_PUBBLICO = {
       "ruolo": "Anziano",
       "trofei": 13030,
       "record": 13033,
-      "partite": 6426,
+      "partite": 6429,
       "vittorie": 3412,
-      "sconfitte": 3014,
+      "sconfitte": 3017,
       "percentuale": 53.1,
       "treCorone": 853,
       "maxSfida": 3,
@@ -142,42 +142,57 @@ window.ML_PUBBLICO = {
           "volte": 29
         },
         {
-          "nome": "Royal Hogs",
-          "slug": "evo_royal_hogs",
-          "volte": 26
-        },
-        {
-          "nome": "Archer Queen",
-          "slug": "archer_queen",
-          "volte": 26
-        },
-        {
           "nome": "Cannon",
           "slug": "evo_cannon",
-          "volte": 26
-        },
-        {
-          "nome": "Ice Spirit",
-          "slug": "ice_spirit",
-          "volte": 26
-        },
-        {
-          "nome": "Earthquake",
-          "slug": "earthquake",
-          "volte": 26
-        },
-        {
-          "nome": "Royal Delivery",
-          "slug": "royal_delivery",
-          "volte": 26
+          "volte": 24
         },
         {
           "nome": "The Log",
           "slug": "the_log",
-          "volte": 26
+          "volte": 24
+        },
+        {
+          "nome": "Ice Spirit",
+          "slug": "ice_spirit",
+          "volte": 24
+        },
+        {
+          "nome": "Royal Hogs",
+          "slug": "evo_royal_hogs",
+          "volte": 23
+        },
+        {
+          "nome": "Archer Queen",
+          "slug": "archer_queen",
+          "volte": 23
+        },
+        {
+          "nome": "Earthquake",
+          "slug": "earthquake",
+          "volte": 23
+        },
+        {
+          "nome": "Royal Delivery",
+          "slug": "royal_delivery",
+          "volte": 23
         }
       ],
       "forma": [
+        {
+          "r": "S",
+          "modo": "Evento",
+          "corone": "0-1"
+        },
+        {
+          "r": "S",
+          "modo": "Evento",
+          "corone": "0-1"
+        },
+        {
+          "r": "S",
+          "modo": "Evento",
+          "corone": "0-3"
+        },
         {
           "r": "S",
           "modo": "Evento",
@@ -237,37 +252,22 @@ window.ML_PUBBLICO = {
           "r": "V",
           "modo": "Evento",
           "corone": "2-1"
-        },
-        {
-          "r": "V",
-          "modo": "Evento",
-          "corone": "3-2"
-        },
-        {
-          "r": "S",
-          "modo": "Evento",
-          "corone": "0-1"
-        },
-        {
-          "r": "S",
-          "modo": "Classificata",
-          "corone": "1-3"
         }
       ],
-      "percentualeRecente": 40,
+      "percentualeRecente": 33,
       "perModo": [
         {
           "modo": "Classificata",
           "v": 7,
-          "s": 14
+          "s": 11
         },
         {
           "modo": "Evento",
           "v": 2,
-          "s": 2
+          "s": 5
         }
       ],
-      "letto": "2026-12-05T16:10:14.280Z"
+      "letto": "2026-12-06T21:10:16.632Z"
     }
   }
 };
