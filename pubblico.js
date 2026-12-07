@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-07T20:00:23.446Z",
+  "aggiornato": "2026-12-07T21:10:13.627Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -37,9 +37,9 @@ window.ML_PUBBLICO = {
       "ruolo": "Anziano",
       "trofei": 13030,
       "record": 13033,
-      "partite": 6441,
-      "vittorie": 3419,
-      "sconfitte": 3022,
+      "partite": 6443,
+      "vittorie": 3420,
+      "sconfitte": 3023,
       "percentuale": 53.1,
       "treCorone": 854,
       "maxSfida": 3,
@@ -68,16 +68,16 @@ window.ML_PUBBLICO = {
         "medaglie": 0
       },
       "ultimaPosizione": null,
-      "carte": 123,
+      "carte": 124,
       "carte16": 15,
       "carte15": 25,
       "carte14": 52,
-      "livelloMedio": 13.3,
+      "livelloMedio": 13.2,
       "evoSbloccate": 29,
       "heroSbloccati": 7,
       "preferita": {
-        "nome": "Ram Rider",
-        "slug": "ram_rider"
+        "nome": "Lightning",
+        "slug": "lightning"
       },
       "mazzo": [
         {
@@ -139,7 +139,7 @@ window.ML_PUBBLICO = {
         {
           "nome": "Skeletons",
           "slug": "skeletons",
-          "volte": 28
+          "volte": 26
         },
         {
           "nome": "The Log",
@@ -149,35 +149,45 @@ window.ML_PUBBLICO = {
         {
           "nome": "Cannon",
           "slug": "evo_cannon",
-          "volte": 23
+          "volte": 22
         },
         {
           "nome": "Ice Spirit",
           "slug": "ice_spirit",
-          "volte": 23
+          "volte": 22
         },
         {
           "nome": "Royal Hogs",
           "slug": "evo_royal_hogs",
-          "volte": 19
+          "volte": 18
         },
         {
           "nome": "Archer Queen",
           "slug": "archer_queen",
-          "volte": 19
+          "volte": 18
         },
         {
           "nome": "Earthquake",
           "slug": "earthquake",
-          "volte": 19
+          "volte": 18
         },
         {
           "nome": "Royal Delivery",
           "slug": "royal_delivery",
-          "volte": 19
+          "volte": 18
         }
       ],
       "forma": [
+        {
+          "r": "S",
+          "modo": "Evento",
+          "corone": "0-1"
+        },
+        {
+          "r": "V",
+          "modo": "Evento",
+          "corone": "1-0"
+        },
         {
           "r": "V",
           "modo": "Evento",
@@ -242,32 +252,22 @@ window.ML_PUBBLICO = {
           "r": "S",
           "modo": "Evento",
           "corone": "0-1"
-        },
-        {
-          "r": "S",
-          "modo": "Evento",
-          "corone": "0-1"
-        },
-        {
-          "r": "S",
-          "modo": "Evento",
-          "corone": "0-3"
         }
       ],
-      "percentualeRecente": 40,
+      "percentualeRecente": 43,
       "perModo": [
         {
           "modo": "Classificata",
-          "v": 7,
-          "s": 10
+          "v": 6,
+          "s": 9
         },
         {
           "modo": "Evento",
-          "v": 3,
-          "s": 5
+          "v": 4,
+          "s": 6
         }
       ],
-      "letto": "2026-12-07T20:00:22.277Z"
+      "letto": "2026-12-07T21:10:13.144Z"
     }
   }
 };
