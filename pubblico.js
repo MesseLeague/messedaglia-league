@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-06T22:20:14.378Z",
+  "aggiornato": "2026-12-07T11:00:16.611Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -17,8 +17,8 @@ window.ML_PUBBLICO = {
       "pos": 1,
       "nome": "Blax13e",
       "soprannome": "Blax",
-      "lega": "champion",
-      "legaNome": "Campione",
+      "lega": "royal_champion",
+      "legaNome": "Campione Royale",
       "record": 13033,
       "trofei": 13030,
       "esito": "qual"
@@ -37,9 +37,9 @@ window.ML_PUBBLICO = {
       "ruolo": "Anziano",
       "trofei": 13030,
       "record": 13033,
-      "partite": 6433,
+      "partite": 6434,
       "vittorie": 3415,
-      "sconfitte": 3018,
+      "sconfitte": 3019,
       "percentuale": 53.1,
       "treCorone": 853,
       "maxSfida": 3,
@@ -51,20 +51,20 @@ window.ML_PUBBLICO = {
       "serie": 1,
       "stellaPunti": 12256,
       "lega": {
-        "nome": "Gran Campione",
-        "slug": "grand_champion",
+        "nome": "Maestro I",
+        "slug": "master_1",
         "medaglie": 0
       },
       "legaPosizione": null,
       "migliorLega": {
-        "nome": "Campione",
-        "slug": "champion",
+        "nome": "Campione Royale",
+        "slug": "royal_champion",
         "medaglie": 0
       },
       "migliorPosizione": null,
       "ultimaLega": {
-        "nome": "Campione",
-        "slug": "champion",
+        "nome": "Campione Royale",
+        "slug": "royal_champion",
         "medaglie": 0
       },
       "ultimaPosizione": null,
@@ -179,6 +179,11 @@ window.ML_PUBBLICO = {
       ],
       "forma": [
         {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "0-1"
+        },
+        {
           "r": "V",
           "modo": "Classificata",
           "corone": "1-0"
@@ -247,19 +252,14 @@ window.ML_PUBBLICO = {
           "r": "V",
           "modo": "Classificata",
           "corone": "1-0"
-        },
-        {
-          "r": "S",
-          "modo": "Classificata",
-          "corone": "0-1"
         }
       ],
       "percentualeRecente": 40,
       "perModo": [
         {
           "modo": "Classificata",
-          "v": 7,
-          "s": 8
+          "v": 6,
+          "s": 9
         },
         {
           "modo": "Evento",
@@ -267,7 +267,7 @@ window.ML_PUBBLICO = {
           "s": 6
         }
       ],
-      "letto": "2026-12-06T22:20:14.050Z"
+      "letto": "2026-12-07T11:00:15.980Z"
     }
   }
 };
