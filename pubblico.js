@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-07T12:10:20.004Z",
+  "aggiornato": "2026-12-07T20:00:23.446Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -37,19 +37,19 @@ window.ML_PUBBLICO = {
       "ruolo": "Anziano",
       "trofei": 13030,
       "record": 13033,
-      "partite": 6440,
-      "vittorie": 3418,
+      "partite": 6441,
+      "vittorie": 3419,
       "sconfitte": 3022,
       "percentuale": 53.1,
       "treCorone": 854,
       "maxSfida": 3,
       "tornei": 67,
-      "donazioni": 16417,
+      "donazioni": 16425,
       "anni": 4,
       "badge": 139,
       "maestrie": 122,
       "serie": 1,
-      "stellaPunti": 12256,
+      "stellaPunti": 12264,
       "lega": {
         "nome": "Maestro I",
         "slug": "master_1",
@@ -76,8 +76,8 @@ window.ML_PUBBLICO = {
       "evoSbloccate": 29,
       "heroSbloccati": 7,
       "preferita": {
-        "nome": "Archer Queen",
-        "slug": "archer_queen"
+        "nome": "Ram Rider",
+        "slug": "ram_rider"
       },
       "mazzo": [
         {
@@ -139,17 +139,7 @@ window.ML_PUBBLICO = {
         {
           "nome": "Skeletons",
           "slug": "skeletons",
-          "volte": 29
-        },
-        {
-          "nome": "Cannon",
-          "slug": "evo_cannon",
-          "volte": 24
-        },
-        {
-          "nome": "Ice Spirit",
-          "slug": "ice_spirit",
-          "volte": 24
+          "volte": 28
         },
         {
           "nome": "The Log",
@@ -157,27 +147,42 @@ window.ML_PUBBLICO = {
           "volte": 24
         },
         {
+          "nome": "Cannon",
+          "slug": "evo_cannon",
+          "volte": 23
+        },
+        {
+          "nome": "Ice Spirit",
+          "slug": "ice_spirit",
+          "volte": 23
+        },
+        {
           "nome": "Royal Hogs",
           "slug": "evo_royal_hogs",
-          "volte": 20
+          "volte": 19
         },
         {
           "nome": "Archer Queen",
           "slug": "archer_queen",
-          "volte": 20
+          "volte": 19
         },
         {
           "nome": "Earthquake",
           "slug": "earthquake",
-          "volte": 20
+          "volte": 19
         },
         {
           "nome": "Royal Delivery",
           "slug": "royal_delivery",
-          "volte": 20
+          "volte": 19
         }
       ],
       "forma": [
+        {
+          "r": "V",
+          "modo": "Evento",
+          "corone": "1-0"
+        },
         {
           "r": "S",
           "modo": "Classificata",
@@ -247,11 +252,6 @@ window.ML_PUBBLICO = {
           "r": "S",
           "modo": "Evento",
           "corone": "0-3"
-        },
-        {
-          "r": "S",
-          "modo": "Evento",
-          "corone": "0-2"
         }
       ],
       "percentualeRecente": 40,
@@ -259,15 +259,15 @@ window.ML_PUBBLICO = {
         {
           "modo": "Classificata",
           "v": 7,
-          "s": 11
+          "s": 10
         },
         {
           "modo": "Evento",
-          "v": 2,
+          "v": 3,
           "s": 5
         }
       ],
-      "letto": "2026-12-07T12:10:19.260Z"
+      "letto": "2026-12-07T20:00:22.277Z"
     }
   }
 };
