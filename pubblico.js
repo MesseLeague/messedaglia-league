@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-07T23:30:13.772Z",
+  "aggiornato": "2026-12-08T14:10:14.224Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -37,9 +37,9 @@ window.ML_PUBBLICO = {
       "ruolo": "Anziano",
       "trofei": 13030,
       "record": 13033,
-      "partite": 6450,
-      "vittorie": 3426,
-      "sconfitte": 3024,
+      "partite": 6452,
+      "vittorie": 3427,
+      "sconfitte": 3025,
       "percentuale": 53.1,
       "treCorone": 855,
       "maxSfida": 3,
@@ -76,8 +76,8 @@ window.ML_PUBBLICO = {
       "evoSbloccate": 30,
       "heroSbloccati": 7,
       "preferita": {
-        "nome": "Royal Giant",
-        "slug": "royal_giant"
+        "nome": "Royal Hogs",
+        "slug": "royal_hogs"
       },
       "mazzo": [
         {
@@ -179,6 +179,16 @@ window.ML_PUBBLICO = {
       ],
       "forma": [
         {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "1-3"
+        },
+        {
           "r": "S",
           "modo": "Evento",
           "corone": "0-1"
@@ -242,32 +252,22 @@ window.ML_PUBBLICO = {
           "r": "S",
           "modo": "Classificata",
           "corone": "1-2"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
         }
       ],
       "percentualeRecente": 50,
       "perModo": [
         {
-          "modo": "Evento",
-          "v": 6,
-          "s": 7
+          "modo": "Classificata",
+          "v": 9,
+          "s": 5
         },
         {
-          "modo": "Classificata",
-          "v": 8,
-          "s": 4
+          "modo": "Evento",
+          "v": 6,
+          "s": 5
         }
       ],
-      "letto": "2026-12-07T23:30:13.495Z"
+      "letto": "2026-12-08T14:10:13.918Z"
     }
   }
 };
