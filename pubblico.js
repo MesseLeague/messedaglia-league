@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-09T07:50:13.689Z",
+  "aggiornato": "2026-12-09T09:10:14.192Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -37,10 +37,10 @@ window.ML_PUBBLICO = {
       "ruolo": "Anziano",
       "trofei": 13114,
       "record": 13114,
-      "partite": 6463,
-      "vittorie": 3435,
+      "partite": 6464,
+      "vittorie": 3436,
       "sconfitte": 3028,
-      "percentuale": 53.1,
+      "percentuale": 53.2,
       "treCorone": 857,
       "maxSfida": 3,
       "tornei": 67,
@@ -73,11 +73,11 @@ window.ML_PUBBLICO = {
       "carte15": 25,
       "carte14": 55,
       "livelloMedio": 13.3,
-      "evoSbloccate": 30,
+      "evoSbloccate": 31,
       "heroSbloccati": 7,
       "preferita": {
-        "nome": "Hog Rider",
-        "slug": "hog_rider"
+        "nome": "Cannon",
+        "slug": "cannon"
       },
       "mazzo": [
         {
@@ -88,7 +88,7 @@ window.ML_PUBBLICO = {
         },
         {
           "nome": "Archer Queen",
-          "slug": "archer_queen",
+          "slug": "evo_archer_queen",
           "costo": 5,
           "livello": 16
         },
@@ -147,23 +147,18 @@ window.ML_PUBBLICO = {
           "volte": 24
         },
         {
-          "nome": "Cannon",
-          "slug": "evo_cannon",
-          "volte": 22
-        },
-        {
           "nome": "Ice Spirit",
           "slug": "ice_spirit",
           "volte": 22
         },
         {
-          "nome": "Royal Hogs",
-          "slug": "evo_royal_hogs",
-          "volte": 19
+          "nome": "Cannon",
+          "slug": "evo_cannon",
+          "volte": 21
         },
         {
-          "nome": "Archer Queen",
-          "slug": "archer_queen",
+          "nome": "Royal Hogs",
+          "slug": "evo_royal_hogs",
           "volte": 19
         },
         {
@@ -175,9 +170,19 @@ window.ML_PUBBLICO = {
           "nome": "Royal Delivery",
           "slug": "royal_delivery",
           "volte": 19
+        },
+        {
+          "nome": "Archer Queen",
+          "slug": "archer_queen",
+          "volte": 18
         }
       ],
       "forma": [
+        {
+          "r": "V",
+          "modo": "Evento",
+          "corone": "1-0"
+        },
         {
           "r": "V",
           "modo": "Classificata",
@@ -247,24 +252,19 @@ window.ML_PUBBLICO = {
           "r": "S",
           "modo": "Evento",
           "corone": "0-1"
-        },
-        {
-          "r": "V",
-          "modo": "Evento",
-          "corone": "3-0"
         }
       ],
-      "percentualeRecente": 67,
+      "percentualeRecente": 70,
       "perModo": [
         {
-          "modo": "Classificata",
-          "v": 9,
-          "s": 2
+          "modo": "Evento",
+          "v": 7,
+          "s": 5
         },
         {
-          "modo": "Evento",
-          "v": 6,
-          "s": 5
+          "modo": "Classificata",
+          "v": 8,
+          "s": 2
         },
         {
           "modo": "Scalata",
@@ -272,7 +272,7 @@ window.ML_PUBBLICO = {
           "s": 0
         }
       ],
-      "letto": "2026-12-09T07:50:13.507Z"
+      "letto": "2026-12-09T09:10:13.846Z"
     }
   }
 };
