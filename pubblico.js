@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-09T14:40:15.985Z",
+  "aggiornato": "2026-12-09T15:50:14.949Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -37,8 +37,8 @@ window.ML_PUBBLICO = {
       "ruolo": "Anziano",
       "trofei": 13206,
       "record": 13206,
-      "partite": 6474,
-      "vittorie": 3445,
+      "partite": 6476,
+      "vittorie": 3447,
       "sconfitte": 3029,
       "percentuale": 53.2,
       "treCorone": 858,
@@ -49,10 +49,10 @@ window.ML_PUBBLICO = {
       "badge": 139,
       "maestrie": 122,
       "serie": 7,
-      "stellaPunti": 4672,
+      "stellaPunti": 5472,
       "lega": {
-        "nome": "Maestro II",
-        "slug": "master_2",
+        "nome": "Maestro III",
+        "slug": "master_3",
         "medaglie": 0
       },
       "legaPosizione": null,
@@ -167,17 +167,27 @@ window.ML_PUBBLICO = {
           "volte": 23
         },
         {
-          "nome": "Cannon",
-          "slug": "evo_cannon",
-          "volte": 15
+          "nome": "Archer Queen",
+          "slug": "evo_archer_queen",
+          "volte": 13
         },
         {
-          "nome": "Archer Queen",
-          "slug": "archer_queen",
-          "volte": 12
+          "nome": "Cannon",
+          "slug": "cannon",
+          "volte": 13
         }
       ],
       "forma": [
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
         {
           "r": "V",
           "modo": "Classificata",
@@ -242,37 +252,27 @@ window.ML_PUBBLICO = {
           "r": "V",
           "modo": "Evento",
           "corone": "3-0"
-        },
-        {
-          "r": "V",
-          "modo": "Evento",
-          "corone": "3-0"
-        },
-        {
-          "r": "S",
-          "modo": "Evento",
-          "corone": "0-3"
         }
       ],
       "percentualeRecente": 80,
       "perModo": [
         {
           "modo": "Classificata",
-          "v": 10,
-          "s": 2
-        },
-        {
-          "modo": "Evento",
-          "v": 3,
-          "s": 4
+          "v": 12,
+          "s": 1
         },
         {
           "modo": "Scalata",
           "v": 6,
           "s": 0
+        },
+        {
+          "modo": "Evento",
+          "v": 3,
+          "s": 3
         }
       ],
-      "letto": "2026-12-09T14:40:14.999Z"
+      "letto": "2026-12-09T15:50:14.614Z"
     }
   }
 };
