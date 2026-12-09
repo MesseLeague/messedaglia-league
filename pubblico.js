@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-09T09:10:14.192Z",
+  "aggiornato": "2026-12-09T10:10:16.801Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -49,7 +49,7 @@ window.ML_PUBBLICO = {
       "badge": 139,
       "maestrie": 122,
       "serie": 4,
-      "stellaPunti": 1472,
+      "stellaPunti": 4672,
       "lega": {
         "nome": "Maestro II",
         "slug": "master_2",
@@ -272,7 +272,7 @@ window.ML_PUBBLICO = {
           "s": 0
         }
       ],
-      "letto": "2026-12-09T09:10:13.846Z"
+      "letto": "2026-12-09T10:10:16.397Z"
     }
   }
 };
