@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-09T19:30:14.364Z",
+  "aggiornato": "2026-12-09T20:40:15.248Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -169,15 +169,20 @@ window.ML_PUBBLICO = {
         {
           "nome": "Archer Queen",
           "slug": "evo_archer_queen",
-          "volte": 14
+          "volte": 15
         },
         {
           "nome": "Cannon",
           "slug": "cannon",
-          "volte": 14
+          "volte": 15
         }
       ],
       "forma": [
+        {
+          "r": "V",
+          "modo": "Amichevole",
+          "corone": "1-0"
+        },
         {
           "r": "S",
           "modo": "Amichevole",
@@ -247,18 +252,13 @@ window.ML_PUBBLICO = {
           "r": "V",
           "modo": "Evento",
           "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
         }
       ],
       "percentualeRecente": 77,
       "perModo": [
         {
           "modo": "Classificata",
-          "v": 11,
+          "v": 10,
           "s": 1
         },
         {
@@ -273,11 +273,11 @@ window.ML_PUBBLICO = {
         },
         {
           "modo": "Amichevole",
-          "v": 0,
+          "v": 1,
           "s": 1
         }
       ],
-      "letto": "2026-12-09T19:30:14.106Z"
+      "letto": "2026-12-09T20:40:14.939Z"
     }
   }
 };
