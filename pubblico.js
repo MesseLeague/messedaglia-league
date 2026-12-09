@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-09T15:50:14.949Z",
+  "aggiornato": "2026-12-09T19:30:14.364Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -142,13 +142,13 @@ window.ML_PUBBLICO = {
           "volte": 28
         },
         {
-          "nome": "Ice Spirit",
-          "slug": "ice_spirit",
+          "nome": "The Log",
+          "slug": "the_log",
           "volte": 26
         },
         {
-          "nome": "The Log",
-          "slug": "the_log",
+          "nome": "Ice Spirit",
+          "slug": "ice_spirit",
           "volte": 26
         },
         {
@@ -169,15 +169,20 @@ window.ML_PUBBLICO = {
         {
           "nome": "Archer Queen",
           "slug": "evo_archer_queen",
-          "volte": 13
+          "volte": 14
         },
         {
           "nome": "Cannon",
           "slug": "cannon",
-          "volte": 13
+          "volte": 14
         }
       ],
       "forma": [
+        {
+          "r": "S",
+          "modo": "Amichevole",
+          "corone": "0-1"
+        },
         {
           "r": "V",
           "modo": "Classificata",
@@ -247,18 +252,13 @@ window.ML_PUBBLICO = {
           "r": "V",
           "modo": "Classificata",
           "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Evento",
-          "corone": "3-0"
         }
       ],
-      "percentualeRecente": 80,
+      "percentualeRecente": 77,
       "perModo": [
         {
           "modo": "Classificata",
-          "v": 12,
+          "v": 11,
           "s": 1
         },
         {
@@ -270,9 +270,14 @@ window.ML_PUBBLICO = {
           "modo": "Evento",
           "v": 3,
           "s": 3
+        },
+        {
+          "modo": "Amichevole",
+          "v": 0,
+          "s": 1
         }
       ],
-      "letto": "2026-12-09T15:50:14.614Z"
+      "letto": "2026-12-09T19:30:14.106Z"
     }
   }
 };
