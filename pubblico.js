@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-09T13:30:14.305Z",
+  "aggiornato": "2026-12-09T14:40:15.985Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -35,20 +35,20 @@ window.ML_PUBBLICO = {
       "livello": 63,
       "clan": "REAL PARADISE™®",
       "ruolo": "Anziano",
-      "trofei": 13177,
-      "record": 13177,
-      "partite": 6466,
-      "vittorie": 3438,
-      "sconfitte": 3028,
+      "trofei": 13206,
+      "record": 13206,
+      "partite": 6474,
+      "vittorie": 3445,
+      "sconfitte": 3029,
       "percentuale": 53.2,
-      "treCorone": 857,
+      "treCorone": 858,
       "maxSfida": 3,
       "tornei": 67,
       "donazioni": 16433,
       "anni": 4,
       "badge": 139,
       "maestrie": 122,
-      "serie": 6,
+      "serie": 7,
       "stellaPunti": 4672,
       "lega": {
         "nome": "Maestro II",
@@ -137,49 +137,84 @@ window.ML_PUBBLICO = {
       },
       "piuUsate": [
         {
-          "nome": "The Log",
-          "slug": "the_log",
-          "volte": 24
-        },
-        {
           "nome": "Skeletons",
           "slug": "skeletons",
-          "volte": 24
+          "volte": 28
         },
         {
           "nome": "Ice Spirit",
           "slug": "ice_spirit",
-          "volte": 22
+          "volte": 26
+        },
+        {
+          "nome": "The Log",
+          "slug": "the_log",
+          "volte": 26
         },
         {
           "nome": "Earthquake",
           "slug": "earthquake",
-          "volte": 19
+          "volte": 23
         },
         {
           "nome": "Royal Hogs",
           "slug": "evo_royal_hogs",
-          "volte": 19
+          "volte": 23
         },
         {
           "nome": "Royal Delivery",
           "slug": "royal_delivery",
-          "volte": 19
+          "volte": 23
         },
         {
           "nome": "Cannon",
           "slug": "evo_cannon",
-          "volte": 18
+          "volte": 15
         },
         {
           "nome": "Archer Queen",
           "slug": "archer_queen",
-          "volte": 15
+          "volte": 12
         }
       ],
       "forma": [
         {
           "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "1-2"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "2-1"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "3-0"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
+          "r": "V",
           "modo": "Scalata",
           "corone": "1-0"
         },
@@ -217,54 +252,19 @@ window.ML_PUBBLICO = {
           "r": "S",
           "modo": "Evento",
           "corone": "0-3"
-        },
-        {
-          "r": "S",
-          "modo": "Evento",
-          "corone": "0-3"
-        },
-        {
-          "r": "S",
-          "modo": "Evento",
-          "corone": "0-3"
-        },
-        {
-          "r": "V",
-          "modo": "Scalata",
-          "corone": "2-0"
-        },
-        {
-          "r": "V",
-          "modo": "Scalata",
-          "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Scalata",
-          "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
         }
       ],
-      "percentualeRecente": 73,
+      "percentualeRecente": 80,
       "perModo": [
         {
-          "modo": "Evento",
-          "v": 5,
-          "s": 5
+          "modo": "Classificata",
+          "v": 10,
+          "s": 2
         },
         {
-          "modo": "Classificata",
-          "v": 8,
-          "s": 1
+          "modo": "Evento",
+          "v": 3,
+          "s": 4
         },
         {
           "modo": "Scalata",
@@ -272,7 +272,7 @@ window.ML_PUBBLICO = {
           "s": 0
         }
       ],
-      "letto": "2026-12-09T13:30:13.970Z"
+      "letto": "2026-12-09T14:40:14.999Z"
     }
   }
 };
