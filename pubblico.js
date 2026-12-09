@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-09T06:40:14.443Z",
+  "aggiornato": "2026-12-09T07:50:13.689Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -37,11 +37,11 @@ window.ML_PUBBLICO = {
       "ruolo": "Anziano",
       "trofei": 13114,
       "record": 13114,
-      "partite": 6461,
-      "vittorie": 3433,
+      "partite": 6463,
+      "vittorie": 3435,
       "sconfitte": 3028,
       "percentuale": 53.1,
-      "treCorone": 856,
+      "treCorone": 857,
       "maxSfida": 3,
       "tornei": 67,
       "donazioni": 16433,
@@ -137,13 +137,13 @@ window.ML_PUBBLICO = {
       },
       "piuUsate": [
         {
-          "nome": "The Log",
-          "slug": "the_log",
+          "nome": "Skeletons",
+          "slug": "skeletons",
           "volte": 24
         },
         {
-          "nome": "Skeletons",
-          "slug": "skeletons",
+          "nome": "The Log",
+          "slug": "the_log",
           "volte": 24
         },
         {
@@ -178,6 +178,16 @@ window.ML_PUBBLICO = {
         }
       ],
       "forma": [
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
+          "r": "V",
+          "modo": "Evento",
+          "corone": "3-0"
+        },
         {
           "r": "V",
           "modo": "Evento",
@@ -242,16 +252,6 @@ window.ML_PUBBLICO = {
           "r": "V",
           "modo": "Evento",
           "corone": "3-0"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
         }
       ],
       "percentualeRecente": 67,
@@ -259,11 +259,11 @@ window.ML_PUBBLICO = {
         {
           "modo": "Classificata",
           "v": 9,
-          "s": 3
+          "s": 2
         },
         {
           "modo": "Evento",
-          "v": 5,
+          "v": 6,
           "s": 5
         },
         {
@@ -272,7 +272,7 @@ window.ML_PUBBLICO = {
           "s": 0
         }
       ],
-      "letto": "2026-12-09T06:40:14.205Z"
+      "letto": "2026-12-09T07:50:13.507Z"
     }
   }
 };
