@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-09T10:10:16.801Z",
+  "aggiornato": "2026-12-09T13:20:14.425Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -35,10 +35,10 @@ window.ML_PUBBLICO = {
       "livello": 63,
       "clan": "REAL PARADISE™®",
       "ruolo": "Anziano",
-      "trofei": 13114,
-      "record": 13114,
-      "partite": 6464,
-      "vittorie": 3436,
+      "trofei": 13177,
+      "record": 13177,
+      "partite": 6466,
+      "vittorie": 3438,
       "sconfitte": 3028,
       "percentuale": 53.2,
       "treCorone": 857,
@@ -48,7 +48,7 @@ window.ML_PUBBLICO = {
       "anni": 4,
       "badge": 139,
       "maestrie": 122,
-      "serie": 4,
+      "serie": 6,
       "stellaPunti": 4672,
       "lega": {
         "nome": "Maestro II",
@@ -76,10 +76,16 @@ window.ML_PUBBLICO = {
       "evoSbloccate": 31,
       "heroSbloccati": 7,
       "preferita": {
-        "nome": "Cannon",
-        "slug": "cannon"
+        "nome": "Royal Hogs",
+        "slug": "royal_hogs"
       },
       "mazzo": [
+        {
+          "nome": "Earthquake",
+          "slug": "earthquake",
+          "costo": 3,
+          "livello": 16
+        },
         {
           "nome": "Royal Hogs",
           "slug": "evo_royal_hogs",
@@ -93,20 +99,14 @@ window.ML_PUBBLICO = {
           "livello": 16
         },
         {
-          "nome": "Cannon",
-          "slug": "evo_cannon",
-          "costo": 3,
-          "livello": 16
-        },
-        {
           "nome": "The Log",
           "slug": "the_log",
           "costo": 2,
           "livello": 16
         },
         {
-          "nome": "Earthquake",
-          "slug": "earthquake",
+          "nome": "Cannon",
+          "slug": "evo_cannon",
           "costo": 3,
           "livello": 16
         },
@@ -137,13 +137,13 @@ window.ML_PUBBLICO = {
       },
       "piuUsate": [
         {
-          "nome": "Skeletons",
-          "slug": "skeletons",
+          "nome": "The Log",
+          "slug": "the_log",
           "volte": 24
         },
         {
-          "nome": "The Log",
-          "slug": "the_log",
+          "nome": "Skeletons",
+          "slug": "skeletons",
           "volte": 24
         },
         {
@@ -152,18 +152,13 @@ window.ML_PUBBLICO = {
           "volte": 22
         },
         {
-          "nome": "Cannon",
-          "slug": "evo_cannon",
-          "volte": 21
+          "nome": "Earthquake",
+          "slug": "earthquake",
+          "volte": 19
         },
         {
           "nome": "Royal Hogs",
           "slug": "evo_royal_hogs",
-          "volte": 19
-        },
-        {
-          "nome": "Earthquake",
-          "slug": "earthquake",
           "volte": 19
         },
         {
@@ -172,12 +167,32 @@ window.ML_PUBBLICO = {
           "volte": 19
         },
         {
+          "nome": "Cannon",
+          "slug": "evo_cannon",
+          "volte": 18
+        },
+        {
           "nome": "Archer Queen",
           "slug": "archer_queen",
-          "volte": 18
+          "volte": 15
         }
       ],
       "forma": [
+        {
+          "r": "V",
+          "modo": "Scalata",
+          "corone": "1-0"
+        },
+        {
+          "r": "V",
+          "modo": "Scalata",
+          "corone": "1-0"
+        },
+        {
+          "r": "V",
+          "modo": "Scalata",
+          "corone": "1-0"
+        },
         {
           "r": "V",
           "modo": "Evento",
@@ -237,42 +252,27 @@ window.ML_PUBBLICO = {
           "r": "V",
           "modo": "Classificata",
           "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
-        },
-        {
-          "r": "S",
-          "modo": "Classificata",
-          "corone": "1-3"
-        },
-        {
-          "r": "S",
-          "modo": "Evento",
-          "corone": "0-1"
         }
       ],
-      "percentualeRecente": 70,
+      "percentualeRecente": 73,
       "perModo": [
         {
           "modo": "Evento",
-          "v": 7,
+          "v": 5,
           "s": 5
         },
         {
           "modo": "Classificata",
           "v": 8,
-          "s": 2
+          "s": 1
         },
         {
           "modo": "Scalata",
-          "v": 3,
+          "v": 6,
           "s": 0
         }
       ],
-      "letto": "2026-12-09T10:10:16.397Z"
+      "letto": "2026-12-09T13:20:14.147Z"
     }
   }
 };
