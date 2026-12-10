@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-10T13:10:15.635Z",
+  "aggiornato": "2026-12-10T13:30:14.051Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -19,8 +19,8 @@ window.ML_PUBBLICO = {
       "soprannome": "Blax",
       "lega": "royal_champion",
       "legaNome": "Campione Royale",
-      "record": 13436,
-      "trofei": 13436,
+      "record": 13526,
+      "trofei": 13526,
       "esito": "qual"
     }
   ],
@@ -35,11 +35,11 @@ window.ML_PUBBLICO = {
       "livello": 63,
       "clan": "REAL PARADISE™®",
       "ruolo": "Anziano",
-      "trofei": 13436,
-      "record": 13436,
-      "partite": 6486,
-      "vittorie": 3456,
-      "sconfitte": 3030,
+      "trofei": 13526,
+      "record": 13526,
+      "partite": 6491,
+      "vittorie": 3460,
+      "sconfitte": 3031,
       "percentuale": 53.3,
       "treCorone": 858,
       "maxSfida": 3,
@@ -48,8 +48,8 @@ window.ML_PUBBLICO = {
       "anni": 4,
       "badge": 139,
       "maestrie": 122,
-      "serie": 9,
-      "stellaPunti": 7072,
+      "serie": 4,
+      "stellaPunti": 9072,
       "lega": {
         "nome": "Maestro III",
         "slug": "master_3",
@@ -71,7 +71,7 @@ window.ML_PUBBLICO = {
       "carte": 124,
       "carte16": 15,
       "carte15": 25,
-      "carte14": 55,
+      "carte14": 56,
       "livelloMedio": 13.3,
       "evoSbloccate": 31,
       "heroSbloccati": 7,
@@ -137,47 +137,77 @@ window.ML_PUBBLICO = {
       },
       "piuUsate": [
         {
-          "nome": "The Log",
-          "slug": "the_log",
-          "volte": 29
-        },
-        {
-          "nome": "Ice Spirit",
-          "slug": "ice_spirit",
-          "volte": 29
-        },
-        {
-          "nome": "Skeletons",
-          "slug": "skeletons",
-          "volte": 29
-        },
-        {
           "nome": "Earthquake",
           "slug": "earthquake",
-          "volte": 26
+          "volte": 30
         },
         {
           "nome": "Royal Hogs",
           "slug": "evo_royal_hogs",
-          "volte": 26
-        },
-        {
-          "nome": "Royal Delivery",
-          "slug": "royal_delivery",
-          "volte": 26
+          "volte": 30
         },
         {
           "nome": "Archer Queen",
           "slug": "evo_archer_queen",
-          "volte": 25
+          "volte": 30
+        },
+        {
+          "nome": "Ice Spirit",
+          "slug": "ice_spirit",
+          "volte": 30
         },
         {
           "nome": "Cannon",
           "slug": "cannon",
-          "volte": 25
+          "volte": 30
+        },
+        {
+          "nome": "Skeletons",
+          "slug": "skeletons",
+          "volte": 30
+        },
+        {
+          "nome": "Royal Delivery",
+          "slug": "royal_delivery",
+          "volte": 30
+        },
+        {
+          "nome": "The Log",
+          "slug": "the_log",
+          "volte": 30
         }
       ],
       "forma": [
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
+          "r": "V",
+          "modo": "Scalata",
+          "corone": "1-0"
+        },
+        {
+          "r": "V",
+          "modo": "Scalata",
+          "corone": "1-0"
+        },
+        {
+          "r": "V",
+          "modo": "Scalata",
+          "corone": "1-0"
+        },
+        {
+          "r": "V",
+          "modo": "Scalata",
+          "corone": "1-0"
+        },
+        {
+          "r": "S",
+          "modo": "Scalata",
+          "corone": "1-2"
+        },
         {
           "r": "V",
           "modo": "Scalata",
@@ -222,62 +252,27 @@ window.ML_PUBBLICO = {
           "r": "V",
           "modo": "Scalata",
           "corone": "1-0"
-        },
-        {
-          "r": "S",
-          "modo": "Scalata",
-          "corone": "0-1"
-        },
-        {
-          "r": "V",
-          "modo": "Amichevole",
-          "corone": "1-0"
-        },
-        {
-          "r": "S",
-          "modo": "Amichevole",
-          "corone": "0-1"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
         }
       ],
-      "percentualeRecente": 83,
+      "percentualeRecente": 87,
       "perModo": [
         {
           "modo": "Scalata",
-          "v": 12,
-          "s": 1
+          "v": 13,
+          "s": 2
         },
         {
           "modo": "Classificata",
-          "v": 8,
+          "v": 7,
           "s": 1
         },
         {
           "modo": "Amichevole",
           "v": 1,
           "s": 1
-        },
-        {
-          "modo": "Evento",
-          "v": 1,
-          "s": 0
         }
       ],
-      "letto": "2026-12-10T13:10:15.354Z"
+      "letto": "2026-12-10T13:30:13.828Z"
     }
   }
 };
