@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-09T23:10:13.995Z",
+  "aggiornato": "2026-12-10T06:20:16.492Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -19,8 +19,8 @@ window.ML_PUBBLICO = {
       "soprannome": "Blax",
       "lega": "royal_champion",
       "legaNome": "Campione Royale",
-      "record": 13290,
-      "trofei": 13290,
+      "record": 13320,
+      "trofei": 13320,
       "esito": "qual"
     }
   ],
@@ -35,12 +35,12 @@ window.ML_PUBBLICO = {
       "livello": 63,
       "clan": "REAL PARADISE™®",
       "ruolo": "Anziano",
-      "trofei": 13290,
-      "record": 13290,
-      "partite": 6481,
-      "vittorie": 3451,
+      "trofei": 13320,
+      "record": 13320,
+      "partite": 6482,
+      "vittorie": 3452,
       "sconfitte": 3030,
-      "percentuale": 53.2,
+      "percentuale": 53.3,
       "treCorone": 858,
       "maxSfida": 3,
       "tornei": 67,
@@ -48,7 +48,7 @@ window.ML_PUBBLICO = {
       "anni": 4,
       "badge": 139,
       "maestrie": 122,
-      "serie": 4,
+      "serie": 5,
       "stellaPunti": 5472,
       "lega": {
         "nome": "Maestro III",
@@ -169,15 +169,20 @@ window.ML_PUBBLICO = {
         {
           "nome": "Archer Queen",
           "slug": "evo_archer_queen",
-          "volte": 20
+          "volte": 21
         },
         {
           "nome": "Cannon",
           "slug": "cannon",
-          "volte": 20
+          "volte": 21
         }
       ],
       "forma": [
+        {
+          "r": "V",
+          "modo": "Scalata",
+          "corone": "2-1"
+        },
         {
           "r": "V",
           "modo": "Scalata",
@@ -247,11 +252,6 @@ window.ML_PUBBLICO = {
           "r": "V",
           "modo": "Classificata",
           "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "3-0"
         }
       ],
       "percentualeRecente": 80,
@@ -263,13 +263,13 @@ window.ML_PUBBLICO = {
         },
         {
           "modo": "Scalata",
-          "v": 7,
+          "v": 8,
           "s": 1
         },
         {
           "modo": "Evento",
           "v": 3,
-          "s": 2
+          "s": 1
         },
         {
           "modo": "Amichevole",
@@ -277,7 +277,7 @@ window.ML_PUBBLICO = {
           "s": 1
         }
       ],
-      "letto": "2026-12-09T23:10:13.673Z"
+      "letto": "2026-12-10T06:20:15.858Z"
     }
   }
 };
