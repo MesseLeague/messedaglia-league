@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-10T06:40:14.211Z",
+  "aggiornato": "2026-12-10T13:10:15.635Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -19,8 +19,8 @@ window.ML_PUBBLICO = {
       "soprannome": "Blax",
       "lega": "royal_champion",
       "legaNome": "Campione Royale",
-      "record": 13407,
-      "trofei": 13407,
+      "record": 13436,
+      "trofei": 13436,
       "esito": "qual"
     }
   ],
@@ -35,10 +35,10 @@ window.ML_PUBBLICO = {
       "livello": 63,
       "clan": "REAL PARADISE™®",
       "ruolo": "Anziano",
-      "trofei": 13407,
-      "record": 13407,
-      "partite": 6485,
-      "vittorie": 3455,
+      "trofei": 13436,
+      "record": 13436,
+      "partite": 6486,
+      "vittorie": 3456,
       "sconfitte": 3030,
       "percentuale": 53.3,
       "treCorone": 858,
@@ -48,7 +48,7 @@ window.ML_PUBBLICO = {
       "anni": 4,
       "badge": 139,
       "maestrie": 122,
-      "serie": 8,
+      "serie": 9,
       "stellaPunti": 7072,
       "lega": {
         "nome": "Maestro III",
@@ -139,45 +139,50 @@ window.ML_PUBBLICO = {
         {
           "nome": "The Log",
           "slug": "the_log",
-          "volte": 28
+          "volte": 29
         },
         {
           "nome": "Ice Spirit",
           "slug": "ice_spirit",
-          "volte": 28
+          "volte": 29
         },
         {
           "nome": "Skeletons",
           "slug": "skeletons",
-          "volte": 28
+          "volte": 29
         },
         {
           "nome": "Earthquake",
           "slug": "earthquake",
-          "volte": 25
+          "volte": 26
         },
         {
           "nome": "Royal Hogs",
           "slug": "evo_royal_hogs",
-          "volte": 25
+          "volte": 26
         },
         {
           "nome": "Royal Delivery",
           "slug": "royal_delivery",
-          "volte": 25
+          "volte": 26
         },
         {
           "nome": "Archer Queen",
           "slug": "evo_archer_queen",
-          "volte": 24
+          "volte": 25
         },
         {
           "nome": "Cannon",
           "slug": "cannon",
-          "volte": 24
+          "volte": 25
         }
       ],
       "forma": [
+        {
+          "r": "V",
+          "modo": "Scalata",
+          "corone": "1-0"
+        },
         {
           "r": "V",
           "modo": "Scalata",
@@ -247,23 +252,18 @@ window.ML_PUBBLICO = {
           "r": "V",
           "modo": "Classificata",
           "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
         }
       ],
-      "percentualeRecente": 80,
+      "percentualeRecente": 83,
       "perModo": [
         {
           "modo": "Scalata",
-          "v": 11,
+          "v": 12,
           "s": 1
         },
         {
           "modo": "Classificata",
-          "v": 9,
+          "v": 8,
           "s": 1
         },
         {
@@ -277,7 +277,7 @@ window.ML_PUBBLICO = {
           "s": 0
         }
       ],
-      "letto": "2026-12-10T06:40:14.019Z"
+      "letto": "2026-12-10T13:10:15.354Z"
     }
   }
 };
