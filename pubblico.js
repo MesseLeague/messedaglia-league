@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-10T13:30:14.051Z",
+  "aggiornato": "2026-12-10T14:30:18.615Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -37,9 +37,9 @@ window.ML_PUBBLICO = {
       "ruolo": "Anziano",
       "trofei": 13526,
       "record": 13526,
-      "partite": 6491,
-      "vittorie": 3460,
-      "sconfitte": 3031,
+      "partite": 6494,
+      "vittorie": 3462,
+      "sconfitte": 3032,
       "percentuale": 53.3,
       "treCorone": 858,
       "maxSfida": 3,
@@ -179,6 +179,16 @@ window.ML_PUBBLICO = {
       ],
       "forma": [
         {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "0-1"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
           "r": "V",
           "modo": "Classificata",
           "corone": "1-0"
@@ -242,19 +252,9 @@ window.ML_PUBBLICO = {
           "r": "V",
           "modo": "Scalata",
           "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Scalata",
-          "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Scalata",
-          "corone": "1-0"
         }
       ],
-      "percentualeRecente": 87,
+      "percentualeRecente": 83,
       "perModo": [
         {
           "modo": "Scalata",
@@ -263,8 +263,8 @@ window.ML_PUBBLICO = {
         },
         {
           "modo": "Classificata",
-          "v": 7,
-          "s": 1
+          "v": 6,
+          "s": 2
         },
         {
           "modo": "Amichevole",
@@ -272,7 +272,7 @@ window.ML_PUBBLICO = {
           "s": 1
         }
       ],
-      "letto": "2026-12-10T13:30:13.828Z"
+      "letto": "2026-12-10T14:30:18.113Z"
     }
   }
 };
