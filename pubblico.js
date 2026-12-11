@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-11T06:20:18.660Z",
+  "aggiornato": "2026-12-11T07:30:13.054Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -37,9 +37,9 @@ window.ML_PUBBLICO = {
       "ruolo": "Anziano",
       "trofei": 13526,
       "record": 13526,
-      "partite": 6499,
+      "partite": 6501,
       "vittorie": 3465,
-      "sconfitte": 3034,
+      "sconfitte": 3036,
       "percentuale": 53.3,
       "treCorone": 858,
       "maxSfida": 3,
@@ -49,7 +49,7 @@ window.ML_PUBBLICO = {
       "badge": 139,
       "maestrie": 122,
       "serie": 4,
-      "stellaPunti": 9072,
+      "stellaPunti": 11072,
       "lega": {
         "nome": "Maestro III",
         "slug": "master_3",
@@ -71,7 +71,7 @@ window.ML_PUBBLICO = {
       "carte": 124,
       "carte16": 15,
       "carte15": 25,
-      "carte14": 56,
+      "carte14": 57,
       "livelloMedio": 13.3,
       "evoSbloccate": 31,
       "heroSbloccati": 7,
@@ -179,6 +179,16 @@ window.ML_PUBBLICO = {
       ],
       "forma": [
         {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "0-1"
+        },
+        {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "0-1"
+        },
+        {
           "r": "V",
           "modo": "Classificata",
           "corone": "1-0"
@@ -242,29 +252,19 @@ window.ML_PUBBLICO = {
           "r": "V",
           "modo": "Classificata",
           "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Scalata",
-          "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Scalata",
-          "corone": "1-0"
         }
       ],
-      "percentualeRecente": 63,
+      "percentualeRecente": 60,
       "perModo": [
         {
           "modo": "Scalata",
-          "v": 11,
+          "v": 9,
           "s": 1
         },
         {
           "modo": "Classificata",
           "v": 5,
-          "s": 2
+          "s": 4
         },
         {
           "modo": "Amichevole",
@@ -277,7 +277,7 @@ window.ML_PUBBLICO = {
           "s": 1
         }
       ],
-      "letto": "2026-12-11T06:20:18.260Z"
+      "letto": "2026-12-11T07:30:12.618Z"
     }
   }
 };
