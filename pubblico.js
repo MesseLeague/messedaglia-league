@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-11T07:30:13.054Z",
+  "aggiornato": "2026-12-11T13:10:13.932Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -37,9 +37,9 @@ window.ML_PUBBLICO = {
       "ruolo": "Anziano",
       "trofei": 13526,
       "record": 13526,
-      "partite": 6501,
+      "partite": 6502,
       "vittorie": 3465,
-      "sconfitte": 3036,
+      "sconfitte": 3037,
       "percentuale": 53.3,
       "treCorone": 858,
       "maxSfida": 3,
@@ -142,8 +142,8 @@ window.ML_PUBBLICO = {
           "volte": 27
         },
         {
-          "nome": "Earthquake",
-          "slug": "earthquake",
+          "nome": "Cannon",
+          "slug": "cannon",
           "volte": 26
         },
         {
@@ -157,8 +157,8 @@ window.ML_PUBBLICO = {
           "volte": 26
         },
         {
-          "nome": "Cannon",
-          "slug": "cannon",
+          "nome": "Earthquake",
+          "slug": "earthquake",
           "volte": 26
         },
         {
@@ -178,6 +178,11 @@ window.ML_PUBBLICO = {
         }
       ],
       "forma": [
+        {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "0-3"
+        },
         {
           "r": "S",
           "modo": "Classificata",
@@ -247,24 +252,19 @@ window.ML_PUBBLICO = {
           "r": "V",
           "modo": "Classificata",
           "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
         }
       ],
       "percentualeRecente": 60,
       "perModo": [
         {
-          "modo": "Scalata",
-          "v": 9,
-          "s": 1
-        },
-        {
           "modo": "Classificata",
           "v": 5,
-          "s": 4
+          "s": 5
+        },
+        {
+          "modo": "Scalata",
+          "v": 8,
+          "s": 1
         },
         {
           "modo": "Amichevole",
@@ -277,7 +277,7 @@ window.ML_PUBBLICO = {
           "s": 1
         }
       ],
-      "letto": "2026-12-11T07:30:12.618Z"
+      "letto": "2026-12-11T13:10:13.712Z"
     }
   }
 };
