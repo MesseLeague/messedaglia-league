@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-12T14:20:15.599Z",
+  "aggiornato": "2026-12-12T16:50:13.678Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -37,9 +37,9 @@ window.ML_PUBBLICO = {
       "ruolo": "Anziano",
       "trofei": 13526,
       "record": 13526,
-      "partite": 6512,
+      "partite": 6515,
       "vittorie": 3471,
-      "sconfitte": 3041,
+      "sconfitte": 3044,
       "percentuale": 53.3,
       "treCorone": 859,
       "maxSfida": 3,
@@ -76,8 +76,8 @@ window.ML_PUBBLICO = {
       "evoSbloccate": 31,
       "heroSbloccati": 7,
       "preferita": {
-        "nome": "Archer Queen",
-        "slug": "archer_queen"
+        "nome": "Royal Hogs",
+        "slug": "royal_hogs"
       },
       "mazzo": [
         {
@@ -184,6 +184,21 @@ window.ML_PUBBLICO = {
           "corone": "1-3"
         },
         {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "1-2"
+        },
+        {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "1-2"
+        },
+        {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "1-3"
+        },
+        {
           "r": "V",
           "modo": "Classificata",
           "corone": "1-0"
@@ -237,29 +252,14 @@ window.ML_PUBBLICO = {
           "r": "S",
           "modo": "Classificata",
           "corone": "0-1"
-        },
-        {
-          "r": "S",
-          "modo": "Classificata",
-          "corone": "0-1"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
         }
       ],
-      "percentualeRecente": 50,
+      "percentualeRecente": 40,
       "perModo": [
         {
           "modo": "Classificata",
-          "v": 9,
-          "s": 9
+          "v": 8,
+          "s": 11
         },
         {
           "modo": "Amichevole",
@@ -270,14 +270,9 @@ window.ML_PUBBLICO = {
           "modo": "Duello",
           "v": 1,
           "s": 0
-        },
-        {
-          "modo": "Evento",
-          "v": 0,
-          "s": 1
         }
       ],
-      "letto": "2026-12-12T14:20:15.391Z"
+      "letto": "2026-12-12T16:50:13.457Z"
     }
   }
 };
