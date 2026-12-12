@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-12T11:40:15.556Z",
+  "aggiornato": "2026-12-12T13:10:14.082Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -180,6 +180,11 @@ window.ML_PUBBLICO = {
       "forma": [
         {
           "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
+          "r": "V",
           "modo": "Duello",
           "corone": "4-2"
         },
@@ -247,18 +252,13 @@ window.ML_PUBBLICO = {
           "r": "V",
           "modo": "Classificata",
           "corone": "1-0"
-        },
-        {
-          "r": "S",
-          "modo": "Classificata",
-          "corone": "0-3"
         }
       ],
       "percentualeRecente": 50,
       "perModo": [
         {
           "modo": "Classificata",
-          "v": 9,
+          "v": 10,
           "s": 8
         },
         {
@@ -275,14 +275,9 @@ window.ML_PUBBLICO = {
           "modo": "Evento",
           "v": 0,
           "s": 1
-        },
-        {
-          "modo": "Scalata",
-          "v": 1,
-          "s": 0
         }
       ],
-      "letto": "2026-12-12T11:40:15.201Z"
+      "letto": "2026-12-12T13:10:13.865Z"
     }
   }
 };
