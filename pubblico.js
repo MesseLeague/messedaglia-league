@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-12T10:40:13.554Z",
+  "aggiornato": "2026-12-12T11:40:15.556Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -37,8 +37,8 @@ window.ML_PUBBLICO = {
       "ruolo": "Anziano",
       "trofei": 13526,
       "record": 13526,
-      "partite": 6507,
-      "vittorie": 3467,
+      "partite": 6510,
+      "vittorie": 3470,
       "sconfitte": 3040,
       "percentuale": 53.3,
       "treCorone": 859,
@@ -49,7 +49,7 @@ window.ML_PUBBLICO = {
       "badge": 139,
       "maestrie": 122,
       "serie": 4,
-      "stellaPunti": 11072,
+      "stellaPunti": 14272,
       "lega": {
         "nome": "Maestro III",
         "slug": "master_3",
@@ -76,8 +76,8 @@ window.ML_PUBBLICO = {
       "evoSbloccate": 31,
       "heroSbloccati": 7,
       "preferita": {
-        "nome": "Royal Hogs",
-        "slug": "royal_hogs"
+        "nome": "Barbarian King",
+        "slug": "barbarian_king"
       },
       "mazzo": [
         {
@@ -139,45 +139,60 @@ window.ML_PUBBLICO = {
         {
           "nome": "Ice Spirit",
           "slug": "ice_spirit",
-          "volte": 27
+          "volte": 26
         },
         {
           "nome": "Cannon",
           "slug": "cannon",
-          "volte": 26
+          "volte": 25
         },
         {
           "nome": "Royal Hogs",
           "slug": "evo_royal_hogs",
-          "volte": 26
+          "volte": 25
         },
         {
           "nome": "Archer Queen",
           "slug": "evo_archer_queen",
-          "volte": 26
+          "volte": 25
         },
         {
           "nome": "Earthquake",
           "slug": "earthquake",
-          "volte": 26
+          "volte": 25
         },
         {
           "nome": "Skeletons",
           "slug": "skeletons",
-          "volte": 26
+          "volte": 25
         },
         {
           "nome": "Royal Delivery",
           "slug": "royal_delivery",
-          "volte": 26
+          "volte": 25
         },
         {
           "nome": "The Log",
           "slug": "the_log",
-          "volte": 26
+          "volte": 25
         }
       ],
       "forma": [
+        {
+          "r": "V",
+          "modo": "Duello",
+          "corone": "4-2"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
         {
           "r": "S",
           "modo": "Classificata",
@@ -237,28 +252,13 @@ window.ML_PUBBLICO = {
           "r": "S",
           "modo": "Classificata",
           "corone": "0-3"
-        },
-        {
-          "r": "S",
-          "modo": "Amichevole",
-          "corone": "0-1"
-        },
-        {
-          "r": "S",
-          "modo": "Amichevole",
-          "corone": "0-1"
-        },
-        {
-          "r": "S",
-          "modo": "Amichevole",
-          "corone": "0-2"
         }
       ],
       "percentualeRecente": 50,
       "perModo": [
         {
           "modo": "Classificata",
-          "v": 7,
+          "v": 9,
           "s": 8
         },
         {
@@ -267,17 +267,22 @@ window.ML_PUBBLICO = {
           "s": 5
         },
         {
-          "modo": "Scalata",
-          "v": 4,
+          "modo": "Duello",
+          "v": 1,
           "s": 0
         },
         {
           "modo": "Evento",
           "v": 0,
           "s": 1
+        },
+        {
+          "modo": "Scalata",
+          "v": 1,
+          "s": 0
         }
       ],
-      "letto": "2026-12-12T10:40:13.310Z"
+      "letto": "2026-12-12T11:40:15.201Z"
     }
   }
 };
