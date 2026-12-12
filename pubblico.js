@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-11T18:40:13.543Z",
+  "aggiornato": "2026-12-12T10:40:13.554Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -37,11 +37,11 @@ window.ML_PUBBLICO = {
       "ruolo": "Anziano",
       "trofei": 13526,
       "record": 13526,
-      "partite": 6504,
-      "vittorie": 3466,
-      "sconfitte": 3038,
+      "partite": 6507,
+      "vittorie": 3467,
+      "sconfitte": 3040,
       "percentuale": 53.3,
-      "treCorone": 858,
+      "treCorone": 859,
       "maxSfida": 3,
       "tornei": 67,
       "donazioni": 16433,
@@ -179,6 +179,21 @@ window.ML_PUBBLICO = {
       ],
       "forma": [
         {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "0-1"
+        },
+        {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "0-1"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "3-1"
+        },
+        {
           "r": "V",
           "modo": "Classificata",
           "corone": "1-0"
@@ -237,34 +252,14 @@ window.ML_PUBBLICO = {
           "r": "S",
           "modo": "Amichevole",
           "corone": "0-2"
-        },
-        {
-          "r": "S",
-          "modo": "Amichevole",
-          "corone": "0-2"
-        },
-        {
-          "r": "S",
-          "modo": "Amichevole",
-          "corone": "0-2"
-        },
-        {
-          "r": "S",
-          "modo": "Evento",
-          "corone": "1-2"
         }
       ],
-      "percentualeRecente": 57,
+      "percentualeRecente": 50,
       "perModo": [
         {
           "modo": "Classificata",
-          "v": 6,
-          "s": 6
-        },
-        {
-          "modo": "Scalata",
-          "v": 6,
-          "s": 1
+          "v": 7,
+          "s": 8
         },
         {
           "modo": "Amichevole",
@@ -272,12 +267,17 @@ window.ML_PUBBLICO = {
           "s": 5
         },
         {
+          "modo": "Scalata",
+          "v": 4,
+          "s": 0
+        },
+        {
           "modo": "Evento",
           "v": 0,
           "s": 1
         }
       ],
-      "letto": "2026-12-11T18:40:13.364Z"
+      "letto": "2026-12-12T10:40:13.310Z"
     }
   }
 };
