@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-13T11:50:12.605Z",
+  "aggiornato": "2026-12-13T13:40:17.259Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -139,47 +139,57 @@ window.ML_PUBBLICO = {
         {
           "nome": "Cannon",
           "slug": "cannon",
-          "volte": 23
+          "volte": 21
         },
         {
           "nome": "Earthquake",
           "slug": "earthquake",
-          "volte": 23
+          "volte": 21
         },
         {
           "nome": "The Log",
           "slug": "the_log",
-          "volte": 23
+          "volte": 21
         },
         {
           "nome": "Royal Hogs",
           "slug": "evo_royal_hogs",
-          "volte": 22
+          "volte": 20
         },
         {
           "nome": "Archer Queen",
           "slug": "evo_archer_queen",
-          "volte": 22
+          "volte": 20
         },
         {
           "nome": "Ice Spirit",
           "slug": "ice_spirit",
-          "volte": 22
+          "volte": 20
         },
         {
           "nome": "Skeletons",
           "slug": "skeletons",
-          "volte": 22
+          "volte": 20
         },
         {
           "nome": "Royal Delivery",
           "slug": "royal_delivery",
-          "volte": 22
+          "volte": 20
         }
       ],
       "forma": [
         {
           "r": "V",
+          "modo": "Amichevole",
+          "corone": "1-0"
+        },
+        {
+          "r": "S",
+          "modo": "Amichevole",
+          "corone": "0-1"
+        },
+        {
+          "r": "V",
           "modo": "Classificata",
           "corone": "1-0"
         },
@@ -237,16 +247,6 @@ window.ML_PUBBLICO = {
           "r": "S",
           "modo": "Amichevole",
           "corone": "0-1"
-        },
-        {
-          "r": "S",
-          "modo": "Amichevole",
-          "corone": "0-1"
-        },
-        {
-          "r": "V",
-          "modo": "Amichevole",
-          "corone": "1-0"
         },
         {
           "r": "S",
@@ -254,17 +254,17 @@ window.ML_PUBBLICO = {
           "corone": "0-1"
         }
       ],
-      "percentualeRecente": 50,
+      "percentualeRecente": 47,
       "perModo": [
         {
           "modo": "Classificata",
-          "v": 10,
-          "s": 7
+          "v": 9,
+          "s": 6
         },
         {
           "modo": "Amichevole",
-          "v": 2,
-          "s": 5
+          "v": 3,
+          "s": 6
         },
         {
           "modo": "Duello",
@@ -272,7 +272,7 @@ window.ML_PUBBLICO = {
           "s": 1
         }
       ],
-      "letto": "2026-12-13T11:50:12.350Z"
+      "letto": "2026-12-13T13:40:16.775Z"
     }
   }
 };
