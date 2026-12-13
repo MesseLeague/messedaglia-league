@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-13T10:40:13.479Z",
+  "aggiornato": "2026-12-13T11:50:12.605Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -37,22 +37,22 @@ window.ML_PUBBLICO = {
       "ruolo": "Anziano",
       "trofei": 13526,
       "record": 13526,
-      "partite": 6533,
-      "vittorie": 3480,
-      "sconfitte": 3053,
+      "partite": 6539,
+      "vittorie": 3484,
+      "sconfitte": 3055,
       "percentuale": 53.3,
       "treCorone": 859,
       "maxSfida": 3,
       "tornei": 67,
-      "donazioni": 16443,
+      "donazioni": 16463,
       "anni": 4,
       "badge": 139,
       "maestrie": 122,
       "serie": 4,
-      "stellaPunti": 16282,
+      "stellaPunti": 18302,
       "lega": {
-        "nome": "Maestro III",
-        "slug": "master_3",
+        "nome": "Campione",
+        "slug": "champion",
         "medaglie": 0
       },
       "legaPosizione": null,
@@ -71,7 +71,7 @@ window.ML_PUBBLICO = {
       "carte": 124,
       "carte16": 15,
       "carte15": 25,
-      "carte14": 58,
+      "carte14": 59,
       "livelloMedio": 13.4,
       "evoSbloccate": 31,
       "heroSbloccati": 7,
@@ -191,75 +191,75 @@ window.ML_PUBBLICO = {
         {
           "r": "S",
           "modo": "Classificata",
-          "corone": "0-1"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
-        },
-        {
-          "r": "S",
-          "modo": "Amichevole",
-          "corone": "0-1"
-        },
-        {
-          "r": "S",
-          "modo": "Amichevole",
-          "corone": "0-1"
-        },
-        {
-          "r": "S",
-          "modo": "Amichevole",
-          "corone": "0-1"
-        },
-        {
-          "r": "V",
-          "modo": "Amichevole",
-          "corone": "1-0"
-        },
-        {
-          "r": "S",
-          "modo": "Amichevole",
-          "corone": "0-1"
-        },
-        {
-          "r": "V",
-          "modo": "Amichevole",
-          "corone": "1-0"
-        },
-        {
-          "r": "S",
-          "modo": "Amichevole",
-          "corone": "0-1"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
-        },
-        {
-          "r": "S",
-          "modo": "Duello",
           "corone": "1-2"
         },
         {
           "r": "S",
           "modo": "Classificata",
-          "corone": "0-1"
+          "corone": "1-2"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
         },
         {
           "r": "S",
           "modo": "Classificata",
           "corone": "0-1"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
+          "r": "S",
+          "modo": "Amichevole",
+          "corone": "0-1"
+        },
+        {
+          "r": "S",
+          "modo": "Amichevole",
+          "corone": "0-1"
+        },
+        {
+          "r": "S",
+          "modo": "Amichevole",
+          "corone": "0-1"
+        },
+        {
+          "r": "V",
+          "modo": "Amichevole",
+          "corone": "1-0"
+        },
+        {
+          "r": "S",
+          "modo": "Amichevole",
+          "corone": "0-1"
         }
       ],
-      "percentualeRecente": 40,
+      "percentualeRecente": 50,
       "perModo": [
         {
           "modo": "Classificata",
-          "v": 9,
-          "s": 8
+          "v": 10,
+          "s": 7
         },
         {
           "modo": "Amichevole",
@@ -272,7 +272,7 @@ window.ML_PUBBLICO = {
           "s": 1
         }
       ],
-      "letto": "2026-12-13T10:40:13.301Z"
+      "letto": "2026-12-13T11:50:12.350Z"
     }
   }
 };
