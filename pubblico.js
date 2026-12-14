@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-13T14:50:14.235Z",
+  "aggiornato": "2026-12-14T06:40:13.871Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -37,9 +37,9 @@ window.ML_PUBBLICO = {
       "ruolo": "Anziano",
       "trofei": 13526,
       "record": 13526,
-      "partite": 6539,
+      "partite": 6540,
       "vittorie": 3484,
-      "sconfitte": 3055,
+      "sconfitte": 3056,
       "percentuale": 53.3,
       "treCorone": 859,
       "maxSfida": 3,
@@ -76,8 +76,8 @@ window.ML_PUBBLICO = {
       "evoSbloccate": 31,
       "heroSbloccati": 7,
       "preferita": {
-        "nome": "Royal Hogs",
-        "slug": "royal_hogs"
+        "nome": "Arrows",
+        "slug": "arrows"
       },
       "mazzo": [
         {
@@ -179,6 +179,16 @@ window.ML_PUBBLICO = {
       ],
       "forma": [
         {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "3-0"
+        },
+        {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "0-1"
+        },
+        {
           "r": "S",
           "modo": "Amichevole",
           "corone": "0-1"
@@ -241,16 +251,6 @@ window.ML_PUBBLICO = {
         {
           "r": "S",
           "modo": "Classificata",
-          "corone": "0-1"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
-        },
-        {
-          "r": "S",
-          "modo": "Amichevole",
           "corone": "0-1"
         }
       ],
@@ -258,8 +258,8 @@ window.ML_PUBBLICO = {
       "perModo": [
         {
           "modo": "Classificata",
-          "v": 8,
-          "s": 5
+          "v": 9,
+          "s": 4
         },
         {
           "modo": "Amichevole",
@@ -272,7 +272,7 @@ window.ML_PUBBLICO = {
           "s": 1
         }
       ],
-      "letto": "2026-12-13T14:50:13.808Z"
+      "letto": "2026-12-14T06:40:13.587Z"
     }
   }
 };
