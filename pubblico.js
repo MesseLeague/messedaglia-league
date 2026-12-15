@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-15T07:20:16.981Z",
+  "aggiornato": "2026-12-15T13:40:16.152Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -37,9 +37,9 @@ window.ML_PUBBLICO = {
       "ruolo": "Anziano",
       "trofei": 13526,
       "record": 13526,
-      "partite": 6548,
+      "partite": 6550,
       "vittorie": 3489,
-      "sconfitte": 3059,
+      "sconfitte": 3061,
       "percentuale": 53.3,
       "treCorone": 861,
       "maxSfida": 3,
@@ -76,8 +76,8 @@ window.ML_PUBBLICO = {
       "evoSbloccate": 31,
       "heroSbloccati": 7,
       "preferita": {
-        "nome": "Royal Hogs",
-        "slug": "royal_hogs"
+        "nome": "Knight",
+        "slug": "knight"
       },
       "mazzo": [
         {
@@ -142,11 +142,6 @@ window.ML_PUBBLICO = {
           "volte": 20
         },
         {
-          "nome": "Earthquake",
-          "slug": "earthquake",
-          "volte": 20
-        },
-        {
           "nome": "The Log",
           "slug": "the_log",
           "volte": 20
@@ -167,6 +162,11 @@ window.ML_PUBBLICO = {
           "volte": 19
         },
         {
+          "nome": "Earthquake",
+          "slug": "earthquake",
+          "volte": 19
+        },
+        {
           "nome": "Skeletons",
           "slug": "skeletons",
           "volte": 19
@@ -178,6 +178,16 @@ window.ML_PUBBLICO = {
         }
       ],
       "forma": [
+        {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "0-3"
+        },
+        {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "0-3"
+        },
         {
           "r": "S",
           "modo": "Classificata",
@@ -242,32 +252,22 @@ window.ML_PUBBLICO = {
           "r": "S",
           "modo": "Amichevole",
           "corone": "0-1"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
         }
       ],
-      "percentualeRecente": 53,
+      "percentualeRecente": 50,
       "perModo": [
         {
           "modo": "Classificata",
           "v": 12,
-          "s": 7
+          "s": 9
         },
         {
           "modo": "Amichevole",
           "v": 2,
-          "s": 4
+          "s": 2
         }
       ],
-      "letto": "2026-12-15T07:20:15.956Z"
+      "letto": "2026-12-15T13:40:15.855Z"
     }
   }
 };
