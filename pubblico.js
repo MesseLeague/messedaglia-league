@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-16T13:30:14.859Z",
+  "aggiornato": "2026-12-16T14:40:17.464Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -37,9 +37,9 @@ window.ML_PUBBLICO = {
       "ruolo": "Anziano",
       "trofei": 13526,
       "record": 13526,
-      "partite": 6559,
-      "vittorie": 3495,
-      "sconfitte": 3064,
+      "partite": 6562,
+      "vittorie": 3496,
+      "sconfitte": 3066,
       "percentuale": 53.3,
       "treCorone": 861,
       "maxSfida": 3,
@@ -189,6 +189,21 @@ window.ML_PUBBLICO = {
           "corone": "0-1"
         },
         {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "0-1"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "0-1"
+        },
+        {
           "r": "V",
           "modo": "Classificata",
           "corone": "1-0"
@@ -237,37 +252,22 @@ window.ML_PUBBLICO = {
           "r": "S",
           "modo": "Classificata",
           "corone": "1-3"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "3-0"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
         }
       ],
-      "percentualeRecente": 57,
+      "percentualeRecente": 53,
       "perModo": [
         {
           "modo": "Classificata",
           "v": 12,
-          "s": 9
+          "s": 11
         },
         {
           "modo": "Amichevole",
-          "v": 2,
-          "s": 2
+          "v": 1,
+          "s": 1
         }
       ],
-      "letto": "2026-12-16T13:30:14.582Z"
+      "letto": "2026-12-16T14:40:16.004Z"
     }
   }
 };
