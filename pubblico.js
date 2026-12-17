@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-17T20:20:13.856Z",
+  "aggiornato": "2026-12-17T21:30:15.235Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -37,9 +37,9 @@ window.ML_PUBBLICO = {
       "ruolo": "Anziano",
       "trofei": 14000,
       "record": 14000,
-      "partite": 6592,
-      "vittorie": 3519,
-      "sconfitte": 3073,
+      "partite": 6597,
+      "vittorie": 3522,
+      "sconfitte": 3075,
       "percentuale": 53.4,
       "treCorone": 865,
       "maxSfida": 3,
@@ -179,6 +179,31 @@ window.ML_PUBBLICO = {
       ],
       "forma": [
         {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "0-1"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "0-1"
+        },
+        {
           "r": "V",
           "modo": "Classificata",
           "corone": "1-0"
@@ -227,47 +252,22 @@ window.ML_PUBBLICO = {
           "r": "V",
           "modo": "Scalata",
           "corone": "3-0"
-        },
-        {
-          "r": "S",
-          "modo": "Scalata",
-          "corone": "0-1"
-        },
-        {
-          "r": "V",
-          "modo": "Scalata",
-          "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Scalata",
-          "corone": "3-0"
-        },
-        {
-          "r": "V",
-          "modo": "Scalata",
-          "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Scalata",
-          "corone": "1-0"
         }
       ],
       "percentualeRecente": 77,
       "perModo": [
         {
           "modo": "Scalata",
-          "v": 18,
+          "v": 16,
           "s": 2
         },
         {
           "modo": "Classificata",
-          "v": 2,
+          "v": 4,
           "s": 3
         }
       ],
-      "letto": "2026-12-17T20:20:13.655Z"
+      "letto": "2026-12-17T21:30:14.967Z"
     }
   }
 };
