@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-17T13:40:15.891Z",
+  "aggiornato": "2026-12-17T14:50:12.774Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -37,19 +37,19 @@ window.ML_PUBBLICO = {
       "ruolo": "Anziano",
       "trofei": 13856,
       "record": 13856,
-      "partite": 6581,
-      "vittorie": 3511,
-      "sconfitte": 3070,
-      "percentuale": 53.4,
-      "treCorone": 864,
+      "partite": 6583,
+      "vittorie": 3512,
+      "sconfitte": 3071,
+      "percentuale": 53.3,
+      "treCorone": 865,
       "maxSfida": 3,
       "tornei": 67,
       "donazioni": 16471,
       "anni": 4,
       "badge": 139,
       "maestrie": 122,
-      "serie": 15,
-      "stellaPunti": 25910,
+      "serie": 1,
+      "stellaPunti": 27910,
       "lega": {
         "nome": "Campione",
         "slug": "champion",
@@ -71,7 +71,7 @@ window.ML_PUBBLICO = {
       "carte": 124,
       "carte16": 15,
       "carte15": 25,
-      "carte14": 62,
+      "carte14": 63,
       "livelloMedio": 13.4,
       "evoSbloccate": 32,
       "heroSbloccati": 7,
@@ -181,6 +181,16 @@ window.ML_PUBBLICO = {
         {
           "r": "V",
           "modo": "Scalata",
+          "corone": "3-0"
+        },
+        {
+          "r": "S",
+          "modo": "Scalata",
+          "corone": "0-1"
+        },
+        {
+          "r": "V",
+          "modo": "Scalata",
           "corone": "1-0"
         },
         {
@@ -242,32 +252,22 @@ window.ML_PUBBLICO = {
           "r": "S",
           "modo": "Classificata",
           "corone": "0-1"
-        },
-        {
-          "r": "S",
-          "modo": "Classificata",
-          "corone": "0-1"
-        },
-        {
-          "r": "S",
-          "modo": "Classificata",
-          "corone": "1-3"
         }
       ],
       "percentualeRecente": 73,
       "perModo": [
         {
-          "modo": "Classificata",
-          "v": 7,
-          "s": 7
+          "modo": "Scalata",
+          "v": 12,
+          "s": 1
         },
         {
-          "modo": "Scalata",
-          "v": 11,
-          "s": 0
+          "modo": "Classificata",
+          "v": 6,
+          "s": 6
         }
       ],
-      "letto": "2026-12-17T13:40:15.562Z"
+      "letto": "2026-12-17T14:50:12.531Z"
     }
   }
 };
