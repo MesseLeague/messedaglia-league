@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-17T16:10:15.747Z",
+  "aggiornato": "2026-12-17T20:20:13.856Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -37,9 +37,9 @@ window.ML_PUBBLICO = {
       "ruolo": "Anziano",
       "trofei": 14000,
       "record": 14000,
-      "partite": 6590,
-      "vittorie": 3518,
-      "sconfitte": 3072,
+      "partite": 6592,
+      "vittorie": 3519,
+      "sconfitte": 3073,
       "percentuale": 53.4,
       "treCorone": 865,
       "maxSfida": 3,
@@ -81,16 +81,16 @@ window.ML_PUBBLICO = {
       },
       "mazzo": [
         {
-          "nome": "Earthquake",
-          "slug": "earthquake",
-          "costo": 3,
-          "livello": 16
+          "nome": "Goblin Drill",
+          "slug": "goblin_drill",
+          "costo": 4,
+          "livello": 14
         },
         {
-          "nome": "Royal Hogs",
-          "slug": "evo_royal_hogs",
-          "costo": 5,
-          "livello": 16
+          "nome": "Giant Snowball",
+          "slug": "evo_giant_snowball",
+          "costo": 2,
+          "livello": 14
         },
         {
           "nome": "Archer Queen",
@@ -99,33 +99,33 @@ window.ML_PUBBLICO = {
           "livello": 16
         },
         {
-          "nome": "The Log",
-          "slug": "the_log",
-          "costo": 2,
+          "nome": "Knight",
+          "slug": "hero_knight",
+          "costo": 3,
+          "livello": 15
+        },
+        {
+          "nome": "Poison",
+          "slug": "poison",
+          "costo": 4,
+          "livello": 14
+        },
+        {
+          "nome": "Fire Spirit",
+          "slug": "fire_spirit",
+          "costo": 1,
+          "livello": 13
+        },
+        {
+          "nome": "Skeletons",
+          "slug": "evo_skeletons",
+          "costo": 1,
           "livello": 16
         },
         {
           "nome": "Cannon",
           "slug": "evo_cannon",
           "costo": 3,
-          "livello": 16
-        },
-        {
-          "nome": "Ice Spirit",
-          "slug": "ice_spirit",
-          "costo": 1,
-          "livello": 16
-        },
-        {
-          "nome": "Royal Delivery",
-          "slug": "royal_delivery",
-          "costo": 3,
-          "livello": 16
-        },
-        {
-          "nome": "Skeletons",
-          "slug": "evo_skeletons",
-          "costo": 1,
           "livello": 16
         }
       ],
@@ -152,8 +152,8 @@ window.ML_PUBBLICO = {
           "volte": 30
         },
         {
-          "nome": "The Log",
-          "slug": "the_log",
+          "nome": "Ice Spirit",
+          "slug": "ice_spirit",
           "volte": 30
         },
         {
@@ -162,8 +162,8 @@ window.ML_PUBBLICO = {
           "volte": 30
         },
         {
-          "nome": "Ice Spirit",
-          "slug": "ice_spirit",
+          "nome": "Skeletons",
+          "slug": "skeletons",
           "volte": 30
         },
         {
@@ -172,12 +172,22 @@ window.ML_PUBBLICO = {
           "volte": 30
         },
         {
-          "nome": "Skeletons",
-          "slug": "skeletons",
+          "nome": "The Log",
+          "slug": "the_log",
           "volte": 30
         }
       ],
       "forma": [
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "0-1"
+        },
         {
           "r": "V",
           "modo": "Scalata",
@@ -242,16 +252,6 @@ window.ML_PUBBLICO = {
           "r": "V",
           "modo": "Scalata",
           "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Scalata",
-          "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Scalata",
-          "corone": "3-0"
         }
       ],
       "percentualeRecente": 77,
@@ -267,7 +267,7 @@ window.ML_PUBBLICO = {
           "s": 3
         }
       ],
-      "letto": "2026-12-17T16:10:15.462Z"
+      "letto": "2026-12-17T20:20:13.655Z"
     }
   }
 };
