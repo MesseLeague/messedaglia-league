@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-17T13:20:13.871Z",
+  "aggiornato": "2026-12-17T13:40:15.891Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -19,8 +19,8 @@ window.ML_PUBBLICO = {
       "soprannome": "Blax",
       "lega": "royal_champion",
       "legaNome": "Campione Royale",
-      "record": 13740,
-      "trofei": 13740,
+      "record": 13856,
+      "trofei": 13856,
       "esito": "qual"
     }
   ],
@@ -35,20 +35,20 @@ window.ML_PUBBLICO = {
       "livello": 63,
       "clan": "REAL PARADISE™®",
       "ruolo": "Anziano",
-      "trofei": 13740,
-      "record": 13740,
-      "partite": 6577,
-      "vittorie": 3507,
+      "trofei": 13856,
+      "record": 13856,
+      "partite": 6581,
+      "vittorie": 3511,
       "sconfitte": 3070,
-      "percentuale": 53.3,
-      "treCorone": 863,
+      "percentuale": 53.4,
+      "treCorone": 864,
       "maxSfida": 3,
       "tornei": 67,
       "donazioni": 16471,
       "anni": 4,
       "badge": 139,
       "maestrie": 122,
-      "serie": 11,
+      "serie": 15,
       "stellaPunti": 25910,
       "lega": {
         "nome": "Campione",
@@ -76,8 +76,8 @@ window.ML_PUBBLICO = {
       "evoSbloccate": 32,
       "heroSbloccati": 7,
       "preferita": {
-        "nome": "Royal Hogs",
-        "slug": "royal_hogs"
+        "nome": "Archer Queen",
+        "slug": "archer_queen"
       },
       "mazzo": [
         {
@@ -139,45 +139,65 @@ window.ML_PUBBLICO = {
         {
           "nome": "Earthquake",
           "slug": "earthquake",
-          "volte": 28
+          "volte": 30
         },
         {
           "nome": "Royal Hogs",
           "slug": "evo_royal_hogs",
-          "volte": 28
+          "volte": 30
         },
         {
           "nome": "Archer Queen",
           "slug": "evo_archer_queen",
-          "volte": 28
+          "volte": 30
         },
         {
           "nome": "The Log",
           "slug": "the_log",
-          "volte": 28
+          "volte": 30
         },
         {
           "nome": "Cannon",
           "slug": "cannon",
-          "volte": 28
+          "volte": 30
         },
         {
           "nome": "Ice Spirit",
           "slug": "ice_spirit",
-          "volte": 28
+          "volte": 30
         },
         {
           "nome": "Royal Delivery",
           "slug": "royal_delivery",
-          "volte": 28
+          "volte": 30
         },
         {
           "nome": "Skeletons",
           "slug": "skeletons",
-          "volte": 28
+          "volte": 30
         }
       ],
       "forma": [
+        {
+          "r": "V",
+          "modo": "Scalata",
+          "corone": "1-0"
+        },
+        {
+          "r": "V",
+          "modo": "Scalata",
+          "corone": "3-0"
+        },
+        {
+          "r": "V",
+          "modo": "Scalata",
+          "corone": "1-0"
+        },
+        {
+          "r": "V",
+          "modo": "Scalata",
+          "corone": "1-0"
+        },
         {
           "r": "V",
           "modo": "Scalata",
@@ -232,42 +252,22 @@ window.ML_PUBBLICO = {
           "r": "S",
           "modo": "Classificata",
           "corone": "1-3"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
-        },
-        {
-          "r": "S",
-          "modo": "Classificata",
-          "corone": "0-1"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
         }
       ],
-      "percentualeRecente": 60,
+      "percentualeRecente": 73,
       "perModo": [
         {
           "modo": "Classificata",
-          "v": 10,
-          "s": 8
+          "v": 7,
+          "s": 7
         },
         {
           "modo": "Scalata",
-          "v": 7,
+          "v": 11,
           "s": 0
         }
       ],
-      "letto": "2026-12-17T13:20:13.574Z"
+      "letto": "2026-12-17T13:40:15.562Z"
     }
   }
 };
