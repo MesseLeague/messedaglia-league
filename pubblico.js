@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-17T15:40:13.734Z",
+  "aggiornato": "2026-12-17T15:50:21.314Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -19,8 +19,8 @@ window.ML_PUBBLICO = {
       "soprannome": "Blax",
       "lega": "royal_champion",
       "legaNome": "Campione Royale",
-      "record": 13888,
-      "trofei": 13888,
+      "record": 13916,
+      "trofei": 13916,
       "esito": "qual"
     }
   ],
@@ -35,11 +35,11 @@ window.ML_PUBBLICO = {
       "livello": 63,
       "clan": "REAL PARADISE™®",
       "ruolo": "Anziano",
-      "trofei": 13888,
-      "record": 13888,
-      "partite": 6584,
-      "vittorie": 3513,
-      "sconfitte": 3071,
+      "trofei": 13916,
+      "record": 13916,
+      "partite": 6587,
+      "vittorie": 3515,
+      "sconfitte": 3072,
       "percentuale": 53.4,
       "treCorone": 865,
       "maxSfida": 3,
@@ -76,8 +76,8 @@ window.ML_PUBBLICO = {
       "evoSbloccate": 32,
       "heroSbloccati": 7,
       "preferita": {
-        "nome": "Royal Hogs",
-        "slug": "royal_hogs"
+        "nome": "Archer Queen",
+        "slug": "archer_queen"
       },
       "mazzo": [
         {
@@ -179,6 +179,16 @@ window.ML_PUBBLICO = {
       ],
       "forma": [
         {
+          "r": "V",
+          "modo": "Scalata",
+          "corone": "1-0"
+        },
+        {
+          "r": "V",
+          "modo": "Scalata",
+          "corone": "1-0"
+        },
+        {
           "r": "S",
           "modo": "Scalata",
           "corone": "1-2"
@@ -242,32 +252,22 @@ window.ML_PUBBLICO = {
           "r": "V",
           "modo": "Scalata",
           "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Scalata",
-          "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Scalata",
-          "corone": "1-0"
         }
       ],
       "percentualeRecente": 70,
       "perModo": [
         {
           "modo": "Scalata",
-          "v": 13,
+          "v": 15,
           "s": 2
         },
         {
           "modo": "Classificata",
-          "v": 5,
-          "s": 5
+          "v": 4,
+          "s": 4
         }
       ],
-      "letto": "2026-12-17T15:40:13.497Z"
+      "letto": "2026-12-17T15:50:20.620Z"
     }
   }
 };
