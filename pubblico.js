@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-17T14:50:12.774Z",
+  "aggiornato": "2026-12-17T15:40:13.734Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -19,8 +19,8 @@ window.ML_PUBBLICO = {
       "soprannome": "Blax",
       "lega": "royal_champion",
       "legaNome": "Campione Royale",
-      "record": 13856,
-      "trofei": 13856,
+      "record": 13888,
+      "trofei": 13888,
       "esito": "qual"
     }
   ],
@@ -35,21 +35,21 @@ window.ML_PUBBLICO = {
       "livello": 63,
       "clan": "REAL PARADISE™®",
       "ruolo": "Anziano",
-      "trofei": 13856,
-      "record": 13856,
-      "partite": 6583,
-      "vittorie": 3512,
+      "trofei": 13888,
+      "record": 13888,
+      "partite": 6584,
+      "vittorie": 3513,
       "sconfitte": 3071,
-      "percentuale": 53.3,
+      "percentuale": 53.4,
       "treCorone": 865,
       "maxSfida": 3,
       "tornei": 67,
-      "donazioni": 16471,
+      "donazioni": 16479,
       "anni": 4,
       "badge": 139,
       "maestrie": 122,
-      "serie": 1,
-      "stellaPunti": 27910,
+      "serie": 2,
+      "stellaPunti": 27918,
       "lega": {
         "nome": "Campione",
         "slug": "champion",
@@ -76,8 +76,8 @@ window.ML_PUBBLICO = {
       "evoSbloccate": 32,
       "heroSbloccati": 7,
       "preferita": {
-        "nome": "Archer Queen",
-        "slug": "archer_queen"
+        "nome": "Royal Hogs",
+        "slug": "royal_hogs"
       },
       "mazzo": [
         {
@@ -179,6 +179,16 @@ window.ML_PUBBLICO = {
       ],
       "forma": [
         {
+          "r": "S",
+          "modo": "Scalata",
+          "corone": "1-2"
+        },
+        {
+          "r": "V",
+          "modo": "Scalata",
+          "corone": "1-0"
+        },
+        {
           "r": "V",
           "modo": "Scalata",
           "corone": "3-0"
@@ -242,32 +252,22 @@ window.ML_PUBBLICO = {
           "r": "V",
           "modo": "Scalata",
           "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "3-0"
-        },
-        {
-          "r": "S",
-          "modo": "Classificata",
-          "corone": "0-1"
         }
       ],
-      "percentualeRecente": 73,
+      "percentualeRecente": 70,
       "perModo": [
         {
           "modo": "Scalata",
-          "v": 12,
-          "s": 1
+          "v": 13,
+          "s": 2
         },
         {
           "modo": "Classificata",
-          "v": 6,
-          "s": 6
+          "v": 5,
+          "s": 5
         }
       ],
-      "letto": "2026-12-17T14:50:12.531Z"
+      "letto": "2026-12-17T15:40:13.497Z"
     }
   }
 };
