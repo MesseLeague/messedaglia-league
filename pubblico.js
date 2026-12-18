@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-17T21:30:15.235Z",
+  "aggiornato": "2026-12-18T06:20:26.232Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -37,19 +37,19 @@ window.ML_PUBBLICO = {
       "ruolo": "Anziano",
       "trofei": 14000,
       "record": 14000,
-      "partite": 6597,
-      "vittorie": 3522,
-      "sconfitte": 3075,
+      "partite": 6600,
+      "vittorie": 3523,
+      "sconfitte": 3077,
       "percentuale": 53.4,
       "treCorone": 865,
       "maxSfida": 3,
       "tornei": 67,
-      "donazioni": 16479,
+      "donazioni": 16497,
       "anni": 4,
       "badge": 139,
       "maestrie": 122,
       "serie": 5,
-      "stellaPunti": 12918,
+      "stellaPunti": 12936,
       "lega": {
         "nome": "Campione",
         "slug": "champion",
@@ -76,8 +76,8 @@ window.ML_PUBBLICO = {
       "evoSbloccate": 32,
       "heroSbloccati": 7,
       "preferita": {
-        "nome": "Royal Hogs",
-        "slug": "royal_hogs"
+        "nome": "Hunter",
+        "slug": "hunter"
       },
       "mazzo": [
         {
@@ -137,47 +137,62 @@ window.ML_PUBBLICO = {
       },
       "piuUsate": [
         {
-          "nome": "Earthquake",
-          "slug": "earthquake",
-          "volte": 30
-        },
-        {
-          "nome": "Royal Hogs",
-          "slug": "evo_royal_hogs",
-          "volte": 30
-        },
-        {
-          "nome": "Archer Queen",
-          "slug": "evo_archer_queen",
-          "volte": 30
-        },
-        {
-          "nome": "Ice Spirit",
-          "slug": "ice_spirit",
-          "volte": 30
-        },
-        {
-          "nome": "Cannon",
-          "slug": "cannon",
-          "volte": 30
-        },
-        {
           "nome": "Skeletons",
           "slug": "skeletons",
           "volte": 30
         },
         {
+          "nome": "Earthquake",
+          "slug": "earthquake",
+          "volte": 29
+        },
+        {
+          "nome": "Royal Hogs",
+          "slug": "evo_royal_hogs",
+          "volte": 29
+        },
+        {
+          "nome": "Archer Queen",
+          "slug": "evo_archer_queen",
+          "volte": 29
+        },
+        {
+          "nome": "Ice Spirit",
+          "slug": "ice_spirit",
+          "volte": 29
+        },
+        {
+          "nome": "Cannon",
+          "slug": "cannon",
+          "volte": 29
+        },
+        {
           "nome": "Royal Delivery",
           "slug": "royal_delivery",
-          "volte": 30
+          "volte": 29
         },
         {
           "nome": "The Log",
           "slug": "the_log",
-          "volte": 30
+          "volte": 29
         }
       ],
       "forma": [
+        {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "0-1"
+        },
+        {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "0-1"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
         {
           "r": "S",
           "modo": "Classificata",
@@ -237,37 +252,22 @@ window.ML_PUBBLICO = {
           "r": "V",
           "modo": "Scalata",
           "corone": "1-0"
-        },
-        {
-          "r": "S",
-          "modo": "Scalata",
-          "corone": "1-2"
-        },
-        {
-          "r": "V",
-          "modo": "Scalata",
-          "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Scalata",
-          "corone": "3-0"
         }
       ],
       "percentualeRecente": 77,
       "perModo": [
         {
           "modo": "Scalata",
-          "v": 16,
+          "v": 13,
           "s": 2
         },
         {
           "modo": "Classificata",
-          "v": 4,
-          "s": 3
+          "v": 5,
+          "s": 5
         }
       ],
-      "letto": "2026-12-17T21:30:14.967Z"
+      "letto": "2026-12-18T06:20:24.851Z"
     }
   }
 };
