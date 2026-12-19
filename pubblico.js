@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-18T15:40:13.124Z",
+  "aggiornato": "2026-12-19T00:00:14.120Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -37,9 +37,9 @@ window.ML_PUBBLICO = {
       "ruolo": "Anziano",
       "trofei": 14000,
       "record": 14000,
-      "partite": 6602,
-      "vittorie": 3524,
-      "sconfitte": 3078,
+      "partite": 6605,
+      "vittorie": 3525,
+      "sconfitte": 3080,
       "percentuale": 53.4,
       "treCorone": 865,
       "maxSfida": 3,
@@ -181,6 +181,21 @@ window.ML_PUBBLICO = {
         {
           "r": "S",
           "modo": "Classificata",
+          "corone": "1-2"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "0-2"
+        },
+        {
+          "r": "S",
+          "modo": "Classificata",
           "corone": "0-3"
         },
         {
@@ -237,37 +252,22 @@ window.ML_PUBBLICO = {
           "r": "S",
           "modo": "Classificata",
           "corone": "0-1"
-        },
-        {
-          "r": "V",
-          "modo": "Scalata",
-          "corone": "2-1"
-        },
-        {
-          "r": "V",
-          "modo": "Scalata",
-          "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Scalata",
-          "corone": "1-0"
         }
       ],
-      "percentualeRecente": 73,
+      "percentualeRecente": 67,
       "perModo": [
         {
-          "modo": "Scalata",
-          "v": 11,
-          "s": 2
+          "modo": "Classificata",
+          "v": 7,
+          "s": 8
         },
         {
-          "modo": "Classificata",
-          "v": 6,
-          "s": 6
+          "modo": "Scalata",
+          "v": 8,
+          "s": 2
         }
       ],
-      "letto": "2026-12-18T15:40:12.917Z"
+      "letto": "2026-12-19T00:00:13.849Z"
     }
   }
 };
