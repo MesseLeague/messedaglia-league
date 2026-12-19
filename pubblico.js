@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-19T03:30:13.950Z",
+  "aggiornato": "2026-12-19T12:00:16.419Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -139,45 +139,50 @@ window.ML_PUBBLICO = {
         {
           "nome": "Skeletons",
           "slug": "skeletons",
-          "volte": 30
+          "volte": 29
         },
         {
           "nome": "Royal Hogs",
           "slug": "evo_royal_hogs",
-          "volte": 29
+          "volte": 28
         },
         {
           "nome": "Earthquake",
           "slug": "earthquake",
-          "volte": 28
+          "volte": 27
         },
         {
           "nome": "Archer Queen",
           "slug": "evo_archer_queen",
-          "volte": 28
+          "volte": 27
         },
         {
           "nome": "Ice Spirit",
           "slug": "ice_spirit",
-          "volte": 28
+          "volte": 27
         },
         {
           "nome": "Cannon",
           "slug": "cannon",
-          "volte": 28
+          "volte": 27
         },
         {
           "nome": "Royal Delivery",
           "slug": "royal_delivery",
-          "volte": 28
+          "volte": 27
         },
         {
           "nome": "The Log",
           "slug": "the_log",
-          "volte": 28
+          "volte": 27
         }
       ],
       "forma": [
+        {
+          "r": "S",
+          "modo": "Amichevole",
+          "corone": "0-1"
+        },
         {
           "r": "S",
           "modo": "Classificata",
@@ -247,11 +252,6 @@ window.ML_PUBBLICO = {
           "r": "V",
           "modo": "Classificata",
           "corone": "1-0"
-        },
-        {
-          "r": "S",
-          "modo": "Classificata",
-          "corone": "0-1"
         }
       ],
       "percentualeRecente": 60,
@@ -262,12 +262,12 @@ window.ML_PUBBLICO = {
           "s": 11
         },
         {
-          "modo": "Scalata",
-          "v": 1,
-          "s": 0
+          "modo": "Amichevole",
+          "v": 0,
+          "s": 1
         }
       ],
-      "letto": "2026-12-19T03:30:13.602Z"
+      "letto": "2026-12-19T12:00:16.020Z"
     }
   }
 };
