@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-19T23:30:13.949Z",
+  "aggiornato": "2026-12-20T11:00:24.411Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -37,19 +37,19 @@ window.ML_PUBBLICO = {
       "ruolo": "Anziano",
       "trofei": 14000,
       "record": 14000,
-      "partite": 6626,
+      "partite": 6627,
       "vittorie": 3537,
-      "sconfitte": 3089,
+      "sconfitte": 3090,
       "percentuale": 53.4,
       "treCorone": 865,
       "maxSfida": 3,
       "tornei": 67,
-      "donazioni": 16547,
+      "donazioni": 16557,
       "anni": 4,
       "badge": 139,
       "maestrie": 122,
       "serie": 5,
-      "stellaPunti": 14986,
+      "stellaPunti": 14996,
       "lega": {
         "nome": "Campione",
         "slug": "champion",
@@ -137,11 +137,6 @@ window.ML_PUBBLICO = {
       },
       "piuUsate": [
         {
-          "nome": "Skeletons",
-          "slug": "skeletons",
-          "volte": 27
-        },
-        {
           "nome": "Royal Hogs",
           "slug": "evo_royal_hogs",
           "volte": 26
@@ -149,6 +144,11 @@ window.ML_PUBBLICO = {
         {
           "nome": "Ice Spirit",
           "slug": "ice_spirit",
+          "volte": 26
+        },
+        {
+          "nome": "Skeletons",
+          "slug": "skeletons",
           "volte": 26
         },
         {
@@ -178,6 +178,11 @@ window.ML_PUBBLICO = {
         }
       ],
       "forma": [
+        {
+          "r": "S",
+          "modo": "Duello",
+          "corone": "0-2"
+        },
         {
           "r": "S",
           "modo": "Classificata",
@@ -247,11 +252,6 @@ window.ML_PUBBLICO = {
           "r": "S",
           "modo": "Amichevole",
           "corone": "0-1"
-        },
-        {
-          "r": "S",
-          "modo": "Amichevole",
-          "corone": "0-1"
         }
       ],
       "percentualeRecente": 47,
@@ -259,15 +259,20 @@ window.ML_PUBBLICO = {
         {
           "modo": "Classificata",
           "v": 12,
-          "s": 10
+          "s": 9
         },
         {
           "modo": "Amichevole",
           "v": 0,
           "s": 3
+        },
+        {
+          "modo": "Duello",
+          "v": 0,
+          "s": 1
         }
       ],
-      "letto": "2026-12-19T23:30:13.769Z"
+      "letto": "2026-12-20T11:00:23.508Z"
     }
   }
 };
