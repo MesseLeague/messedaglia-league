@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-21T18:30:15.733Z",
+  "aggiornato": "2026-12-21T19:40:14.745Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -37,8 +37,8 @@ window.ML_PUBBLICO = {
       "ruolo": "Anziano",
       "trofei": 14000,
       "record": 14000,
-      "partite": 6650,
-      "vittorie": 3545,
+      "partite": 6652,
+      "vittorie": 3547,
       "sconfitte": 3105,
       "percentuale": 53.3,
       "treCorone": 866,
@@ -76,8 +76,8 @@ window.ML_PUBBLICO = {
       "evoSbloccate": 32,
       "heroSbloccati": 7,
       "preferita": {
-        "nome": "Fireball",
-        "slug": "fireball"
+        "nome": "Royal Hogs",
+        "slug": "royal_hogs"
       },
       "mazzo": [
         {
@@ -179,6 +179,16 @@ window.ML_PUBBLICO = {
       ],
       "forma": [
         {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "2-0"
+        },
+        {
           "r": "S",
           "modo": "Evento",
           "corone": "0-1"
@@ -242,24 +252,14 @@ window.ML_PUBBLICO = {
           "r": "V",
           "modo": "Classificata",
           "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
-        },
-        {
-          "r": "S",
-          "modo": "Classificata",
-          "corone": "0-1"
         }
       ],
-      "percentualeRecente": 33,
+      "percentualeRecente": 37,
       "perModo": [
         {
           "modo": "Classificata",
-          "v": 5,
-          "s": 9
+          "v": 7,
+          "s": 8
         },
         {
           "modo": "Evento",
@@ -269,10 +269,10 @@ window.ML_PUBBLICO = {
         {
           "modo": "Duello",
           "v": 0,
-          "s": 3
+          "s": 2
         }
       ],
-      "letto": "2026-12-21T18:30:15.517Z"
+      "letto": "2026-12-21T19:40:14.505Z"
     }
   }
 };
