@@ -13,7 +13,6 @@
   const DAYS = 30;
   const PAGES = [
     ['home', 'Home', './'],
-    ['tabellone', 'Tabellone', './#tabellone'],
     ['partite', 'Partite', 'partite.html'],
     ['partecipanti', 'Partecipanti', 'partecipanti.html'],
     ['iscritti', 'Iscritti', 'iscritti.html'],
