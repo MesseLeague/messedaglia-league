@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-22T15:30:16.938Z",
+  "aggiornato": "2026-12-22T16:40:16.217Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -37,11 +37,11 @@ window.ML_PUBBLICO = {
       "ruolo": "Anziano",
       "trofei": 14000,
       "record": 14000,
-      "partite": 6655,
-      "vittorie": 3549,
-      "sconfitte": 3106,
+      "partite": 6660,
+      "vittorie": 3552,
+      "sconfitte": 3108,
       "percentuale": 53.3,
-      "treCorone": 866,
+      "treCorone": 867,
       "maxSfida": 3,
       "tornei": 67,
       "donazioni": 16557,
@@ -81,16 +81,16 @@ window.ML_PUBBLICO = {
       },
       "mazzo": [
         {
-          "nome": "Goblin Drill",
-          "slug": "goblin_drill",
-          "costo": 4,
-          "livello": 14
+          "nome": "Earthquake",
+          "slug": "earthquake",
+          "costo": 3,
+          "livello": 16
         },
         {
-          "nome": "Giant Snowball",
-          "slug": "evo_giant_snowball",
-          "costo": 2,
-          "livello": 14
+          "nome": "Royal Hogs",
+          "slug": "evo_royal_hogs",
+          "costo": 5,
+          "livello": 16
         },
         {
           "nome": "Archer Queen",
@@ -99,33 +99,33 @@ window.ML_PUBBLICO = {
           "livello": 16
         },
         {
-          "nome": "Knight",
-          "slug": "hero_knight",
-          "costo": 3,
-          "livello": 15
-        },
-        {
-          "nome": "Poison",
-          "slug": "poison",
-          "costo": 4,
-          "livello": 14
-        },
-        {
-          "nome": "Fire Spirit",
-          "slug": "fire_spirit",
-          "costo": 1,
-          "livello": 13
-        },
-        {
-          "nome": "Skeletons",
-          "slug": "evo_skeletons",
-          "costo": 1,
+          "nome": "The Log",
+          "slug": "the_log",
+          "costo": 2,
           "livello": 16
         },
         {
           "nome": "Cannon",
           "slug": "evo_cannon",
           "costo": 3,
+          "livello": 16
+        },
+        {
+          "nome": "Ice Spirit",
+          "slug": "ice_spirit",
+          "costo": 1,
+          "livello": 16
+        },
+        {
+          "nome": "Royal Delivery",
+          "slug": "royal_delivery",
+          "costo": 3,
+          "livello": 16
+        },
+        {
+          "nome": "Skeletons",
+          "slug": "evo_skeletons",
+          "costo": 1,
           "livello": 16
         }
       ],
@@ -139,45 +139,70 @@ window.ML_PUBBLICO = {
         {
           "nome": "Earthquake",
           "slug": "earthquake",
-          "volte": 18
+          "volte": 21
         },
         {
           "nome": "Royal Hogs",
           "slug": "evo_royal_hogs",
-          "volte": 18
+          "volte": 21
         },
         {
           "nome": "Archer Queen",
           "slug": "evo_archer_queen",
-          "volte": 18
+          "volte": 21
         },
         {
           "nome": "Ice Spirit",
           "slug": "ice_spirit",
-          "volte": 18
+          "volte": 21
         },
         {
           "nome": "Cannon",
           "slug": "cannon",
-          "volte": 18
+          "volte": 21
         },
         {
           "nome": "Skeletons",
           "slug": "skeletons",
-          "volte": 18
+          "volte": 21
         },
         {
           "nome": "Royal Delivery",
           "slug": "royal_delivery",
-          "volte": 18
+          "volte": 21
         },
         {
           "nome": "The Log",
           "slug": "the_log",
-          "volte": 18
+          "volte": 21
         }
       ],
       "forma": [
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "3-0"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "1-3"
+        },
+        {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "0-1"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
         {
           "r": "V",
           "modo": "Classificata",
@@ -227,39 +252,14 @@ window.ML_PUBBLICO = {
           "r": "S",
           "modo": "Evento",
           "corone": "0-1"
-        },
-        {
-          "r": "V",
-          "modo": "Evento",
-          "corone": "1-0"
-        },
-        {
-          "r": "S",
-          "modo": "Evento",
-          "corone": "0-2"
-        },
-        {
-          "r": "S",
-          "modo": "Classificata",
-          "corone": "0-1"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "2-0"
         }
       ],
-      "percentualeRecente": 38,
+      "percentualeRecente": 48,
       "perModo": [
         {
           "modo": "Classificata",
-          "v": 8,
-          "s": 9
+          "v": 10,
+          "s": 7
         },
         {
           "modo": "Evento",
@@ -267,7 +267,7 @@ window.ML_PUBBLICO = {
           "s": 5
         }
       ],
-      "letto": "2026-12-22T15:30:16.770Z"
+      "letto": "2026-12-22T16:40:15.886Z"
     }
   }
 };
