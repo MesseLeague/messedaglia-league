@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-22T14:30:12.918Z",
+  "aggiornato": "2026-12-22T15:30:16.938Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -37,8 +37,8 @@ window.ML_PUBBLICO = {
       "ruolo": "Anziano",
       "trofei": 14000,
       "record": 14000,
-      "partite": 6654,
-      "vittorie": 3548,
+      "partite": 6655,
+      "vittorie": 3549,
       "sconfitte": 3106,
       "percentuale": 53.3,
       "treCorone": 866,
@@ -139,42 +139,42 @@ window.ML_PUBBLICO = {
         {
           "nome": "Earthquake",
           "slug": "earthquake",
-          "volte": 19
+          "volte": 18
         },
         {
           "nome": "Royal Hogs",
           "slug": "evo_royal_hogs",
-          "volte": 19
+          "volte": 18
         },
         {
           "nome": "Archer Queen",
           "slug": "evo_archer_queen",
-          "volte": 19
+          "volte": 18
         },
         {
           "nome": "Ice Spirit",
           "slug": "ice_spirit",
-          "volte": 19
+          "volte": 18
         },
         {
           "nome": "Cannon",
           "slug": "cannon",
-          "volte": 19
+          "volte": 18
         },
         {
           "nome": "Skeletons",
           "slug": "skeletons",
-          "volte": 19
+          "volte": 18
         },
         {
           "nome": "Royal Delivery",
           "slug": "royal_delivery",
-          "volte": 19
+          "volte": 18
         },
         {
           "nome": "The Log",
           "slug": "the_log",
-          "volte": 19
+          "volte": 18
         }
       ],
       "forma": [
@@ -254,7 +254,7 @@ window.ML_PUBBLICO = {
           "corone": "2-0"
         }
       ],
-      "percentualeRecente": 37,
+      "percentualeRecente": 38,
       "perModo": [
         {
           "modo": "Classificata",
@@ -267,7 +267,7 @@ window.ML_PUBBLICO = {
           "s": 5
         }
       ],
-      "letto": "2026-12-22T14:30:12.709Z"
+      "letto": "2026-12-22T15:30:16.770Z"
     }
   }
 };
