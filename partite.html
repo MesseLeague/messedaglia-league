@@ -523,14 +523,10 @@
         ${t('Partite giocate', num(pr.partite, 0), giocate && pr.partite > giocate ? `${num(pr.partite - giocate, 0)} pareggi o 2v2` : '')}
         ${t('Vittorie a 3 corone', num(pr.treCorone, 0), pr.vittorie ? `${Math.round(pr.treCorone / pr.vittorie * 100)}% delle vittorie` : '')}
         ${t('Serie attuale', serie, pr.serie > 0 ? 'vittorie di fila' : pr.serie < 0 ? 'sconfitte di fila' : '')}
-        ${t('Livello Re', num(pr.livello, 0), pr.anni ? `${pr.anni} anni di gioco` : '')}
+        ${t('Livello collezione', num(pr.collezione, 0), pr.anni ? `${pr.anni} anni di gioco` : '')}
         ${t('Livello medio carte', num(pr.livelloMedio), `${num(pr.carte, 0)} carte possedute`)}
         ${t('Carte al massimo', `${num(pr.carte16, 0)}<small>LV16</small>`, `${num(pr.carte15, 0)} a 15+ · ${num(pr.carte14, 0)} a 14+`)}
         ${t('Evo e hero', `${num(pr.evoSbloccate, 0)}<small>evo</small> ${num(pr.heroSbloccati, 0)}<small>hero</small>`, 'sbloccate')}
-        ${t('Max vittorie in sfida', num(pr.maxSfida, 0), `${num(pr.tornei, 0)} partite in tornei`)}
-        ${t('Maestrie', num(pr.maestrie, 0), `${num(pr.badge, 0)} medaglie in tutto`)}
-        ${t('Donazioni', num(pr.donazioni, 0), pr.clan ? `${esc(pr.clan)}${pr.ruolo ? ' · ' + esc(pr.ruolo) : ''}` : 'senza clan')}
-        ${t('Punti stella', num(pr.stellaPunti, 0), 'per le skin delle carte')}
       </div>`;
 
     if (pr.forma?.length) {

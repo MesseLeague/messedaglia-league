@@ -188,7 +188,7 @@
     let body = `<div class="pc-stats">
         <div><b>${num(pr?.trofei ?? g.trofei)}</b><small>trofei</small></div>
         <div><b>${pr ? num(pr.percentuale, 1) + '%' : '–'}</b><small>vittorie</small></div>
-        <div><b>${pr ? num(pr.livello) : '–'}</b><small>livello Re</small></div>
+        <div><b>${pr ? num(pr.collezione) : '–'}</b><small>livello collezione</small></div>
         <div><b>${pr ? num(pr.carte16) : num(g.record)}</b><small>${pr ? 'carte LV16' : 'record'}</small></div>
       </div>`;
     if (pr?.mazzo?.length) {
