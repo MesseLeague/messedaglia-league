@@ -72,7 +72,7 @@
     }
     nav.innerHTML = `
       <div class="ml-inner">
-        <a class="ml-brand" href="./"><img src="img/logo.png" alt="" width="40" height="40"><span>Messedaglia League</span></a>
+        <a class="ml-brand" href="./"><img src="img/logo-80.webp" alt="" width="40" height="40"><span>Messedaglia League</span></a>
         <button type="button" class="ml-burger" id="ml-burger" aria-expanded="false" aria-controls="ml-links" aria-label="Menu">☰</button>
         <ul class="ml-links" id="ml-links">
           ${PAGES.map(([id, label, href]) => `<li><a href="${href}"${id === page ? ' aria-current="page"' : ''}${id === 'iscrizioni' ? ' class="ml-cta"' : ''}>${id === 'iscrizioni' && STATO ? `<i class="ml-dot ${STATO.aperte ? 'on' : 'off'}" title="Iscrizioni ${STATO.aperte ? 'aperte' : 'chiuse'}"></i>` : ''}${label}</a></li>`).join('')}
