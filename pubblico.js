@@ -6,9 +6,9 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-22T17:39:07.142Z",
+  "aggiornato": "2026-12-22T17:49:22.682Z",
   "iscrizioni": {
-    "aperte": false,
+    "aperte": true,
     "scadenza": ""
   },
   "totale": 1,
@@ -271,7 +271,7 @@ window.ML_PUBBLICO = {
           "s": 5
         }
       ],
-      "letto": "2026-12-22T17:39:06.874Z"
+      "letto": "2026-12-22T17:49:22.501Z"
     }
   }
 };
