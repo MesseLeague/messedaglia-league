@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-21T21:10:16.505Z",
+  "aggiornato": "2026-12-22T14:30:12.918Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -37,8 +37,8 @@ window.ML_PUBBLICO = {
       "ruolo": "Anziano",
       "trofei": 14000,
       "record": 14000,
-      "partite": 6653,
-      "vittorie": 3547,
+      "partite": 6654,
+      "vittorie": 3548,
       "sconfitte": 3106,
       "percentuale": 53.3,
       "treCorone": 866,
@@ -179,6 +179,11 @@ window.ML_PUBBLICO = {
       ],
       "forma": [
         {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
           "r": "S",
           "modo": "Classificata",
           "corone": "0-1"
@@ -247,32 +252,22 @@ window.ML_PUBBLICO = {
           "r": "V",
           "modo": "Classificata",
           "corone": "2-0"
-        },
-        {
-          "r": "S",
-          "modo": "Classificata",
-          "corone": "0-1"
         }
       ],
-      "percentualeRecente": 33,
+      "percentualeRecente": 37,
       "perModo": [
         {
           "modo": "Classificata",
-          "v": 7,
+          "v": 8,
           "s": 9
         },
         {
           "modo": "Evento",
           "v": 3,
           "s": 5
-        },
-        {
-          "modo": "Duello",
-          "v": 0,
-          "s": 1
         }
       ],
-      "letto": "2026-12-21T21:10:16.004Z"
+      "letto": "2026-12-22T14:30:12.709Z"
     }
   }
 };
