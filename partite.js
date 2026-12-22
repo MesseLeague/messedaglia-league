@@ -3,7 +3,7 @@
 // Non modificarlo a mano. Solo dati pubblici: nomi in gioco, statistiche, mazzi.
 // =================================================================
 window.ML_PARTITE = {
- "aggiornato": "2026-12-20T14:11:01+00:00",
+ "aggiornato": "2026-12-22T20:41:49+00:00",
  "torneo": "Messedaglia 2026",
  "live": null,
  "tabellone": {
