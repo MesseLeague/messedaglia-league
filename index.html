@@ -229,13 +229,20 @@ a { color: var(--text); }
 .bk-row.seed.blue b { background: var(--blue); color: #fff; font-size: 13px; }
 .bk-bo { position: absolute; right: 0; top: 100%; margin-top: 3px; font-size: 9px; color: #8d9099; letter-spacing: 0.08em; }
 .bk-bo.five { color: var(--gold); }
+.bracket-hint { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; margin-top: 4px; font: 400 .8rem/1.2 var(--display); text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+.bracket-hint[hidden] { display: none; }
+.bracket-hint a { color: var(--gold); text-decoration: none; }
+.bracket-hint a:hover { text-decoration: underline; }
+/* Telefono: sfumatura a destra finché c'è altro tabellone da scorrere */
+.bracket-scroll.more { -webkit-mask-image: linear-gradient(90deg, #000 85%, transparent); mask-image: linear-gradient(90deg, #000 85%, transparent); }
 .bracket-note { margin-top: 18px; color: var(--muted); max-width: 72ch; }
 
 /* ---------------- Podio ---------------- */
-.podium { position: relative; min-height: clamp(440px, 60vw, 700px); display: grid; align-items: end; background: #000 url("img/podio.jpg") center 30% / cover no-repeat; }
-.podium::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, var(--bg) 0, rgba(5, 7, 15, 0) 25%, rgba(5, 7, 15, 0) 45%, rgba(0, 0, 0, 0.92) 88%); }
+.podium { position: relative; overflow: hidden; min-height: clamp(440px, 60vw, 700px); display: grid; align-items: end; background: #000; }
+.podium::before { content: ""; position: absolute; inset: -90px 0; background: url("img/podio.jpg") center 30% / cover no-repeat; transform: translateY(var(--py, 0px)); }
+.podium::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, var(--bg) 0, rgba(5, 7, 15, 0) 22%, rgba(0, 0, 0, 0.12) 40%, rgba(0, 0, 0, 0.72) 66%, rgba(0, 0, 0, 0.95) 90%); }
 .podium .wrap { position: relative; z-index: 1; width: 100%; padding-block: 0 clamp(40px, 6vw, 72px); display: grid; justify-items: center; gap: 16px; text-align: center; }
-.podium h2 { font-size: clamp(2.4rem, 7.5vw, 5.2rem); text-shadow: 0 6px 30px rgba(0, 0, 0, 0.7); }
+.podium h2 { font-size: clamp(2.4rem, 7.5vw, 5.2rem); text-shadow: 0 4px 10px rgba(0, 0, 0, 0.8), 0 6px 40px rgba(0, 0, 0, 0.9); }
 .podium p { font-size: var(--step-1); font-weight: 600; max-width: 46ch; text-shadow: 0 2px 12px #000; }
 .places { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
 .places span { font: 400 1.05rem/1 var(--display); text-transform: uppercase; padding: 12px 18px; color: #000; }
@@ -257,7 +264,7 @@ a { color: var(--text); }
 .rule dd { margin: 0; color: var(--muted); }
 .rules-more { margin-top: 22px; justify-content: flex-start; }
 /* Stato iscrizioni (da pubblico.js, scritto da nav.js) */
-.hero-stato { display: inline-flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 6px 14px; padding: 10px 16px; background: rgba(0, 0, 0, 0.7); color: #fff; text-decoration: none; font: 400 .8rem/1.2 var(--display); text-transform: uppercase; letter-spacing: .04em; animation: rise 0.8s var(--ease) 0.65s both; }
+.hero-stato { display: inline-flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 6px 14px; padding: 10px 16px; background: rgba(0, 0, 0, 0.7); color: #fff; text-decoration: none; font: 400 clamp(.95rem, 1.6vw, 1.15rem)/1.2 var(--display); text-transform: uppercase; letter-spacing: .04em; animation: rise 0.8s var(--ease) 0.65s both; }
 .hero-stato .hs-more { color: var(--gold); }
 .hero-stato:hover .hs-more { text-decoration: underline; }
 .hero-stato:has([data-ml-stato][hidden]) { display: none; }
@@ -381,11 +388,11 @@ footer a { color: var(--text); }
 @keyframes gf-glow { 50% { box-shadow: 0 0 0 3px rgba(245, 179, 1, 0.35), 0 0 18px rgba(245, 179, 1, 0.8); } }
 
 /* Podio: leggera parallasse sullo sfondo (posizione impostata dallo script) */
-.podium { background-position: center calc(30% + var(--py, 0px)); }
 /* Telefono: l'immagine del podio intera in larghezza (niente parallasse, che scopriva una striscia
    in fondo), con i testi sotto che sfumano nel nero */
 @media (max-width: 700px) {
-  .podium { min-height: 0; padding-top: 50vw; background: #000 url("img/podio.jpg") center top / 100% auto no-repeat !important; }
+  .podium { min-height: 0; padding-top: 50vw; }
+  .podium::before { inset: 0; transform: none; background: url("img/podio.jpg") center top / 100% auto no-repeat; }
   .podium::after { background: linear-gradient(180deg, var(--bg) 0, rgba(5, 7, 15, 0) 8%, rgba(5, 7, 15, 0) 32vw, rgba(0, 0, 0, 0.85) 52vw, #000 61vw); }
 }
 .places span { transition: transform 0.25s var(--ease); }
@@ -421,6 +428,13 @@ footer a { color: var(--text); }
   .leagues { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .leagues li:last-child { grid-column: 1 / -1; }
   .leagues li:last-child img { width: calc((100% + 16px - 20px) / 3 - 16px); }
+}
+@media (max-width: 620px) {
+  .format { grid-template-columns: 92px minmax(0, 1fr); grid-template-rows: auto; }
+  .format-top { padding: 12px 6px; font-size: 2.1rem; }
+  .format-body { padding: 16px 16px 18px; }
+  .format-body h3 { font-size: var(--step-1); }
+  .formats { gap: 8px; }
 }
 @media (max-width: 420px) {
   .facts { grid-template-columns: 1fr; }
@@ -508,7 +522,7 @@ footer a { color: var(--text); }
     </div>
   </section>
 
-  <section class="band glow" id="tabellone" aria-labelledby="tabellone-title" style="border-top: 1px solid var(--line)">
+  <section class="band glow" id="tabellone" aria-labelledby="tabellone-title" style="border-top: 1px solid var(--line); padding-top: clamp(48px, 7vw, 84px)">
     <div class="wrap">
       <div class="head" data-reveal>
         <span class="chip">Il tabellone</span>
@@ -518,6 +532,7 @@ footer a { color: var(--text); }
       <div class="bracket-scroll" tabindex="0" role="region" aria-label="Tabellone a doppia eliminazione">
         <div class="bk" id="bracket"></div>
       </div>
+      <p class="bracket-hint" id="bracket-hint" hidden><span>Scorri di lato per vederlo tutto →</span><a href="partite.html">Tabellone e programma in Partite →</a></p>
     </div>
   </section>
 
@@ -792,7 +807,7 @@ const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').match
       const max = document.documentElement.scrollHeight - innerHeight;
       bar.style.setProperty('--p', max > 0 ? Math.min(1, scrollY / max) : 0);
       const r = podium.getBoundingClientRect();
-      if (r.bottom > 0 && r.top < innerHeight) podium.style.setProperty('--py', `${(r.top - innerHeight / 2) * -0.12}px`);
+      if (r.bottom > 0 && r.top < innerHeight) podium.style.setProperty('--py', `${Math.max(-80, Math.min(80, (r.top - innerHeight / 2) * -0.12))}px`);
       ticking = false;
     });
   }
@@ -921,7 +936,13 @@ renderSim();
     box.style.marginLeft = ((vw - avail) / 2 - box.getBoundingClientRect().left) + 'px';
     const scale = Math.max(MIN, Math.min(1, (avail - 8) / width));
     root.style.zoom = scale < 1 ? scale : '';
+    const scorre = box.scrollWidth > box.clientWidth + 4;
+    document.getElementById('bracket-hint').hidden = !scorre;
+    segnaAltro();
   }
+  // Sfumatura a destra solo finché non si è arrivati in fondo
+  function segnaAltro() { box.classList.toggle('more', box.scrollLeft + box.clientWidth < box.scrollWidth - 4); }
+  box.addEventListener('scroll', segnaAltro, { passive: true });
   fit();
   addEventListener('resize', fit);
 })();
