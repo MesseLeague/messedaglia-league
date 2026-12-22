@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-22T17:49:22.682Z",
+  "aggiornato": "2026-12-22T18:00:14.619Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -28,17 +28,12 @@ window.ML_PUBBLICO = {
     {
       "nome": "Marco Giacomi",
       "email": "marco.giacomi@messedaglia.edu.it"
-    },
-    {
-      "nome": "Giovanni Derani",
-      "email": "giovanni.derani@messedaglia.edu.it"
     }
   ],
   "profili": {
     "Blax13e": {
-      "livello": 63,
+      "collezione": 1915,
       "clan": "REAL PARADISE™®",
-      "ruolo": "Anziano",
       "trofei": 14000,
       "record": 14000,
       "partite": 6663,
@@ -46,14 +41,8 @@ window.ML_PUBBLICO = {
       "sconfitte": 3109,
       "percentuale": 53.3,
       "treCorone": 867,
-      "maxSfida": 3,
-      "tornei": 67,
-      "donazioni": 16557,
       "anni": 4,
-      "badge": 141,
-      "maestrie": 123,
       "serie": 5,
-      "stellaPunti": 19396,
       "lega": {
         "nome": "Campione",
         "slug": "champion",
@@ -271,7 +260,7 @@ window.ML_PUBBLICO = {
           "s": 5
         }
       ],
-      "letto": "2026-12-22T17:49:22.501Z"
+      "letto": "2026-12-22T18:00:14.431Z"
     }
   }
 };
