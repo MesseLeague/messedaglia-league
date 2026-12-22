@@ -6,9 +6,9 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-22T17:30:13.796Z",
+  "aggiornato": "2026-12-22T17:39:07.142Z",
   "iscrizioni": {
-    "aperte": true,
+    "aperte": false,
     "scadenza": ""
   },
   "totale": 1,
@@ -61,14 +61,14 @@ window.ML_PUBBLICO = {
       },
       "legaPosizione": null,
       "migliorLega": {
-        "nome": "Campione Royale",
-        "slug": "royal_champion",
+        "nome": "Gran Campione",
+        "slug": "grand_champion",
         "medaglie": 0
       },
       "migliorPosizione": null,
       "ultimaLega": {
-        "nome": "Campione Royale",
-        "slug": "royal_champion",
+        "nome": "Gran Campione",
+        "slug": "grand_champion",
         "medaglie": 0
       },
       "ultimaPosizione": null,
@@ -110,7 +110,7 @@ window.ML_PUBBLICO = {
         },
         {
           "nome": "Cannon",
-          "slug": "evo_cannon",
+          "slug": "cannon",
           "costo": 3,
           "livello": 16
         },
@@ -128,7 +128,7 @@ window.ML_PUBBLICO = {
         },
         {
           "nome": "Skeletons",
-          "slug": "evo_skeletons",
+          "slug": "skeletons",
           "costo": 1,
           "livello": 16
         }
@@ -271,7 +271,7 @@ window.ML_PUBBLICO = {
           "s": 5
         }
       ],
-      "letto": "2026-12-22T17:30:13.455Z"
+      "letto": "2026-12-22T17:39:06.874Z"
     }
   }
 };
