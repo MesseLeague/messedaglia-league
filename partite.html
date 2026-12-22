@@ -746,7 +746,10 @@
     if (location.hash !== '#m' + n) history.replaceState(null, '', '#m' + n);
     document.getElementById('ov-x').focus();
   }
+  // Scheda aperta da un'altra pagina (partite.html?da=iscritti): chiudendola si torna lì, non alla lista delle partite
+  let uscita = null;
   function chiudi() {
+    if (uscita) return uscita.go();
     aperta = null; giocatore = null; indietro = null;
     ov.classList.remove('show'); ov.hidden = true; document.body.classList.remove('ov-open');
     if (location.hash) history.replaceState(null, '', location.pathname + location.search);
@@ -898,8 +901,10 @@
   if (m) apri(m[1]);
   const gh = /^#g(.+)$/.exec(location.hash);
   const da = (/[?&]da=(iscritti|partecipanti)(&|$)/.exec(location.search) || [])[1];
-  const daPagina = da ? { label: da === 'iscritti' ? 'Iscritti' : 'Partecipanti', go: () => { location.href = da + '.html'; } } : null;
-  if (gh) { try { apriG(decodeURIComponent(gh[1]), daPagina); } catch { /* link rotto */ } }
+  // Se si arriva proprio da quella pagina si torna indietro nella cronologia: ritrovi la lista dove l'avevi lasciata
+  const daQui = () => { try { return new URL(document.referrer).pathname.endsWith('/' + da + '.html'); } catch { return false; } };
+  const daPagina = da ? { label: da === 'iscritti' ? 'Iscritti' : 'Partecipanti', go: () => { if (daQui() && history.length > 1) history.back(); else location.href = da + '.html'; } } : null;
+  if (gh) { uscita = daPagina; try { apriG(decodeURIComponent(gh[1]), daPagina); } catch { /* link rotto */ } }
 
   // Durante il torneo ricarica i dati ogni minuto, senza ricaricare la pagina
   setInterval(async () => {
