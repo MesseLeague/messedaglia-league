@@ -96,6 +96,28 @@
   /* Font di Clash Royale, solo per i numeri dell'elisir (come nella diretta) */
   @font-face { font-family: "Clash"; src: url("font/Clash_Bold.otf") format("opentype"); font-display: swap; }
   main { max-width: 1100px; }
+  /* Programma: orari del regolamento, con lo stato dei match dal vivo */
+  .prog-intro { color: var(--muted); margin: -2px 0 10px; max-width: 75ch; }
+  .prog-intro strong { color: #fff; }
+  .lead a, .prog a { color: #9ec5ff; }
+  .prog h3 { margin-top: 18px; }
+  /* Stesse colonne in tutte e tre le tabelle */
+  .prog table { table-layout: fixed; min-width: 640px; }
+  .prog th.o { width: 70px; } .prog th.mt { width: 190px; } .prog th.f { width: 86px; } .prog th.st { width: 190px; }
+  .prog table.asp th.mt { width: 260px; }
+  .prog td.c small { display: block; color: var(--muted); font: 600 .72rem/1.3 var(--body); }
+  .prog td.chi small { display: block; color: var(--muted); font-size: .8rem; }
+  .prog tr.click td { cursor: pointer; }
+  .prog tr.click:hover td, .prog tr.click:focus-visible td { background: var(--panel-2); }
+  /* Righe colorate: tinta piena + barra a sinistra (una sfumatura per cella spezzerebbe la riga) */
+  .prog tr.gf td { background: #1a1a1c; }
+  .prog tr.gf td:first-child { box-shadow: inset 4px 0 0 var(--gold); }
+  .prog tr.live td { background: #2a1320; }
+  .prog tr.live td:first-child { box-shadow: inset 4px 0 0 var(--red); }
+  .prog tr.fatto td { color: #c9cfdb; }
+  .prog .s { white-space: nowrap; font: 400 .78rem/1.3 var(--display); text-transform: uppercase; color: var(--muted); }
+  .prog .s.on { color: #ff8a93; } .prog .s.ok { color: #fff; }
+  .prog .s b { color: var(--gold); font-weight: 400; }
   .livebar { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin: 0 0 22px; padding: 14px 18px; background: linear-gradient(90deg, rgba(214, 48, 63, .3), var(--panel) 70%); box-shadow: inset 4px 0 0 var(--red); color: #fff; text-decoration: none; cursor: pointer; border: 0; width: 100%; text-align: left; font: inherit; }
   .livebar:hover { filter: brightness(1.1); }
   .livebar .rec { display: inline-flex; align-items: center; gap: 8px; font: 400 .8rem/1 var(--display); text-transform: uppercase; letter-spacing: .06em; }
@@ -338,7 +360,7 @@
 <main>
   <span class="chip">Finali d'Istituto</span>
   <h1>Partite</h1>
-  <p class="lead">Il tabellone del torneo, aggiornato dalla regia mentre si gioca. <b>Tocca un match</b> per vedere game per game corone, mazzi, costo medio ed elisir sprecato, oppure <b>il nome di un giocatore</b> per la sua scheda con le statistiche di tutto il torneo.</p>
+  <p class="lead">Il tabellone del torneo, aggiornato dalla regia mentre si gioca. <b>Tocca un match</b> per vedere game per game corone, mazzi, costo medio ed elisir sprecato, oppure <b>il nome di un giocatore</b> per la sua scheda con le statistiche di tutto il torneo. Orari e ordine dei match nel <a href="#programma">programma</a>.</p>
   <div id="app"></div>
   <p class="note2" id="agg"></p>
 </main>
@@ -755,7 +777,8 @@
   function disegnaLista() {
     const P = D.partite || [];
     if (!P.length) {
-      app.innerHTML = `<div class="vuoto"><b>Le partite arrivano durante il torneo</b>Qui compariranno tutti i match, con statistiche e mazzi game per game, mentre si giocano.<br><br><a href="./#tabellone">Guarda il tabellone</a> · <a href="iscritti.html">Iscritti</a></div>`;
+      app.innerHTML = `<div class="vuoto"><b>Le partite arrivano durante il torneo</b>Qui compariranno tutti i match, con statistiche e mazzi game per game, mentre si giocano.<br><br><a href="./#tabellone">Guarda il tabellone</a> · <a href="iscritti.html">Iscritti</a></div>` + programmaHtml();
+      collegaProgramma();
       return;
     }
     const live = P.find(p => p.num === D.live);
@@ -778,8 +801,90 @@
         <div class="m-side red${lose('red')}"><span>${esc(nome(p, 'red'))}</span>${lega(p.giocatori.red)}</div></div>
         <div class="m-foot">${foot}</div></button>`;
     }).join('')}</div>`).join('');
-    app.innerHTML = html;
-    app.querySelectorAll('[data-m]').forEach(b => b.onclick = () => apri(b.dataset.m));
+    app.innerHTML = html + programmaHtml();
+    app.querySelectorAll('.m[data-m], .livebar[data-m]').forEach(b => b.onclick = () => apri(b.dataset.m));
+    collegaProgramma();
+  }
+
+  // ---------- Programma ----------
+  // Orari e ordine dei match (prima erano nel regolamento, sez. 3). id = codice del match in bracket.js
+  const PROGRAMMA = [
+    { t: 'Aspiranti', sotto: 'nei giorni prima del torneo', asp: true, righe: [
+      { id: 'AS1', chi: 'Due aspiranti sorteggiati · il vincitore entra come 7º', bo: 5 },
+      { id: 'AS2', chi: 'Gli altri due aspiranti · il vincitore entra come 8º', bo: 5 },
+    ] },
+    { t: 'Giorno 1', sotto: 'Winners bracket e primi turni del Losers', righe: [
+      { ora: '8:15', id: 'W1', chi: '1º vs 8º', bo: 3 },
+      { ora: '8:35', id: 'W2', chi: '4º vs 5º', bo: 3 },
+      { ora: '8:55', id: 'W3', chi: '2º vs 7º', bo: 3 },
+      { ora: '9:15', id: 'W4', chi: '3º vs 6º', bo: 3 },
+      { ora: '9:35', id: 'W5', chi: 'Vincente W1 vs vincente W2', bo: 3 },
+      { ora: '9:55', id: 'L1', chi: 'Perdente W1 vs perdente W2', bo: 3 },
+      { ora: '10:15', id: 'W6', chi: 'Vincente W3 vs vincente W4', bo: 3 },
+      { ora: '10:35', id: 'L2', chi: 'Perdente W3 vs perdente W4', bo: 3 },
+    ] },
+    { t: 'Giorno 2', sotto: 'le finali, in aula magna', righe: [
+      { ora: '8:15', id: 'L3', chi: 'Vincente L1 vs perdente W6', bo: 3 },
+      { ora: '8:35', id: 'L4', chi: 'Vincente L2 vs perdente W5', bo: 3 },
+      { ora: '8:55', id: 'W7', nome: 'Finale Winners', chi: 'Vincente W5 vs vincente W6', bo: 5 },
+      { ora: '9:25', id: 'L5', chi: 'Vincente L3 vs vincente L4', bo: 3 },
+      { ora: '9:45', id: 'L6', nome: 'Finale Losers', chi: 'Vincente L5 vs perdente W7', bo: 5 },
+      { ora: '10:15', id: 'GF', nome: 'Gran Finale', chi: 'Vincente W7 vs vincente L6', bo: 5, gf: true },
+      { ora: '10:45', id: 'GF2', nome: 'Gran Finale 2', chi: 'Solo se vince chi arriva da L6', bo: 5, gf: true },
+      { ora: '11:15', nome: 'Premiazione' },
+    ] },
+  ];
+  // Numero del match nel tabellone da 8 (come in bracket.js), se il tabellone non è ancora pubblicato
+  const NUM8 = { W1: 1, W2: 2, W3: 3, W4: 4, L1: 5, L2: 6, W5: 7, W6: 8, L3: 9, L4: 10, L5: 11, W7: 12, L6: 13, GF: 14, GF2: 15, AS1: 'AS1', AS2: 'AS2' };
+
+  function programmaHtml() {
+    const P = D.partite || [];
+    const pNum = Object.fromEntries(P.map(p => [String(p.num), p]));
+    const ok = typeof Bracket !== 'undefined';
+    let main = null, asp = null;
+    try { if (ok && D.tabellone) main = Bracket.resolve(D.tabellone).byId; } catch { /* tabellone non leggibile */ }
+    try { if (ok) asp = Bracket.resolve(aspirantiDaMostrare().T).byId; } catch { /* idem */ }
+
+    const riga = (r, byId) => {
+      const m = r.id && byId ? byId[r.id] : null;
+      const num = m ? m.num : r.id ? NUM8[r.id] : null;
+      const p = num != null ? pNum[String(num)] : null;
+      const live = p && (p.stato === 'in_corso' || String(p.num) === String(D.live)) && !p.vincitore;
+      // Chi gioca: i nomi veri appena si sanno, sotto la regola del regolamento
+      const a = p ? nome(p, 'blue') : m?.a?.name, b = p ? nome(p, 'red') : m?.b?.name;
+      const chi = a && b ? `<b>${esc(a)}</b> vs <b>${esc(b)}</b>${r.chi ? `<small>${esc(r.chi)}</small>` : ''}` : esc(r.chi || '');
+      let st = '';
+      if (p && p.vincitore) st = `<span class="s ok">🏆 ${esc(nome(p, p.vincitore))} <b>${p.punteggio[p.vincitore]}-${p.punteggio[p.vincitore === 'blue' ? 'red' : 'blue']}</b></span>`;
+      else if (live) st = `<span class="s on">● In corso ${p.punteggio.blue}-${p.punteggio.red}</span>`;
+      else if (r.id === 'GF2' && byId?.GF?.winner) st = byId.GF2?.exists ? '<span class="s">Da giocare</span>' : '<span class="s">Non serve</span>';
+      else if (r.id === 'GF2') st = '<span class="s">Solo se serve</span>';
+      else if (r.id) st = '<span class="s">Da giocare</span>';
+      const cls = [r.gf ? 'gf' : '', p ? 'click' : '', live ? 'live' : '', p && p.vincitore ? 'fatto' : ''].filter(Boolean).join(' ');
+      const codice = r.id ? `${esc(r.nome ? r.id + ' · ' + r.nome : r.id)}${typeof num === 'number' ? `<small>Match ${num}</small>` : ''}` : esc(r.nome || '');
+      return `<tr${cls ? ` class="${cls}"` : ''}${p ? ` data-m="${esc(p.num)}" tabindex="0" aria-label="${esc(quale(p.num))}: dettagli"` : ''}>`
+        + (r.asp ? '' : `<td class="c">${esc(r.ora || '')}</td>`)
+        + `<td class="c">${codice}</td><td class="chi">${chi}</td>`
+        + `<td>${r.bo ? `<span class="bo${r.bo === 5 ? ' five' : ''}">Bo${r.bo}</span>` : ''}</td><td>${st}</td></tr>`;
+    };
+
+    return `<section class="prog" id="programma" aria-labelledby="prog-t">
+      <h2 class="turno" id="prog-t">Programma</h2>
+      <p class="prog-intro">Due mattine, un match alla volta e sempre proiettato. Gli orari sono indicativi e possono slittare in avanti, mai indietro: <strong>ogni giocatore deve essere pronto 10 minuti prima del proprio match.</strong> Date e orari definitivi vengono comunicati quando la scuola conferma il calendario dell'autogestione.</p>
+      ${PROGRAMMA.map(g => `<h3>${esc(g.t)} <small>${esc(g.sotto)}</small></h3>
+        <div class="tw"><table${g.asp ? ' class="asp"' : ''}>
+          <thead><tr>${g.asp ? '' : '<th class="o">Ora</th>'}<th class="mt">Match</th><th>Chi gioca</th><th class="f">Formato</th><th class="st">Stato</th></tr></thead>
+          <tbody>${g.righe.map(r => riga({ ...r, asp: g.asp }, g.asp ? asp : main)).join('')}</tbody>
+        </table></div>`).join('')}
+      <p class="muted">Gli aspiranti giocano in amichevole nel clan del torneo, entro la data comunicata dalla regia. Nel turno 2 del Losers i perdenti sono incrociati per evitare rivincite immediate. Regole complete nel <a href="regolamento.html#programma">regolamento</a>.</p>
+    </section>`;
+  }
+
+  // Righe del programma con un match giocato: aprono la scheda come nel tabellone
+  function collegaProgramma() {
+    app.querySelectorAll('.prog tr[data-m]').forEach(tr => {
+      tr.onclick = () => apri(tr.dataset.m);
+      tr.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); apri(tr.dataset.m); } };
+    });
   }
 
   // ---------- Tabellone ----------
@@ -858,7 +963,8 @@
       <h2 class="turno">Tabellone</h2>`;
     html += `<div class="tab"><div class="tab-scroll"><div class="tab-fit"><div class="bk-canvas" id="bk"></div></div></div>
       <div class="legenda"><span><i class="l1"></i>In corso</span><span><i class="l2"></i>Vincitore</span><span><i class="l3"></i>Eliminato dal match</span><span>📊 Stats disponibili: tocca il match</span></div></div>`;
-    app.innerHTML = html;
+    app.innerHTML = html + programmaHtml();
+    collegaProgramma();
     disegnati = [];
     disegnati.push(tabellone(A.T, 'bk-asp'));
     const main = tabellone(D.tabellone, 'bk');
@@ -893,6 +999,7 @@
       : '';
   }
   disegna();
+  if (location.hash === '#programma') document.getElementById('programma')?.scrollIntoView();
   const m = /^#m(\w+)$/.exec(location.hash);
   if (m) apri(m[1]);
   const gh = /^#g(.+)$/.exec(location.hash);
