@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-22T16:40:16.217Z",
+  "aggiornato": "2026-12-22T17:30:13.796Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -17,8 +17,8 @@ window.ML_PUBBLICO = {
       "pos": 1,
       "nome": "Blax13e",
       "soprannome": "Blax",
-      "lega": "royal_champion",
-      "legaNome": "Campione Royale",
+      "lega": "grand_champion",
+      "legaNome": "Gran Campione",
       "record": 14000,
       "trofei": 14000,
       "esito": "qual"
@@ -28,6 +28,10 @@ window.ML_PUBBLICO = {
     {
       "nome": "Marco Giacomi",
       "email": "marco.giacomi@messedaglia.edu.it"
+    },
+    {
+      "nome": "Giovanni Derani",
+      "email": "giovanni.derani@messedaglia.edu.it"
     }
   ],
   "profili": {
@@ -37,9 +41,9 @@ window.ML_PUBBLICO = {
       "ruolo": "Anziano",
       "trofei": 14000,
       "record": 14000,
-      "partite": 6660,
-      "vittorie": 3552,
-      "sconfitte": 3108,
+      "partite": 6663,
+      "vittorie": 3554,
+      "sconfitte": 3109,
       "percentuale": 53.3,
       "treCorone": 867,
       "maxSfida": 3,
@@ -179,6 +183,21 @@ window.ML_PUBBLICO = {
       ],
       "forma": [
         {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "0-1"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
           "r": "V",
           "modo": "Classificata",
           "corone": "3-0"
@@ -237,29 +256,14 @@ window.ML_PUBBLICO = {
           "r": "S",
           "modo": "Evento",
           "corone": "0-1"
-        },
-        {
-          "r": "S",
-          "modo": "Evento",
-          "corone": "0-1"
-        },
-        {
-          "r": "V",
-          "modo": "Evento",
-          "corone": "3-0"
-        },
-        {
-          "r": "S",
-          "modo": "Evento",
-          "corone": "0-1"
         }
       ],
-      "percentualeRecente": 48,
+      "percentualeRecente": 52,
       "perModo": [
         {
           "modo": "Classificata",
-          "v": 10,
-          "s": 7
+          "v": 11,
+          "s": 6
         },
         {
           "modo": "Evento",
@@ -267,7 +271,7 @@ window.ML_PUBBLICO = {
           "s": 5
         }
       ],
-      "letto": "2026-12-22T16:40:15.886Z"
+      "letto": "2026-12-22T17:30:13.455Z"
     }
   }
 };
