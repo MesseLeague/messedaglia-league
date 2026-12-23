@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-23T12:30:22.215Z",
+  "aggiornato": "2026-12-23T12:50:13.672Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -36,16 +36,16 @@ window.ML_PUBBLICO = {
       "clan": "REAL PARADISE™®",
       "trofei": 14000,
       "record": 14000,
-      "partite": 6681,
-      "vittorie": 3563,
+      "partite": 6684,
+      "vittorie": 3566,
       "sconfitte": 3118,
-      "percentuale": 53.3,
+      "percentuale": 53.4,
       "treCorone": 869,
       "anni": 4,
       "serie": 5,
       "lega": {
-        "nome": "Campione",
-        "slug": "champion",
+        "nome": "Gran Campione",
+        "slug": "grand_champion",
         "medaglie": 0
       },
       "legaPosizione": null,
@@ -172,6 +172,21 @@ window.ML_PUBBLICO = {
       ],
       "forma": [
         {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
           "r": "S",
           "modo": "Classificata",
           "corone": "0-3"
@@ -230,29 +245,14 @@ window.ML_PUBBLICO = {
           "r": "V",
           "modo": "Classificata",
           "corone": "1-0"
-        },
-        {
-          "r": "S",
-          "modo": "Classificata",
-          "corone": "0-1"
-        },
-        {
-          "r": "S",
-          "modo": "Classificata",
-          "corone": "0-1"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
         }
       ],
-      "percentualeRecente": 55,
+      "percentualeRecente": 59,
       "perModo": [
         {
           "modo": "Classificata",
-          "v": 12,
-          "s": 10
+          "v": 14,
+          "s": 8
         },
         {
           "modo": "Evento",
@@ -260,7 +260,7 @@ window.ML_PUBBLICO = {
           "s": 2
         }
       ],
-      "letto": "2026-12-23T12:30:20.889Z"
+      "letto": "2026-12-23T12:50:13.463Z"
     }
   }
 };
