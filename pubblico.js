@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-22T23:10:15.348Z",
+  "aggiornato": "2026-12-23T06:20:14.890Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -36,9 +36,9 @@ window.ML_PUBBLICO = {
       "clan": "REAL PARADISE™®",
       "trofei": 14000,
       "record": 14000,
-      "partite": 6669,
-      "vittorie": 3557,
-      "sconfitte": 3112,
+      "partite": 6673,
+      "vittorie": 3559,
+      "sconfitte": 3114,
       "percentuale": 53.3,
       "treCorone": 868,
       "anni": 4,
@@ -132,42 +132,42 @@ window.ML_PUBBLICO = {
         {
           "nome": "Earthquake",
           "slug": "earthquake",
-          "volte": 21
+          "volte": 22
         },
         {
           "nome": "Royal Hogs",
           "slug": "evo_royal_hogs",
-          "volte": 21
+          "volte": 22
         },
         {
           "nome": "Archer Queen",
           "slug": "evo_archer_queen",
-          "volte": 21
+          "volte": 22
         },
         {
           "nome": "Ice Spirit",
           "slug": "ice_spirit",
-          "volte": 21
+          "volte": 22
         },
         {
           "nome": "Cannon",
           "slug": "cannon",
-          "volte": 21
+          "volte": 22
         },
         {
           "nome": "Skeletons",
           "slug": "skeletons",
-          "volte": 21
+          "volte": 22
         },
         {
           "nome": "Royal Delivery",
           "slug": "royal_delivery",
-          "volte": 21
+          "volte": 22
         },
         {
           "nome": "The Log",
           "slug": "the_log",
-          "volte": 21
+          "volte": 22
         }
       ],
       "forma": [
@@ -175,51 +175,6 @@ window.ML_PUBBLICO = {
           "r": "S",
           "modo": "Classificata",
           "corone": "0-1"
-        },
-        {
-          "r": "S",
-          "modo": "Classificata",
-          "corone": "0-1"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "3-0"
-        },
-        {
-          "r": "S",
-          "modo": "Classificata",
-          "corone": "0-1"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
-        },
-        {
-          "r": "S",
-          "modo": "Classificata",
-          "corone": "0-1"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "3-0"
         },
         {
           "r": "V",
@@ -232,6 +187,41 @@ window.ML_PUBBLICO = {
           "corone": "1-3"
         },
         {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "0-1"
+        },
+        {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "0-1"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "3-0"
+        },
+        {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "0-1"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
           "r": "S",
           "modo": "Classificata",
           "corone": "0-1"
@@ -245,22 +235,32 @@ window.ML_PUBBLICO = {
           "r": "V",
           "modo": "Classificata",
           "corone": "1-0"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "3-0"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
         }
       ],
       "percentualeRecente": 55,
       "perModo": [
         {
           "modo": "Classificata",
-          "v": 11,
-          "s": 7
+          "v": 13,
+          "s": 9
         },
         {
           "modo": "Evento",
-          "v": 3,
-          "s": 4
+          "v": 1,
+          "s": 2
         }
       ],
-      "letto": "2026-12-22T23:10:15.129Z"
+      "letto": "2026-12-23T06:20:14.586Z"
     }
   }
 };
