@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-23T12:50:13.672Z",
+  "aggiornato": "2026-12-24T14:00:15.606Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -36,9 +36,9 @@ window.ML_PUBBLICO = {
       "clan": "REAL PARADISE™®",
       "trofei": 14000,
       "record": 14000,
-      "partite": 6684,
-      "vittorie": 3566,
-      "sconfitte": 3118,
+      "partite": 6686,
+      "vittorie": 3567,
+      "sconfitte": 3119,
       "percentuale": 53.4,
       "treCorone": 869,
       "anni": 4,
@@ -132,45 +132,55 @@ window.ML_PUBBLICO = {
         {
           "nome": "Earthquake",
           "slug": "earthquake",
-          "volte": 29
+          "volte": 30
         },
         {
           "nome": "Royal Hogs",
           "slug": "evo_royal_hogs",
-          "volte": 29
+          "volte": 30
         },
         {
           "nome": "Archer Queen",
           "slug": "evo_archer_queen",
-          "volte": 29
+          "volte": 30
         },
         {
           "nome": "Ice Spirit",
           "slug": "ice_spirit",
-          "volte": 29
+          "volte": 30
         },
         {
           "nome": "Cannon",
           "slug": "cannon",
-          "volte": 29
+          "volte": 30
         },
         {
           "nome": "Skeletons",
           "slug": "skeletons",
-          "volte": 29
+          "volte": 30
         },
         {
           "nome": "Royal Delivery",
           "slug": "royal_delivery",
-          "volte": 29
+          "volte": 30
         },
         {
           "nome": "The Log",
           "slug": "the_log",
-          "volte": 29
+          "volte": 30
         }
       ],
       "forma": [
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "2-1"
+        },
+        {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "1-3"
+        },
         {
           "r": "V",
           "modo": "Classificata",
@@ -235,24 +245,14 @@ window.ML_PUBBLICO = {
           "r": "V",
           "modo": "Classificata",
           "corone": "1-0"
-        },
-        {
-          "r": "S",
-          "modo": "Classificata",
-          "corone": "1-3"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
         }
       ],
-      "percentualeRecente": 59,
+      "percentualeRecente": 57,
       "perModo": [
         {
           "modo": "Classificata",
-          "v": 14,
-          "s": 8
+          "v": 13,
+          "s": 9
         },
         {
           "modo": "Evento",
@@ -260,7 +260,7 @@ window.ML_PUBBLICO = {
           "s": 2
         }
       ],
-      "letto": "2026-12-23T12:50:13.463Z"
+      "letto": "2026-12-24T14:00:15.383Z"
     }
   }
 };
