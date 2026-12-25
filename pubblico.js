@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-25T00:30:13.807Z",
+  "aggiornato": "2026-12-25T13:20:13.413Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -36,10 +36,10 @@ window.ML_PUBBLICO = {
       "clan": "REAL PARADISE™®",
       "trofei": 14000,
       "record": 14000,
-      "partite": 6699,
+      "partite": 6700,
       "vittorie": 3574,
-      "sconfitte": 3125,
-      "percentuale": 53.4,
+      "sconfitte": 3126,
+      "percentuale": 53.3,
       "treCorone": 870,
       "anni": 4,
       "serie": 5,
@@ -130,8 +130,8 @@ window.ML_PUBBLICO = {
       },
       "piuUsate": [
         {
-          "nome": "Earthquake",
-          "slug": "earthquake",
+          "nome": "Cannon",
+          "slug": "cannon",
           "volte": 30
         },
         {
@@ -150,8 +150,8 @@ window.ML_PUBBLICO = {
           "volte": 30
         },
         {
-          "nome": "Cannon",
-          "slug": "cannon",
+          "nome": "Earthquake",
+          "slug": "earthquake",
           "volte": 30
         },
         {
@@ -171,6 +171,11 @@ window.ML_PUBBLICO = {
         }
       ],
       "forma": [
+        {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "0-1"
+        },
         {
           "r": "S",
           "modo": "Classificata",
@@ -240,19 +245,14 @@ window.ML_PUBBLICO = {
           "r": "V",
           "modo": "Classificata",
           "corone": "2-1"
-        },
-        {
-          "r": "S",
-          "modo": "Classificata",
-          "corone": "1-3"
         }
       ],
-      "percentualeRecente": 57,
+      "percentualeRecente": 53,
       "perModo": [
         {
           "modo": "Classificata",
-          "v": 13,
-          "s": 9
+          "v": 12,
+          "s": 10
         },
         {
           "modo": "Evento",
@@ -260,7 +260,7 @@ window.ML_PUBBLICO = {
           "s": 2
         }
       ],
-      "letto": "2026-12-25T00:30:13.608Z"
+      "letto": "2026-12-25T13:20:13.266Z"
     }
   }
 };
