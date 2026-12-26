@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-25T17:30:13.912Z",
+  "aggiornato": "2026-12-26T15:30:14.800Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -32,7 +32,7 @@ window.ML_PUBBLICO = {
   ],
   "profili": {
     "Blax13e": {
-      "collezione": 1916,
+      "collezione": 1917,
       "clan": "REAL PARADISE™®",
       "trofei": 14000,
       "record": 14000,
@@ -63,9 +63,9 @@ window.ML_PUBBLICO = {
       "ultimaPosizione": null,
       "carte": 124,
       "carte16": 15,
-      "carte15": 26,
+      "carte15": 27,
       "carte14": 65,
-      "livelloMedio": 13.4,
+      "livelloMedio": 13.5,
       "evoSbloccate": 32,
       "heroSbloccati": 7,
       "preferita": {
@@ -260,7 +260,7 @@ window.ML_PUBBLICO = {
           "s": 1
         }
       ],
-      "letto": "2026-12-25T17:30:13.641Z"
+      "letto": "2026-12-26T15:30:14.607Z"
     }
   }
 };
