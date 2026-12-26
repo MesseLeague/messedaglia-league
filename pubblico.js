@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-26T15:30:14.800Z",
+  "aggiornato": "2026-12-26T17:30:13.762Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -36,9 +36,9 @@ window.ML_PUBBLICO = {
       "clan": "REAL PARADISE™®",
       "trofei": 14000,
       "record": 14000,
-      "partite": 6706,
-      "vittorie": 3576,
-      "sconfitte": 3130,
+      "partite": 6709,
+      "vittorie": 3578,
+      "sconfitte": 3131,
       "percentuale": 53.3,
       "treCorone": 870,
       "anni": 4,
@@ -182,6 +182,21 @@ window.ML_PUBBLICO = {
           "corone": "1-0"
         },
         {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "0-1"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
           "r": "S",
           "modo": "Classificata",
           "corone": "0-3"
@@ -230,29 +245,14 @@ window.ML_PUBBLICO = {
           "r": "S",
           "modo": "Classificata",
           "corone": "0-3"
-        },
-        {
-          "r": "S",
-          "modo": "Classificata",
-          "corone": "0-1"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
         }
       ],
       "percentualeRecente": 50,
       "perModo": [
         {
           "modo": "Classificata",
-          "v": 12,
-          "s": 11
+          "v": 11,
+          "s": 12
         },
         {
           "modo": "Duello",
@@ -260,7 +260,7 @@ window.ML_PUBBLICO = {
           "s": 1
         }
       ],
-      "letto": "2026-12-26T15:30:14.607Z"
+      "letto": "2026-12-26T17:30:13.600Z"
     }
   }
 };
