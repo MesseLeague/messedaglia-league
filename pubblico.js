@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-27T18:20:15.164Z",
+  "aggiornato": "2026-12-27T23:10:14.363Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -36,10 +36,10 @@ window.ML_PUBBLICO = {
       "clan": "REAL PARADISE™®",
       "trofei": 14000,
       "record": 14000,
-      "partite": 6730,
-      "vittorie": 3590,
-      "sconfitte": 3140,
-      "percentuale": 53.3,
+      "partite": 6734,
+      "vittorie": 3593,
+      "sconfitte": 3141,
+      "percentuale": 53.4,
       "treCorone": 871,
       "anni": 4,
       "serie": 5,
@@ -69,8 +69,8 @@ window.ML_PUBBLICO = {
       "evoSbloccate": 32,
       "heroSbloccati": 8,
       "preferita": {
-        "nome": "Archer Queen",
-        "slug": "archer_queen"
+        "nome": "Royal Hogs",
+        "slug": "royal_hogs"
       },
       "mazzo": [
         {
@@ -132,45 +132,65 @@ window.ML_PUBBLICO = {
         {
           "nome": "Cannon",
           "slug": "cannon",
-          "volte": 27
+          "volte": 29
         },
         {
           "nome": "Royal Hogs",
           "slug": "evo_royal_hogs",
-          "volte": 27
+          "volte": 29
         },
         {
           "nome": "Archer Queen",
           "slug": "evo_archer_queen",
-          "volte": 27
+          "volte": 29
         },
         {
           "nome": "Ice Spirit",
           "slug": "ice_spirit",
-          "volte": 27
+          "volte": 29
         },
         {
           "nome": "Earthquake",
           "slug": "earthquake",
-          "volte": 27
+          "volte": 29
         },
         {
           "nome": "Skeletons",
           "slug": "skeletons",
-          "volte": 27
+          "volte": 29
         },
         {
           "nome": "Royal Delivery",
           "slug": "royal_delivery",
-          "volte": 27
+          "volte": 29
         },
         {
           "nome": "The Log",
           "slug": "the_log",
-          "volte": 27
+          "volte": 29
         }
       ],
       "forma": [
+        {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "0-1"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "2-1"
+        },
         {
           "r": "V",
           "modo": "Classificata",
@@ -225,34 +245,14 @@ window.ML_PUBBLICO = {
           "r": "V",
           "modo": "Classificata",
           "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
-        },
-        {
-          "r": "S",
-          "modo": "Classificata",
-          "corone": "1-2"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
         }
       ],
-      "percentualeRecente": 53,
+      "percentualeRecente": 60,
       "perModo": [
         {
           "modo": "Classificata",
-          "v": 13,
-          "s": 11
+          "v": 14,
+          "s": 10
         },
         {
           "modo": "Evento",
@@ -260,7 +260,7 @@ window.ML_PUBBLICO = {
           "s": 0
         }
       ],
-      "letto": "2026-12-27T18:20:14.941Z"
+      "letto": "2026-12-27T23:10:13.935Z"
     }
   }
 };
