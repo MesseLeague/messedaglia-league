@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-28T13:00:18.088Z",
+  "aggiornato": "2026-12-29T00:40:13.668Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -32,14 +32,14 @@ window.ML_PUBBLICO = {
   ],
   "profili": {
     "Blax13e": {
-      "collezione": 1924,
+      "collezione": 1925,
       "clan": "REAL PARADISE™®",
       "trofei": 14000,
       "record": 14000,
-      "partite": 6735,
-      "vittorie": 3593,
+      "partite": 6739,
+      "vittorie": 3597,
       "sconfitte": 3142,
-      "percentuale": 53.3,
+      "percentuale": 53.4,
       "treCorone": 871,
       "anni": 4,
       "serie": 5,
@@ -64,7 +64,7 @@ window.ML_PUBBLICO = {
       "carte": 124,
       "carte16": 15,
       "carte15": 28,
-      "carte14": 65,
+      "carte14": 66,
       "livelloMedio": 13.5,
       "evoSbloccate": 32,
       "heroSbloccati": 8,
@@ -172,6 +172,26 @@ window.ML_PUBBLICO = {
       ],
       "forma": [
         {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
           "r": "S",
           "modo": "Classificata",
           "corone": "0-1"
@@ -225,34 +245,14 @@ window.ML_PUBBLICO = {
           "r": "V",
           "modo": "Evento",
           "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
-        },
-        {
-          "r": "S",
-          "modo": "Classificata",
-          "corone": "0-1"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "3-0"
-        },
-        {
-          "r": "S",
-          "modo": "Classificata",
-          "corone": "1-2"
         }
       ],
-      "percentualeRecente": 57,
+      "percentualeRecente": 63,
       "perModo": [
         {
           "modo": "Classificata",
-          "v": 13,
-          "s": 11
+          "v": 15,
+          "s": 9
         },
         {
           "modo": "Evento",
@@ -260,7 +260,7 @@ window.ML_PUBBLICO = {
           "s": 0
         }
       ],
-      "letto": "2026-12-28T13:00:17.873Z"
+      "letto": "2026-12-29T00:40:13.458Z"
     }
   }
 };
