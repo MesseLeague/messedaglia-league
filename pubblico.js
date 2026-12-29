@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-29T01:00:17.762Z",
+  "aggiornato": "2026-12-29T01:20:14.950Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -36,9 +36,9 @@ window.ML_PUBBLICO = {
       "clan": "REAL PARADISE™®",
       "trofei": 14000,
       "record": 14000,
-      "partite": 6743,
-      "vittorie": 3599,
-      "sconfitte": 3144,
+      "partite": 6745,
+      "vittorie": 3600,
+      "sconfitte": 3145,
       "percentuale": 53.4,
       "treCorone": 871,
       "anni": 4,
@@ -182,6 +182,16 @@ window.ML_PUBBLICO = {
           "corone": "1-0"
         },
         {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "0-1"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
           "r": "V",
           "modo": "Classificata",
           "corone": "1-0"
@@ -235,24 +245,14 @@ window.ML_PUBBLICO = {
           "r": "V",
           "modo": "Classificata",
           "corone": "2-1"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
         }
       ],
-      "percentualeRecente": 60,
+      "percentualeRecente": 63,
       "perModo": [
         {
           "modo": "Classificata",
-          "v": 15,
-          "s": 9
+          "v": 14,
+          "s": 10
         },
         {
           "modo": "Evento",
@@ -260,7 +260,7 @@ window.ML_PUBBLICO = {
           "s": 0
         }
       ],
-      "letto": "2026-12-29T01:00:17.557Z"
+      "letto": "2026-12-29T01:20:14.747Z"
     }
   }
 };
