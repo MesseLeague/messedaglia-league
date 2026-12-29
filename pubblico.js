@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-29T22:50:24.421Z",
+  "aggiornato": "2026-12-29T23:30:13.791Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -32,13 +32,13 @@ window.ML_PUBBLICO = {
   ],
   "profili": {
     "Blax13e": {
-      "collezione": 1925,
+      "collezione": 1926,
       "clan": "REAL PARADISE™®",
       "trofei": 14000,
       "record": 14000,
-      "partite": 6763,
-      "vittorie": 3610,
-      "sconfitte": 3153,
+      "partite": 6765,
+      "vittorie": 3611,
+      "sconfitte": 3154,
       "percentuale": 53.4,
       "treCorone": 871,
       "anni": 4,
@@ -64,7 +64,7 @@ window.ML_PUBBLICO = {
       "carte": 124,
       "carte16": 15,
       "carte15": 28,
-      "carte14": 66,
+      "carte14": 67,
       "livelloMedio": 13.5,
       "evoSbloccate": 32,
       "heroSbloccati": 8,
@@ -172,6 +172,21 @@ window.ML_PUBBLICO = {
       ],
       "forma": [
         {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "1-2"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
           "r": "S",
           "modo": "Classificata",
           "corone": "0-3"
@@ -230,24 +245,9 @@ window.ML_PUBBLICO = {
           "r": "S",
           "modo": "Classificata",
           "corone": "1-2"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
-        },
-        {
-          "r": "S",
-          "modo": "Classificata",
-          "corone": "0-1"
-        },
-        {
-          "r": "S",
-          "modo": "Classificata",
-          "corone": "0-1"
         }
       ],
-      "percentualeRecente": 57,
+      "percentualeRecente": 60,
       "perModo": [
         {
           "modo": "Classificata",
@@ -255,7 +255,7 @@ window.ML_PUBBLICO = {
           "s": 11
         }
       ],
-      "letto": "2026-12-29T22:50:23.360Z"
+      "letto": "2026-12-29T23:30:13.588Z"
     }
   }
 };
