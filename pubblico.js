@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-29T23:50:17.361Z",
+  "aggiornato": "2026-12-30T12:40:21.397Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -41,7 +41,7 @@ window.ML_PUBBLICO = {
       "sconfitte": 3155,
       "percentuale": 53.4,
       "treCorone": 871,
-      "anni": 4,
+      "anni": 5,
       "serie": 5,
       "lega": {
         "nome": "Campione Royale",
@@ -255,7 +255,7 @@ window.ML_PUBBLICO = {
           "s": 12
         }
       ],
-      "letto": "2026-12-29T23:50:17.061Z"
+      "letto": "2026-12-30T12:40:20.592Z"
     }
   }
 };
