@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-30T17:40:14.124Z",
+  "aggiornato": "2026-12-30T18:00:13.023Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -36,10 +36,10 @@ window.ML_PUBBLICO = {
       "clan": "REAL PARADISE™®",
       "trofei": 14000,
       "record": 14000,
-      "partite": 6791,
+      "partite": 6794,
       "vittorie": 3623,
-      "sconfitte": 3168,
-      "percentuale": 53.4,
+      "sconfitte": 3171,
+      "percentuale": 53.3,
       "treCorone": 872,
       "anni": 5,
       "serie": 5,
@@ -74,34 +74,40 @@ window.ML_PUBBLICO = {
       },
       "mazzo": [
         {
-          "nome": "Earthquake",
-          "slug": "earthquake",
-          "costo": 3,
-          "livello": 16
-        },
-        {
-          "nome": "Royal Hogs",
-          "slug": "evo_royal_hogs",
-          "costo": 5,
-          "livello": 16
-        },
-        {
-          "nome": "Archer Queen",
-          "slug": "evo_archer_queen",
-          "costo": 5,
-          "livello": 16
-        },
-        {
-          "nome": "The Log",
-          "slug": "the_log",
-          "costo": 2,
-          "livello": 16
-        },
-        {
           "nome": "Cannon",
-          "slug": "cannon",
+          "slug": "evo_cannon",
           "costo": 3,
           "livello": 16
+        },
+        {
+          "nome": "Valkyrie",
+          "slug": "hero_valkyrie",
+          "costo": 4,
+          "livello": 16
+        },
+        {
+          "nome": "Goblin Barrel",
+          "slug": "evo_goblin_barrel",
+          "costo": 3,
+          "livello": 15
+        },
+        {
+          "nome": "Skeleton Army",
+          "slug": "skeleton_army",
+          "costo": 3,
+          "livello": 14
+        },
+        {
+          "nome": "Princess",
+          "slug": "princess",
+          "costo": 3,
+          "livello": 15
+        },
+        {
+          "nome": "Dart Goblin",
+          "slug": "dart_goblin",
+          "costo": 3,
+          "livello": 14
         },
         {
           "nome": "Ice Spirit",
@@ -110,67 +116,76 @@ window.ML_PUBBLICO = {
           "livello": 16
         },
         {
-          "nome": "Royal Delivery",
-          "slug": "royal_delivery",
-          "costo": 3,
-          "livello": 16
-        },
-        {
-          "nome": "Skeletons",
-          "slug": "skeletons",
-          "costo": 1,
+          "nome": "Wall Breakers",
+          "slug": "wall_breakers",
+          "costo": 2,
           "livello": 16
         }
       ],
-      "mazzoMedio": 2.88,
-      "ciclo": 7,
+      "mazzoMedio": 2.75,
+      "ciclo": 9,
       "torre": {
         "nome": "Tower Princess",
         "slug": "tower_princess"
       },
       "piuUsate": [
         {
-          "nome": "Ice Spirit",
-          "slug": "ice_spirit",
-          "volte": 17
+          "nome": "Witch",
+          "slug": "evo_witch",
+          "volte": 15
         },
         {
-          "nome": "Cannon",
-          "slug": "cannon",
-          "volte": 16
+          "nome": "Skeleton King",
+          "slug": "skeleton_king",
+          "volte": 15
         },
         {
-          "nome": "Royal Hogs",
-          "slug": "evo_royal_hogs",
-          "volte": 16
+          "nome": "Skeleton Army",
+          "slug": "evo_skeleton_army",
+          "volte": 15
         },
         {
-          "nome": "Archer Queen",
-          "slug": "evo_archer_queen",
-          "volte": 16
+          "nome": "Void",
+          "slug": "void",
+          "volte": 15
         },
         {
-          "nome": "Earthquake",
-          "slug": "earthquake",
-          "volte": 16
+          "nome": "Goblin Curse",
+          "slug": "goblin_curse",
+          "volte": 15
         },
         {
-          "nome": "Skeletons",
-          "slug": "skeletons",
-          "volte": 16
+          "nome": "Elixir Golem",
+          "slug": "elixir_golem",
+          "volte": 15
         },
         {
-          "nome": "Royal Delivery",
-          "slug": "royal_delivery",
-          "volte": 16
+          "nome": "Arrows",
+          "slug": "arrows",
+          "volte": 15
         },
         {
-          "nome": "The Log",
-          "slug": "the_log",
-          "volte": 16
+          "nome": "Night Witch",
+          "slug": "night_witch",
+          "volte": 15
         }
       ],
       "forma": [
+        {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "1-2"
+        },
+        {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "1-2"
+        },
+        {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "1-2"
+        },
         {
           "r": "S",
           "modo": "Amichevole",
@@ -230,29 +245,14 @@ window.ML_PUBBLICO = {
           "r": "V",
           "modo": "Classificata",
           "corone": "1-0"
-        },
-        {
-          "r": "S",
-          "modo": "Classificata",
-          "corone": "0-1"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
-        },
-        {
-          "r": "S",
-          "modo": "Classificata",
-          "corone": "0-1"
         }
       ],
-      "percentualeRecente": 43,
+      "percentualeRecente": 37,
       "perModo": [
         {
           "modo": "Classificata",
-          "v": 11,
-          "s": 12
+          "v": 10,
+          "s": 13
         },
         {
           "modo": "Amichevole",
@@ -260,7 +260,7 @@ window.ML_PUBBLICO = {
           "s": 2
         }
       ],
-      "letto": "2026-12-30T17:40:13.807Z"
+      "letto": "2026-12-30T18:00:12.776Z"
     }
   }
 };
