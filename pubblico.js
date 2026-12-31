@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-31T16:10:21.881Z",
+  "aggiornato": "2026-12-31T20:00:16.290Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -36,9 +36,9 @@ window.ML_PUBBLICO = {
       "clan": "REAL PARADISE™®",
       "trofei": 14000,
       "record": 14000,
-      "partite": 6819,
+      "partite": 6820,
       "vittorie": 3637,
-      "sconfitte": 3182,
+      "sconfitte": 3183,
       "percentuale": 53.3,
       "treCorone": 874,
       "anni": 5,
@@ -132,45 +132,50 @@ window.ML_PUBBLICO = {
         {
           "nome": "Ice Spirit",
           "slug": "ice_spirit",
-          "volte": 25
+          "volte": 26
         },
         {
           "nome": "Cannon",
           "slug": "cannon",
-          "volte": 24
+          "volte": 25
         },
         {
           "nome": "Royal Hogs",
           "slug": "evo_royal_hogs",
-          "volte": 24
+          "volte": 25
         },
         {
           "nome": "Archer Queen",
           "slug": "evo_archer_queen",
-          "volte": 24
+          "volte": 25
         },
         {
           "nome": "Earthquake",
           "slug": "earthquake",
-          "volte": 24
+          "volte": 25
         },
         {
           "nome": "Skeletons",
           "slug": "skeletons",
-          "volte": 24
+          "volte": 25
         },
         {
           "nome": "Royal Delivery",
           "slug": "royal_delivery",
-          "volte": 24
+          "volte": 25
         },
         {
           "nome": "The Log",
           "slug": "the_log",
-          "volte": 24
+          "volte": 25
         }
       ],
       "forma": [
+        {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "0-2"
+        },
         {
           "r": "S",
           "modo": "Classificata",
@@ -240,19 +245,14 @@ window.ML_PUBBLICO = {
           "r": "S",
           "modo": "Classificata",
           "corone": "0-3"
-        },
-        {
-          "r": "S",
-          "modo": "Evento",
-          "corone": "0-1"
         }
       ],
       "percentualeRecente": 47,
       "perModo": [
         {
           "modo": "Classificata",
-          "v": 14,
-          "s": 10
+          "v": 13,
+          "s": 11
         },
         {
           "modo": "Evento",
@@ -260,7 +260,7 @@ window.ML_PUBBLICO = {
           "s": 1
         }
       ],
-      "letto": "2026-12-31T16:10:21.580Z"
+      "letto": "2026-12-31T20:00:15.856Z"
     }
   }
 };
