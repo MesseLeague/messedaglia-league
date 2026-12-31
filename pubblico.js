@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2026-12-31T01:10:13.423Z",
+  "aggiornato": "2026-12-31T01:30:15.624Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -36,9 +36,9 @@ window.ML_PUBBLICO = {
       "clan": "REAL PARADISE™®",
       "trofei": 14000,
       "record": 14000,
-      "partite": 6801,
-      "vittorie": 3627,
-      "sconfitte": 3174,
+      "partite": 6805,
+      "vittorie": 3629,
+      "sconfitte": 3176,
       "percentuale": 53.3,
       "treCorone": 872,
       "anni": 5,
@@ -172,6 +172,26 @@ window.ML_PUBBLICO = {
       ],
       "forma": [
         {
+          "r": "S",
+          "modo": "Evento",
+          "corone": "0-1"
+        },
+        {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "0-1"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
           "r": "V",
           "modo": "Classificata",
           "corone": "1-0"
@@ -225,26 +245,6 @@ window.ML_PUBBLICO = {
           "r": "S",
           "modo": "Amichevole",
           "corone": "0-1"
-        },
-        {
-          "r": "S",
-          "modo": "Amichevole",
-          "corone": "0-3"
-        },
-        {
-          "r": "S",
-          "modo": "Classificata",
-          "corone": "1-3"
-        },
-        {
-          "r": "S",
-          "modo": "Classificata",
-          "corone": "0-1"
-        },
-        {
-          "r": "S",
-          "modo": "Classificata",
-          "corone": "0-1"
         }
       ],
       "percentualeRecente": 40,
@@ -252,15 +252,20 @@ window.ML_PUBBLICO = {
         {
           "modo": "Classificata",
           "v": 10,
-          "s": 13
+          "s": 12
         },
         {
           "modo": "Amichevole",
           "v": 0,
           "s": 2
+        },
+        {
+          "modo": "Evento",
+          "v": 0,
+          "s": 1
         }
       ],
-      "letto": "2026-12-31T01:10:13.248Z"
+      "letto": "2026-12-31T01:30:15.457Z"
     }
   }
 };
