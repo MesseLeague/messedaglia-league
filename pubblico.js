@@ -6,7 +6,7 @@
 // in "profili" le statistiche di gioco (pubbliche in Clash Royale) di qualificati e aspiranti.
 // =================================================================
 window.ML_PUBBLICO = {
-  "aggiornato": "2027-01-02T00:10:15.411Z",
+  "aggiornato": "2027-01-02T00:30:13.430Z",
   "iscrizioni": {
     "aperte": true,
     "scadenza": ""
@@ -36,9 +36,9 @@ window.ML_PUBBLICO = {
       "clan": "REAL PARADISE™®",
       "trofei": 14000,
       "record": 14000,
-      "partite": 6840,
-      "vittorie": 3643,
-      "sconfitte": 3197,
+      "partite": 6845,
+      "vittorie": 3647,
+      "sconfitte": 3198,
       "percentuale": 53.3,
       "treCorone": 875,
       "anni": 5,
@@ -172,6 +172,31 @@ window.ML_PUBBLICO = {
       ],
       "forma": [
         {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "2-1"
+        },
+        {
+          "r": "S",
+          "modo": "Classificata",
+          "corone": "0-1"
+        },
+        {
+          "r": "V",
+          "modo": "Classificata",
+          "corone": "1-0"
+        },
+        {
           "r": "S",
           "modo": "Classificata",
           "corone": "0-1"
@@ -215,31 +240,6 @@ window.ML_PUBBLICO = {
           "r": "S",
           "modo": "Classificata",
           "corone": "0-3"
-        },
-        {
-          "r": "S",
-          "modo": "Classificata",
-          "corone": "0-1"
-        },
-        {
-          "r": "S",
-          "modo": "Classificata",
-          "corone": "0-1"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "1-0"
-        },
-        {
-          "r": "V",
-          "modo": "Classificata",
-          "corone": "3-0"
         },
         {
           "r": "S",
@@ -247,15 +247,15 @@ window.ML_PUBBLICO = {
           "corone": "0-1"
         }
       ],
-      "percentualeRecente": 37,
+      "percentualeRecente": 40,
       "perModo": [
         {
           "modo": "Classificata",
-          "v": 8,
-          "s": 17
+          "v": 10,
+          "s": 15
         }
       ],
-      "letto": "2027-01-02T00:10:15.195Z"
+      "letto": "2027-01-02T00:30:13.245Z"
     }
   }
 };
